@@ -1,137 +1,368 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light">
-<meta name="description" content="Browse recent crop pest management research and early journal releases.">
-<title>Crop Pest Research Watch</title>
-<style>
-:root {
-  color-scheme: light;
-  --ink: #182821;
-  --muted: #46584d;
-  --paper: #f6f5ee;
-  --white: #fffefa;
-  --line: #d6ded2;
-  --green: #175441;
-  --green-light: #e7f2e9;
-  --amber: #775113;
-  font: 100%/1.55 system-ui, sans-serif;
-}
-* { box-sizing: border-box; }
-body { margin: 0; background: var(--paper); color: var(--ink); }
-a { color: var(--green); text-underline-offset: .22em; }
-a:hover { text-decoration-thickness: .15em; }
-:focus-visible { outline: 3px solid #26785a; outline-offset: 3px; }
-[hidden] { display: none !important; }
-.wrap { max-width: 72rem; padding-inline: clamp(1rem, 4vw, 3rem); margin-inline: auto; }
-.masthead { padding-block: clamp(2rem, 6vw, 4rem) 2.25rem; background: #153d30; color: #fffefa; border-bottom: .3rem solid #a2bf8e; }
-h1, h2, h3 { font-family: Georgia, serif; line-height: 1.15; margin: 0; }
-h1 { font-size: clamp(2.5rem, 7vw, 4.5rem); letter-spacing: -.055em; font-weight: 500; }
-.masthead p { margin: .7rem 0 0; max-width: 52ch; color: #edf4e7; }
-main { padding-block: 1.8rem 3rem; }
-.controls {
-  display: grid;
-  grid-template-columns: minmax(12rem, 2.2fr) minmax(8rem, 1fr) minmax(10rem, 1.2fr) auto;
-  align-items: end;
-  gap: .85rem;
-  padding: 1.15rem;
-  background: var(--white);
-  border: 1px solid var(--line);
-  border-radius: .9rem;
-}
-label { display: grid; min-width: 0; gap: .3rem; font-weight: 650; font-size: .875rem; }
-input, select, button {
-  min-height: 2.75rem;
-  width: 100%;
-  padding: .45rem .65rem;
-  border: 1px solid #849789;
-  border-radius: .4rem;
-  color: var(--ink);
-  background: var(--white);
-  font: inherit;
-}
-button { width: auto; cursor: pointer; color: var(--green); font-weight: 600; }
-button:hover { background: var(--green-light); }
-.results-header { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .25rem 1rem; align-items: baseline; margin: 1.55rem 0 .85rem; }
-.results-header p { margin: 0; }
-h2 { font-size: 1.8rem; }
-.status, .count { color: var(--muted); font-size: .875rem; }
-.status { margin: .7rem 0 0; }
-.results { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem; }
-article { display: flex; flex-direction: column; padding: 1.2rem; border: 1px solid var(--line); border-radius: .75rem; background: var(--white); min-width: 0; }
-article h3 { font-size: 1.35rem; }
-.tags { display: flex; flex-wrap: wrap; gap: .35rem; margin-bottom: .65rem; }
-.tag { font-size: .75rem; line-height: 1.4; border-radius: 1rem; padding: .23rem .6rem; color: var(--green); background: var(--green-light); font-weight: 650; }
-.tag.priority { color: var(--amber); background: #faefcf; }
-article p { margin: .55rem 0; }
-article .meta { margin: .4rem 0 0; color: var(--muted); font-size: .825rem; }
-article footer { margin-top: auto; padding-top: .55rem; }
-details { margin-top: 1.45rem; padding-top: 1rem; border-top: 1px solid var(--line); }
-summary { cursor: pointer; font-weight: 650; }
-details ul { columns: 2; padding-left: 1.2rem; }
-details p { max-width: 75ch; }
-.empty { padding: 1.1rem; border: 1px dashed #849789; border-radius: .75rem; }
-@media (max-width: 48rem) {
-  .controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .search { grid-column: 1 / -1; }
-}
-@media (max-width: 35rem) {
-  .results { grid-template-columns: 1fr; }
-  details ul { columns: 1; }
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Search crop pest management research and early releases from 11 scientific journals.">
+  <title>Crop Pest Research Watch</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f7f5ed;
+      --surface: #fffefa;
+      --ink: #1a2921;
+      --muted: #4c5b51;
+      --forest: #153c30;
+      --forest-deep: #103126;
+      --link: #145541;
+      --sage: #e7eee1;
+      --soft-line: #ccd7c9;
+      --control-line: #718477;
+      --gold: #f3d79c;
+      --warm: #f7eccf;
+      --bronze: #67450d;
+      --focus: #145541;
+      font: 100%/1.55 system-ui, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body { margin: 0; color: var(--ink); background: var(--paper); }
+    a { color: var(--link); text-underline-offset: .2em; overflow-wrap: anywhere; }
+    a:hover { text-decoration-thickness: .14em; }
+    :focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
+    :where(h1, h2, h3, p, ul) { margin: 0; }
+    :where(h1, h2, h3) { line-height: 1.14; overflow-wrap: anywhere; }
+    .wrap { width: min(100%, 81rem); margin-inline: auto; padding-inline: clamp(1rem, 5vw, 4.5rem); }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .skip {
+      position: absolute;
+      inset: .75rem auto auto 1rem;
+      z-index: 2;
+      transform: translateY(calc(-100% - 1.25rem));
+      padding: .7rem 1rem;
+      background: var(--surface);
+      font-weight: 700;
+    }
+    .skip:focus { transform: none; outline-color: var(--gold); }
+
+    .masthead {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      color: var(--surface);
+      background: linear-gradient(115deg, var(--forest-deep) 5%, var(--forest) 76%);
+      border-bottom: .3rem solid #bd9751;
+    }
+    .masthead::before {
+      position: absolute;
+      inset: 0 0 0 43%;
+      z-index: -1;
+      background: repeating-radial-gradient(ellipse at 94% 152%, transparent 0 1.25rem, #e2d7a3 1.31rem 1.38rem, transparent 1.45rem 2.38rem);
+      opacity: .16;
+      content: "";
+      pointer-events: none;
+    }
+    .masthead :focus-visible { outline-color: var(--gold); }
+    .masthead a { color: #fff4d8; }
+    .utility {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 0 clamp(1.1rem, 3vw, 2rem);
+      padding-block: .45rem;
+      border-bottom: 1px solid #729283;
+    }
+    .utility a { display: inline-flex; align-items: center; min-height: 2.75rem; font-size: .875rem; }
+    .hero { padding-block: clamp(2rem, 5vw, 4rem) clamp(2.1rem, 5vw, 3.5rem); }
+    h1 {
+      max-width: 15ch;
+      font: 500 clamp(2.45rem, 6.4vw, 5.2rem)/1.01 Georgia, serif;
+      letter-spacing: -.045em;
+      text-wrap: balance;
+    }
+    .hero p { max-width: 43ch; margin-top: 1rem; color: #eff3e7; font-size: clamp(1rem, 2vw, 1.2rem); }
+    main { padding-block: clamp(1.2rem, 3vw, 2rem) 3rem; }
+    main:focus { outline-offset: -4px; }
+    .layout { display: grid; grid-template-columns: minmax(12rem, 16rem) minmax(0, 1fr); gap: clamp(1.25rem, 3vw, 2.5rem); align-items: start; }
+    .layout:has(.filter-panel[hidden]) { grid-template-columns: minmax(0, 1fr); }
+    .filter-panel {
+      min-width: 0;
+      padding: clamp(.85rem, 2.5vw, 1.2rem);
+      background: var(--sage);
+      border: 1px solid var(--soft-line);
+      border-top: .23rem solid #638471;
+      border-radius: .65rem;
+    }
+    .filter-panel h2 { font: 650 1.15rem/1.3 system-ui, sans-serif; }
+    .controls { display: grid; gap: .95rem; margin-top: .85rem; }
+    label { display: grid; min-width: 0; gap: .3rem; font-size: .9rem; font-weight: 650; }
+    :is(input, select, button) {
+      min-block-size: 2.75rem;
+      inline-size: 100%;
+      min-inline-size: 0;
+      padding: .6rem .65rem;
+      border: 1px solid var(--control-line);
+      border-radius: .4rem;
+      color: var(--ink);
+      background: var(--surface);
+      font: 400 1rem/1.3 system-ui, sans-serif;
+    }
+    input::placeholder { color: var(--muted); opacity: 1; }
+    button { color: var(--link); font-weight: 650; cursor: pointer; }
+    button:hover { background: #f2f7ee; }
+    .feed { min-width: 0; }
+    .results-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: .5rem 1rem;
+      padding-bottom: .75rem;
+      border-bottom: 1px solid var(--control-line);
+    }
+    .results-header h2, .notes h2 { font: 500 clamp(1.65rem, 3.4vw, 2.5rem)/1.1 Georgia, serif; }
+    .count { color: var(--forest-deep); font-weight: 700; }
+    .feed-note { margin: .65rem 0 1rem; color: var(--muted); font-size: .9rem; }
+    .results { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem; padding: 0; list-style: none; }
+    .results > li { display: flex; min-width: 0; }
+    article {
+      display: flex;
+      flex-direction: column;
+      inline-size: 100%;
+      min-width: 0;
+      padding: clamp(.95rem, 2.4vw, 1.3rem);
+      border: 1px solid var(--soft-line);
+      border-radius: .55rem;
+      background: var(--surface);
+    }
+    article[data-priority="true"] { border-inline-start: .25rem solid #9a691b; }
+    .tags { display: flex; flex-wrap: wrap; gap: .35rem; margin-bottom: .65rem; }
+    .tag { padding: .23rem .6rem; border-radius: 1rem; font-size: .8rem; font-weight: 650; color: var(--forest-deep); background: var(--sage); }
+    .tag.priority { background: var(--warm); color: var(--bronze); }
+    article h3 { font: 600 clamp(1.2rem, 2vw, 1.45rem)/1.17 Georgia, serif; }
+    article .meta { color: var(--muted); font-size: .875rem; margin-top: .5rem; }
+    article .stage { font-weight: 650; color: var(--forest-deep); }
+    article .summary { margin-block: .7rem .4rem; line-height: 1.55; }
+    article footer { margin-top: auto; }
+    article a { display: inline-flex; align-items: center; gap: .38rem; min-block-size: 2.75rem; font-size: .9rem; font-weight: 700; }
+
+    .notes { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: clamp(1.5rem, 5vw, 3.5rem); margin-top: 2.5rem; padding-top: 1.6rem; border-top: 1px solid var(--control-line); }
+    .notes h2 { margin-bottom: .65rem; }
+    .notes p { color: var(--muted); }
+    .source-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: .45rem 0 0; padding: 0; list-style: none; column-gap: 1rem; }
+    .source-list a { display: flex; align-items: center; min-block-size: 2.75rem; padding-block: .25rem; }
+    .empty { padding: 1rem; border: 1px dashed var(--control-line); border-radius: .55rem; background: var(--surface); }
+
+    @media (max-width: 62rem) {
+      .layout { grid-template-columns: minmax(11rem, 14rem) minmax(0, 1fr); }
+      .results { grid-template-columns: minmax(0, 1fr); }
+    }
+    @media (max-width: 44rem) {
+      .layout, .notes { grid-template-columns: minmax(0, 1fr); }
+      .controls { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+      .search { grid-column: 1 / -1; }
+      .utility { justify-content: flex-start; }
+      .masthead::before { inset-inline-start: 28%; }
+    }
+    @media (max-width: 26rem) {
+      .controls, .source-list { grid-template-columns: minmax(0, 1fr); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
+    }
+    @media (forced-colors: active) {
+      .masthead, .filter-panel, article, .tag, input, select, button { border: 1px solid CanvasText; }
+      .masthead::before { display: none; }
+      :focus-visible, .masthead :focus-visible, .skip:focus { outline-color: Highlight; }
+    }
+  </style>
 </head>
 <body>
-<header class="masthead">
-  <div class="wrap">
-    <h1>Crop Pest Research Watch</h1>
-    <p>Recent research and early journal releases on pest management in corn, soybean, wheat, alfalfa, cotton, and barley.</p>
-  </div>
-</header>
-<main class="wrap">
-  <noscript><p>Enable JavaScript in your browser to browse and filter the articles.</p></noscript>
-  <form class="controls" id="filters" role="search" aria-label="Filter articles" hidden>
-    <label class="search">Find a pest, topic, or journal
-      <input id="query" type="search" placeholder="e.g., red crown rot" autocomplete="off">
-    </label>
-    <label>Crop
-      <select id="crop">
-        <option value="">All crops</option>
-        <option value="corn">Corn</option>
-        <option value="soybean">Soybean</option>
-        <option value="wheat">Wheat</option>
-        <option value="alfalfa">Alfalfa</option>
-        <option value="cotton">Cotton</option>
-        <option value="barley">Barley</option>
-      </select>
-    </label>
-    <label>Publication stage
-      <select id="stage">
-        <option value="">All stages</option>
-        <option value="early">Early release</option>
-        <option value="published">Published</option>
-      </select>
-    </label>
-    <button type="reset">Clear filters</button>
-  </form>
-  <p class="status" id="status"></p>
-  <div class="results-header">
-    <h2>Recent articles</h2>
-    <p class="count" role="status" id="count"></p>
-  </div>
-  <section id="results" class="results" aria-label="Matching articles"></section>
-  <p class="empty" id="empty" hidden>No articles match these filters. Try a different crop or keyword.</p>
-  <details>
-    <summary>Monitored journals and source coverage</summary>
-    <p id="coverage"></p>
-    <ul id="sources"></ul>
-  </details>
-</main>
-<script type="application/json" id="watch-data">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap">
+      <nav class="utility" aria-label="Page sections">
+        <a href="#journals">Journals and coverage</a>
+        <a href="#accessibility">Accessibility</a>
+      </nav>
+      <div class="hero">
+        <h1>Crop Pest Research Watch</h1>
+        <p>New research and early journal releases on pests, diseases, and weeds in corn, soybean, wheat, alfalfa, cotton, and barley.</p>
+      </div>
+    </div>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+    <div class="layout">
+      <section class="filter-panel" id="filter-panel" aria-labelledby="filter-title" hidden>
+        <h2 id="filter-title">Filter articles</h2>
+        <form class="controls" id="filters" role="search" aria-labelledby="filter-title">
+          <label class="search" for="query">Keyword
+            <input id="query" type="search" placeholder="Pest, topic, or journal" autocomplete="off">
+          </label>
+          <label for="crop">Crop
+            <select id="crop">
+              <option value="">All crops</option>
+              <option value="corn">Corn</option>
+              <option value="soybean">Soybean</option>
+              <option value="wheat">Wheat</option>
+              <option value="alfalfa">Alfalfa</option>
+              <option value="cotton">Cotton</option>
+              <option value="barley">Barley</option>
+            </select>
+          </label>
+          <label for="stage">Publication stage
+            <select id="stage">
+              <option value="">All stages</option>
+              <option value="early">Early release</option>
+              <option value="published">Published</option>
+            </select>
+          </label>
+          <button type="reset">Clear filters</button>
+        </form>
+      </section>
+      <section class="feed" aria-labelledby="articles-title">
+        <div class="results-header">
+          <h2 id="articles-title" tabindex="-1">Recent articles</h2>
+          <p class="count" role="status" id="count">13 articles</p>
+        </div>
+        <p class="feed-note" id="feed-note">Snapshot · Sources checked December 16, 2026, 9:54 a.m. CST.</p>
+        <noscript><p class="feed-note">You can browse this snapshot below. Enable JavaScript to use the filters.</p></noscript>
+        <ul id="results" class="results" role="list">
+          <li><article data-priority="false">
+            <div class="tags"><span class="tag">Soybean</span></div>
+            <h3>Soybean preemergence herbicides with a seed oil adjuvant</h3>
+            <p class="meta"><time datetime="2026-12-16">Dec 16, 2026</time> · Weed Technology · <span class="stage">Accepted manuscript</span></p>
+            <p class="summary">Mobli et al. tested whether an esterified seed oil adjuvant affected how long two preemergence soybean herbicide premixes persisted in soil and how well they controlled weeds in Wisconsin.</p>
+            <footer><a href="https://www.cambridge.org/core/journals/weed-technology/accepted-manuscripts#:~:text=Effect%20of%20Esterified%20Seed%20Oil%20Adjuvant">Publisher listing<span class="sr-only"> for Soybean preemergence herbicides with a seed oil adjuvant</span></a></footer>
+          </article></li>
+          <li><article data-priority="false">
+            <div class="tags"><span class="tag">Soybean</span></div>
+            <h3>Palmer amaranth seed loss and harvest weed seed control</h3>
+            <p class="meta"><time datetime="2026-12-15">Dec 15, 2026</time> · Weed Technology · <span class="stage">Accepted manuscript</span></p>
+            <p class="summary">Godar et al. studied preharvest desiccation and harvest weed seed control for Palmer amaranth across five Arkansas site-years.</p>
+            <footer><a href="https://www.cambridge.org/core/journals/weed-technology/accepted-manuscripts#:~:text=Impact%20of%20Pre%2DHarvest%20Soybean%20Desiccation">Publisher listing<span class="sr-only"> for Palmer amaranth seed loss and harvest weed seed control</span></a></footer>
+          </article></li>
+          <li><article data-priority="false">
+            <div class="tags"><span class="tag">Corn</span><span class="tag">Soybean</span><span class="tag">Cotton</span></div>
+            <h3>U.S. county survey of herbicide-resistant weeds</h3>
+            <p class="meta"><time datetime="2026-12-15">Dec 15, 2026</time> · Weed Technology · <span class="stage">Accepted manuscript</span></p>
+            <p class="summary">Flessner et al. compiled a U.S. county-level baseline of where herbicide-resistant weeds were reported in these crops using 2017–18 survey data.</p>
+            <footer><a href="https://www.cambridge.org/core/journals/weed-technology/accepted-manuscripts#:~:text=Survey%20of%20United%20States%20counties%20and%20area%20affected%20by%20herbicide">Publisher listing<span class="sr-only"> for U.S. county survey of herbicide-resistant weeds</span></a></footer>
+          </article></li>
+          <li><article data-priority="false">
+            <div class="tags"><span class="tag">Soybean</span></div>
+            <h3>Herbicide-resistant horseweed in Connecticut and New York</h3>
+            <p class="meta"><time datetime="2026-12-15">Dec 15, 2026</time> · Weed Technology · <span class="stage">Accepted manuscript</span></p>
+            <p class="summary">Chen et al. confirmed herbicide resistance in horseweed populations from Connecticut and New York and evaluated alternative controls in greenhouse trials.</p>
+            <footer><a href="https://www.cambridge.org/core/journals/weed-technology/accepted-manuscripts#:~:text=Characterization%20and%20Control%20of%20Glyphosate">Publisher listing<span class="sr-only"> for Herbicide-resistant horseweed in Connecticut and New York</span></a></footer>
+          </article></li>
+          <li><article data-priority="false">
+            <div class="tags"><span class="tag">Wheat</span></div>
+            <h3>Wheat and weed responses to soil amelioration</h3>
+            <p class="meta"><time datetime="2026-12-15">Dec 15, 2026</time> · Weed Science · <span class="stage">Accepted manuscript</span></p>
+            <p class="summary">Peerzada et al. tested how simulated soil amelioration affected wheat and competing weeds in three Western Australian soils. Responses varied by soil and weed species.</p>
+            <footer><a href="https://www.cambridge.org/core/journals/weed-science/accepted-manuscripts#:~:text=Species%2Dspecific%20weed%20and%20wheat%20growth%20responses">Publisher listing<span class="sr-only"> for Wheat and weed responses to soil amelioration</span></a></footer>
+          </article></li>
+          <li><article data-priority="false">
+            <div class="tags"><span class="tag">Alfalfa</span></div>
+            <h3>Weed communities in Atlantic Canadian forage fields</h3>
+            <p class="meta"><time datetime="2026-12-15">Dec 15, 2026</time> · Weed Science · <span class="stage">Accepted manuscript</span></p>
+            <p class="summary">McKenzie-Gopsill and Anderson surveyed Nova Scotia forage fields, many in alfalfa or alfalfa–grass mixtures, and related weed communities to cutting, fertility, and weed management practices.</p>
+            <footer><a href="https://www.cambridge.org/core/journals/weed-science/accepted-manuscripts#:~:text=Weed%20communities%20and%20their%20relation%20to%20management%20practices">Publisher listing<span class="sr-only"> for Weed communities in Atlantic Canadian forage fields</span></a></footer>
+          </article></li>
+          <li><article data-priority="false">
+            <div class="tags"><span class="tag">Corn</span></div>
+            <h3>Postemergence weed control in Wisconsin corn</h3>
+            <p class="meta"><time datetime="2026-12-14">Dec 14, 2026</time> · Weed Technology · <span class="stage">Accepted manuscript</span></p>
+            <p class="summary">Zhu et al. evaluated postemergence weed control alternatives for corn in Wisconsin areas where atrazine is prohibited.</p>
+            <footer><a href="https://www.cambridge.org/core/journals/weed-technology/article/evaluation-of-synergistic-postemergence-psii-and-hppdinhibitor-corn-herbicide-tank-mixes-for-broadspectrum-control-of-troublesome-broadleaf-and-grass-species-in-wisconsin-atrazineprohibited-areas/8AA74670C3E996B3DAC500D541015BF6">Read the article<span class="sr-only"> for Postemergence weed control in Wisconsin corn</span></a></footer>
+          </article></li>
+          <li><article data-priority="false">
+            <div class="tags"><span class="tag">Cotton</span></div>
+            <h3>Cotton thrips, variety, and acephate</h3>
+            <p class="meta"><time datetime="2026-12-10">Dec 10, 2026</time> · Journal of Economic Entomology · <span class="stage">Advance article</span></p>
+            <p class="summary">Wang et al. studied how cotton variety and acephate affected thrips species composition across the southeastern United States.</p>
+            <footer><a href="https://doi.org/10.1093/jee/toag359">Read the article<span class="sr-only"> for Cotton thrips, variety, and acephate</span></a></footer>
+          </article></li>
+          <li><article data-priority="false">
+            <div class="tags"><span class="tag">Wheat</span></div>
+            <h3>Italian ryegrass herbicide susceptibility in North Carolina</h3>
+            <p class="meta"><time datetime="2026-12-09">Dec 9, 2026</time> · Weed Technology · <span class="stage">Published</span></p>
+            <p class="summary">Contreras et al. screened 118 North Carolina Italian ryegrass populations in greenhouse trials. Nearly half showed poor or failed control with each of the two preemergence herbicides tested, flumioxazin and pyroxasulfone. Reduced susceptibility was widespread across the state.</p>
+            <footer><a href="https://doi.org/10.1017/wet.2026.10165">Read the article<span class="sr-only"> for Italian ryegrass herbicide susceptibility in North Carolina</span></a></footer>
+          </article></li>
+          <li><article data-priority="true">
+            <div class="tags"><span class="tag">Soybean</span><span class="tag priority">Priority</span></div>
+            <h3>First report of soybean red crown rot in Ohio</h3>
+            <p class="meta"><time datetime="2026-12-07">Dec 7, 2026</time> · Plant Health Progress · <span class="stage">First Look</span></p>
+            <p class="summary">Calderon-Delgado et al. reported the first confirmed red crown rot in Ohio soybeans. At two Delaware County sites, symptomatic plants had lower yields than nearby asymptomatic plants.</p>
+            <footer><a href="https://doi.org/10.1094/PHP-07-26-0151-SC">Read the article<span class="sr-only"> for First report of soybean red crown rot in Ohio</span></a></footer>
+          </article></li>
+          <li><article data-priority="true">
+            <div class="tags"><span class="tag">Wheat</span><span class="tag priority">Priority</span></div>
+            <h3>Biological control of Fusarium crown rot in wheat</h3>
+            <p class="meta"><time datetime="2026-12-06">Dec 6, 2026</time> · Plant Disease · <span class="stage">First Look</span></p>
+            <p class="summary">Idris et al. evaluated a beneficial bacterium for biological control of Fusarium crown rot in wheat.</p>
+            <footer><a href="https://doi.org/10.1094/PDIS-09-26-1788-RE">Read the article<span class="sr-only"> for Biological control of Fusarium crown rot in wheat</span></a></footer>
+          </article></li>
+          <li><article data-priority="false">
+            <div class="tags"><span class="tag">Cotton</span></div>
+            <h3>Factors associated with Verticillium wilt in cotton</h3>
+            <p class="meta"><time datetime="2026-12-06">Dec 6, 2026</time> · Plant Disease · <span class="stage">First Look</span></p>
+            <p class="summary">Yu et al. used multiyear Australian field data to examine how weather and cotton genetics were associated with wilt symptoms at different growth stages.</p>
+            <footer><a href="https://doi.org/10.1094/PDIS-08-26-1632-RE">Read the article<span class="sr-only"> for Factors associated with Verticillium wilt in cotton</span></a></footer>
+          </article></li>
+          <li><article data-priority="false">
+            <div class="tags"><span class="tag">Corn</span></div>
+            <h3>A test for corn cyst nematode</h3>
+            <p class="meta"><time datetime="2026-12-06">Dec 6, 2026</time> · Plant Disease · <span class="stage">First Look</span></p>
+            <p class="summary">Li et al. evaluated a portable test for identifying corn cyst nematode to support field surveillance.</p>
+            <footer><a href="https://doi.org/10.1094/PDIS-04-26-0793-RE">Read the article<span class="sr-only"> for A test for corn cyst nematode</span></a></footer>
+          </article></li>
+        </ul>
+        <p class="empty" id="empty" hidden>No articles match these filters. Try a different search or clear the filters.</p>
+      </section>
+    </div>
+    <div class="notes">
+      <section aria-labelledby="journals">
+        <h2 id="journals">Journals and coverage</h2>
+        <p id="coverage">Checks covered all 11 journals through available publisher listings and indexed copies. Some APS and Wiley sources, the Journal of Insect Science advance listing, and Crossref had limited or unavailable coverage.</p>
+        <ul class="source-list" role="list">
+          <li><a href="https://apsjournals.apsnet.org/journal/pdis">Plant Disease</a></li>
+          <li><a href="https://apsjournals.apsnet.org/journal/php">Plant Health Progress</a></li>
+          <li><a href="https://apsjournals.apsnet.org/journal/phytofr">PhytoFrontiers</a></li>
+          <li><a href="https://acsess.onlinelibrary.wiley.com/journal/23743832">Crop, Forage &amp; Turfgrass Management</a></li>
+          <li><a href="https://acsess.onlinelibrary.wiley.com/journal/14350645">Agronomy Journal</a></li>
+          <li><a href="https://academic.oup.com/jipm">Journal of Integrated Pest Management</a></li>
+          <li><a href="https://academic.oup.com/jee">Journal of Economic Entomology</a></li>
+          <li><a href="https://academic.oup.com/jinsectscience">Journal of Insect Science</a></li>
+          <li><a href="https://academic.oup.com/ee">Environmental Entomology</a></li>
+          <li><a href="https://www.cambridge.org/core/journals/weed-science">Weed Science</a></li>
+          <li><a href="https://www.cambridge.org/core/journals/weed-technology">Weed Technology</a></li>
+        </ul>
+      </section>
+      <section aria-labelledby="accessibility">
+        <h2 id="accessibility">Accessibility</h2>
+        <p>Use Tab to move between controls and links. The first link skips to the main content. Screen readers receive the matching article count as you filter. Crops, priority, and publication stage have text labels. Article links include the title for context.</p>
+      </section>
+    </div>
+  </main>
+  <script type="application/json" id="watch-data">
 {
-  "mode": "snapshot",
+  "mode": "public",
   "checked": "December 16, 2026, 9:54 a.m. CST",
   "coverage": "Checks covered all 11 journals through available publisher listings and indexed copies. Some APS and Wiley sources, the Journal of Insect Science advance listing, and Crossref had limited or unavailable coverage.",
   "articles": [
@@ -367,118 +598,133 @@ details p { max-width: 75ch; }
     ]
   ]
 }
-</script>
-<script>
-"use strict";
+  </script>
+  <script>
+    "use strict";
 
-function initialize(data) {
-  const filters = document.getElementById("filters");
-  const query = document.getElementById("query");
-  const crop = document.getElementById("crop");
-  const stage = document.getElementById("stage");
-  const results = document.getElementById("results");
-  const empty = document.getElementById("empty");
-  const count = document.getElementById("count");
-  const dateFormat = new Intl.DateTimeFormat("en-US", {dateStyle: "medium", timeZone: "UTC"});
-  const cropNames = {
-    corn: ["Corn", "maize", "Zea mays"],
-    soybean: ["Soybean", "soybeans", "soya", "Glycine max"],
-    wheat: ["Wheat", "Triticum"],
-    alfalfa: ["Alfalfa", "lucerne", "Medicago sativa"],
-    cotton: ["Cotton", "Gossypium"],
-    barley: ["Barley", "Hordeum vulgare"]
-  };
-
-  function node(tag, value, className) {
-    const item = document.createElement(tag);
-    item.textContent = value;
-    if (className) item.className = className;
-    return item;
-  }
-
-  function link(label, url) {
-    const item = node("a", label);
-    const parsed = new URL(url);
-    if (parsed.protocol === "https:") item.href = parsed.href;
-    return item;
-  }
-
-  function normalize(value) {
-    return value.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
-  }
-
-  function card(article) {
-    const item = document.createElement("article");
-    const tags = node("div", "", "tags");
-    for (const key of article.crops) tags.append(node("span", cropNames[key][0], "tag"));
-    if (article.priority) tags.append(node("span", "Priority", "tag priority"));
-    const date = node("time", dateFormat.format(new Date(article.date)));
-    date.dateTime = article.date;
-    const meta = node("p", "", "meta");
-    meta.append(date, " · ", article.journal, " · ", article.stage);
-    const footer = document.createElement("footer");
-    const source = link(article.linkText, article.url);
-    source.setAttribute("aria-label", article.linkText + " for " + article.title);
-    footer.append(source);
-    item.append(tags, node("h3", article.title), meta, node("p", article.summary), footer);
-    return item;
-  }
-
-  const searchable = [...data.articles].sort((a, b) => b.date.localeCompare(a.date)).map(article => ({
-    article,
-    haystack: normalize([
-      article.title, article.topic, article.summary, article.journal, article.stage,
-      ...article.crops.flatMap(key => cropNames[key])
-    ].join(" "))
-  }));
-
-  function render() {
-    const words = normalize(query.value).split(" ").filter(Boolean);
-    const matches = searchable.filter(({article, haystack}) => {
-      const publicationStage = article.stage === "Published" ? "published" : "early";
-      return (!crop.value || article.crops.includes(crop.value)) &&
-        (!stage.value || stage.value === publicationStage) &&
-        words.every(word => haystack.includes(word));
-    });
-    results.replaceChildren(...matches.map(({article}) => card(article)));
-    empty.hidden = matches.length > 0;
-    count.textContent = matches.length === 1 ? "1 article" : matches.length + " articles";
-  }
-
-  document.getElementById("status").textContent = data.mode === "snapshot"
-    ? "Snapshot · Sources checked " + data.checked
-    : "Sources checked " + data.checked;
-  document.getElementById("coverage").textContent = data.coverage;
-  const sources = document.getElementById("sources");
-  for (const [title, url] of data.sources) {
-    const item = document.createElement("li");
-    item.append(link(title, url));
-    sources.append(item);
-  }
-
-  filters.addEventListener("submit", event => event.preventDefault());
-  filters.addEventListener("input", render);
-  filters.addEventListener("reset", () => requestAnimationFrame(render));
-  filters.hidden = false;
-  render();
-}
-
-async function loadArticles() {
-  try {
-    const response = await fetch("./articles.json", { cache: "no-cache" });
-    if (!response.ok) throw new Error("The article feed is unavailable");
-    const data = await response.json();
-    if (!Array.isArray(data.articles) || !Array.isArray(data.sources)) {
-      throw new Error("The article feed is incomplete");
-    }
-    return data;
-  } catch {
     const snapshot = JSON.parse(document.getElementById("watch-data").textContent);
-    return snapshot;
-  }
-}
+    const byId = id => document.getElementById(id);
+    const filters = byId("filters");
+    const query = byId("query");
+    const crop = byId("crop");
+    const stage = byId("stage");
+    const results = byId("results");
+    const count = byId("count");
+    const cropNames = {
+      corn: ["Corn", "maize", "Zea mays"],
+      soybean: ["Soybean", "soybeans", "soya", "Glycine max"],
+      wheat: ["Wheat", "Triticum"],
+      alfalfa: ["Alfalfa", "lucerne", "Medicago sativa"],
+      cotton: ["Cotton", "Gossypium"],
+      barley: ["Barley", "Hordeum vulgare"]
+    };
+    const dateFormat = new Intl.DateTimeFormat("en-US", { dateStyle: "medium", timeZone: "UTC" });
 
-loadArticles().then(initialize);
-</script>
+    function node(tag, value = "", className = "") {
+      const item = document.createElement(tag);
+      item.textContent = value;
+      item.className = className;
+      return item;
+    }
+
+    function link(label, url) {
+      const item = node("a", label);
+      const parsed = new URL(url);
+      if (parsed.protocol === "https:") item.href = parsed.href;
+      return item;
+    }
+
+    function normalize(value) {
+      return value.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "")
+        .replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+    }
+
+    function createCard(entry) {
+      const listItem = node("li");
+      const article = node("article");
+      article.dataset.priority = String(entry.priority);
+      const tags = node("div", "", "tags");
+      for (const key of entry.crops) tags.append(node("span", cropNames[key][0], "tag"));
+      if (entry.priority) tags.append(node("span", "Priority", "tag priority"));
+
+      const time = node("time", dateFormat.format(new Date(entry.date)));
+      time.dateTime = entry.date;
+      const meta = node("p", "", "meta");
+      meta.append(time, " · ", entry.journal, " · ", node("span", entry.stage, "stage"));
+
+      const source = link(entry.linkText, entry.url);
+      source.append(node("span", " for " + entry.title, "sr-only"));
+      const footer = node("footer");
+      footer.append(source);
+
+      article.append(tags, node("h3", entry.title), meta, node("p", entry.summary, "summary"), footer);
+      listItem.append(article);
+      return listItem;
+    }
+
+    function buildSearchIndex(entries, cards) {
+      return entries.map((entry, index) => ({
+        card: cards[index],
+        published: entry.stage === "Published",
+        crops: entry.crops,
+        text: normalize([
+          entry.title, entry.topic, entry.summary, entry.journal, entry.stage,
+          ...entry.crops.flatMap(key => cropNames[key])
+        ].join(" "))
+      }));
+    }
+
+    let searchIndex = buildSearchIndex(snapshot.articles, results.children);
+    function filterArticles() {
+      const words = normalize(query.value).split(" ").filter(Boolean);
+      let matches = 0;
+      for (const entry of searchIndex) {
+        const visible = (!crop.value || entry.crops.includes(crop.value)) &&
+          (!stage.value || stage.value === (entry.published ? "published" : "early")) &&
+          words.every(word => entry.text.includes(word));
+        entry.card.hidden = !visible;
+        if (visible) matches += 1;
+      }
+      const label = matches === 1 ? "1 article" : matches + " articles";
+      if (count.textContent !== label) count.textContent = label;
+      byId("empty").hidden = matches > 0;
+    }
+
+    async function refreshFeed() {
+      const response = await fetch("./articles.json", {
+        cache: "no-cache",
+        signal: AbortSignal.timeout(7000)
+      });
+      if (!response.ok) throw new Error("Article feed unavailable");
+      const data = await response.json();
+      if (!Array.isArray(data.articles) || typeof data.checked !== "string" ||
+          typeof data.coverage !== "string") throw new Error("Incomplete article feed");
+
+      const entries = [...data.articles].sort((a, b) => b.date.localeCompare(a.date));
+      const cards = entries.map(createCard);
+      const nextIndex = buildSearchIndex(entries, cards);
+      const activeHref = results.contains(document.activeElement) ? document.activeElement.href : null;
+      results.replaceChildren(...cards);
+      searchIndex = nextIndex;
+      filterArticles();
+      byId("feed-note").textContent = "Sources checked " + data.checked + ".";
+      byId("coverage").textContent = data.coverage;
+      if (activeHref) {
+        const matchingLink = Array.from(results.querySelectorAll("li:not([hidden]) a"))
+          .find(item => item.href === activeHref);
+        (matchingLink || byId("articles-title")).focus();
+      }
+    }
+
+    filters.addEventListener("submit", event => event.preventDefault());
+    filters.addEventListener("input", filterArticles);
+    filters.addEventListener("reset", () => requestAnimationFrame(filterArticles));
+    byId("filter-panel").hidden = false;
+    if (snapshot.mode === "public") {
+      refreshFeed().catch(() => {
+        byId("feed-note").textContent = "Live feed unavailable. Showing the snapshot from " + snapshot.checked + ".";
+      });
+    }
+  </script>
 </body>
 </html>
