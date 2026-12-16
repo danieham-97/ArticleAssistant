@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 16, 2026, 10:54 a.m. CST",
-  "coverage": "Checked all 11 journals through publisher listings or indexed publisher copies. Cambridge early and current listings and Wiley and Oxford current issues were available. Direct APS listings, Wiley early listings and feeds, the Journal of Insect Science advance listing, and Crossref were unavailable.",
+  "checked": "December 16, 2026, 11:13 a.m. CST",
+  "coverage": "Added-source check covered 3 supplemental journals and 6 institutional sources through publisher listings or public indexes. Direct Phytopathology First Look and some Texas A&M pages were unavailable, so indexed copies provided partial coverage. The core journals were checked earlier today, with direct APS listings, Wiley early feeds, the Journal of Insect Science advance listing, and Crossref unavailable in that scan.",
   "articles": [
     {
       "title": "Soybean preemergence herbicides with a seed oil adjuvant",
@@ -118,6 +118,34 @@
       "url": "https://www.cambridge.org/core/journals/weed-technology/article/evaluation-of-synergistic-postemergence-psii-and-hppdinhibitor-corn-herbicide-tank-mixes-for-broadspectrum-control-of-troublesome-broadleaf-and-grass-species-in-wisconsin-atrazineprohibited-areas/8AA74670C3E996B3DAC500D541015BF6"
     },
     {
+      "title": "Wheat stem sawfly expands in southwest Nebraska",
+      "date": "2026-12-14",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Wheat stem sawfly and scouting",
+      "priority": false,
+      "summary": "Nebraska Extension confirmed wheat stem sawfly in Chase and Dundy counties in 2026 and published scouting guidance with local observations on natural enemies.",
+      "journal": "Nebraska Extension CropWatch",
+      "stage": "Extension update",
+      "linkText": "Read the update",
+      "url": "https://cropwatch.unl.edu/wheat-stem-sawfly-continues-spread-southwest-nebraska/"
+    },
+    {
+      "title": "Common smut in Ethiopian grain and seed maize",
+      "date": "2026-12-12",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Common smut",
+      "priority": false,
+      "summary": "Haile et al. examined where and when common smut occurs and which factors are associated with it in Ethiopian grain and seed maize systems. Publisher listing and title only.",
+      "journal": "Crop Protection",
+      "stage": "Journal pre-proof",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1016/j.cropro.2026.108004"
+    },
+    {
       "title": "Cotton thrips, variety, and acephate",
       "date": "2026-12-10",
       "crops": [
@@ -200,6 +228,20 @@
       "stage": "First Look",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1094/PDIS-04-26-0793-RE"
+    },
+    {
+      "title": "Iowa’s 2026 soybean foliar fungicide trials",
+      "date": "2026-12-02",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Foliar disease and fungicides",
+      "priority": true,
+      "summary": "Iowa State Extension reported soybean fungicide trials at six research farms. Disease pressure was low, with Septoria brown spot at all locations and frogeye leaf spot detected at one.",
+      "journal": "Iowa State Extension Integrated Crop Management",
+      "stage": "Extension update",
+      "linkText": "Read the update",
+      "url": "https://crops.extension.iastate.edu/post/statewide-evaluation-foliar-fungicides-soybeans-2026-iowa"
     }
   ],
   "sources": [
@@ -246,6 +288,42 @@
     [
       "Weed Technology",
       "https://www.cambridge.org/core/journals/weed-technology"
+    ],
+    [
+      "Phytopathology",
+      "https://apsjournals.apsnet.org/journal/phyto"
+    ],
+    [
+      "Crop Protection",
+      "https://www.sciencedirect.com/journal/crop-protection"
+    ],
+    [
+      "Pest Management Science",
+      "https://scijournals.onlinelibrary.wiley.com/journal/15264998"
+    ],
+    [
+      "Crop Protection Network",
+      "https://cropprotectionnetwork.org/library/"
+    ],
+    [
+      "Iowa State Extension Integrated Crop Management",
+      "https://crops.extension.iastate.edu/cropnews"
+    ],
+    [
+      "Nebraska Extension CropWatch",
+      "https://cropwatch.unl.edu/"
+    ],
+    [
+      "University of Minnesota Extension Crop News",
+      "https://blog-crop-news.extension.umn.edu/"
+    ],
+    [
+      "Texas A&M AgriLife Extension Field Crop IPM",
+      "https://southtexas.tamu.edu/programs-and-services/ipm/"
+    ],
+    [
+      "USDA Agricultural Research Service",
+      "https://www.ars.usda.gov/research/publications/publications-latest/"
     ]
   ]
 }
