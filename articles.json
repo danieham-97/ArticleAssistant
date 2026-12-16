@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 16, 2026, 2:57 p.m. CST",
-  "coverage": "Checked all 11 core journals, three listed supplemental journals, and six listed institutional sources for Dec 9–16, and searched additional journals and Extension sources. Coverage was partial. Core checks used Cambridge and Oxford listings, Wiley current issues, and indexed APS results. Supplemental checks used the Pest Management Science current issue and indexed Phytopathology and Crop Protection results. Institutional checks used Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA listings and a Texas A&M index search. Direct APS and Crop Protection listings, several early-publication paths, Texas A&M listings, and Crossref were unavailable.",
+  "checked": "December 16, 2026, 3:55 p.m. CST",
+  "coverage": "Checked all 11 core journals, three supplemental journals, and six listed institutional sources for Dec 9–16, with additional journal and Extension searches. Coverage was partial. Core checks used Cambridge and Oxford listings, Wiley current issues, and indexed APS listings. Supplemental checks used Crop Protection’s in-press and issue listings, Pest Management Science’s current issue and Early View, and indexed Phytopathology listings. Institutional checks used Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA listings, plus a Texas A&M index search. Direct APS and Texas A&M listings, several Wiley and Oxford early-publication paths, and Crossref were unavailable.",
   "articles": [
     {
       "title": "Soybean preemergence herbicides with a seed oil adjuvant",
@@ -44,8 +44,8 @@
       "summary": "Flessner et al. compiled a U.S. county-level baseline of where herbicide-resistant weeds were reported in these crops using 2017–18 survey data.",
       "journal": "Weed Technology",
       "stage": "Accepted manuscript",
-      "linkText": "Publisher listing",
-      "url": "https://www.cambridge.org/core/journals/weed-technology/accepted-manuscripts#:~:text=Survey%20of%20United%20States%20counties%20and%20area%20affected%20by%20herbicide"
+      "linkText": "Read the article",
+      "url": "https://www.cambridge.org/core/journals/weed-technology/article/survey-of-united-states-counties-and-area-affected-by-herbicideresistant-weeds-in-soybean-corn-and-cotton-in-2017/A9D3CE216079295CAE48B937CCDBCBC4"
     },
     {
       "title": "Herbicide-resistant horseweed in Connecticut and New York",
@@ -100,8 +100,8 @@
       "summary": "Sharma et al. evaluated fall termination of glyphosate-resistant alfalfa and control of volunteers in the following sugar beet crop. Earlier termination reduced competition and helped protect sugar beet yield in the study.",
       "journal": "Weed Technology",
       "stage": "Accepted manuscript",
-      "linkText": "Publisher listing",
-      "url": "https://www.cambridge.org/core/journals/weed-technology/accepted-manuscripts#:~:text=Volunteer%20Glyphosate%2Dresistant%20Alfalfa%20Interference"
+      "linkText": "Read the article",
+      "url": "https://www.cambridge.org/core/journals/weed-technology/article/volunteer-glyphosateresistant-alfalfa-interference-and-management-in-sugar-beet/1758824FE22D52DB97B737CF4467CBD0"
     },
     {
       "title": "Postemergence weed control in Wisconsin corn",
