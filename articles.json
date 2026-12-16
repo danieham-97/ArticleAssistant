@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 16, 2026, 4:55 p.m. CST",
-  "coverage": "Checked all 11 core journals, three supplemental journals, and six listed institutional sources for Dec 9–16, plus additional research and Extension searches. Coverage was partial. Core checks used Cambridge and Oxford listings, Wiley current issues, and indexed APS results. Supplemental checks used Crop Protection’s in-press and issue listings, Pest Management Science’s Early View and current issue, and indexed Phytopathology results. Institutional checks used Crop Protection Network, Iowa State, Nebraska, Minnesota, USDA, and the Texas Row Crops Newsletter homepage, with an index search for Texas A&M field-crop IPM. Direct APS listings, several Wiley and Oxford early-publication paths, the Texas A&M field-crop IPM listing, and Crossref were unavailable.",
+  "checked": "December 16, 2026, 5:55 p.m. CST",
+  "coverage": "Checked all 11 core journals, three supplemental journals, and six listed institutional sources for Dec 9–16, with additional journal and Extension searches. Coverage was partial. Core checks used Cambridge and Oxford listings, Wiley current issues, and indexed APS listings. Supplemental checks used Crop Protection’s in-press and issue listings, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. Institutional checks used Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA listings, with a Texas A&M index search. Direct APS and Texas A&M listings, some Wiley and Oxford early-publication paths, and Crossref were unavailable.",
   "articles": [
     {
       "title": "Regional insecticide performance against soybean stink bugs in Brazil",
@@ -30,6 +30,34 @@
       "stage": "Accepted manuscript",
       "linkText": "Publisher listing",
       "url": "https://www.cambridge.org/core/journals/weed-technology/accepted-manuscripts#:~:text=Effect%20of%20Esterified%20Seed%20Oil%20Adjuvant"
+    },
+    {
+      "title": "Biological control of fall armyworm in sweet and field corn",
+      "date": "2026-12-16",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Fall armyworm and biological control",
+      "priority": false,
+      "summary": "Rajchanuwong et al. evaluated three biological treatments for fall armyworm in Thai sweet corn and field corn. Effects on larval numbers and crop damage varied by crop and season.",
+      "journal": "Crop Protection",
+      "stage": "Journal pre-proof",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1016/j.cropro.2026.108013"
+    },
+    {
+      "title": "Pink bollworm and jassid surveillance in Indian cotton",
+      "date": "2026-12-16",
+      "crops": [
+        "cotton"
+      ],
+      "topic": "Insect pests and scouting",
+      "priority": false,
+      "summary": "Malik et al. analyzed seven years of cotton scouting records in Maharashtra, India. Jassids were more abundant than pink bollworm in most years and were observed across a wider area.",
+      "journal": "Frontiers in Plant Science",
+      "stage": "Accepted manuscript",
+      "linkText": "Read the article",
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.2023586/abstract"
     },
     {
       "title": "Palmer amaranth seed loss and harvest weed seed control",
@@ -100,8 +128,8 @@
       "summary": "McKenzie-Gopsill and Anderson surveyed Nova Scotia forage fields, many in alfalfa or alfalfa–grass mixtures, and related weed communities to cutting, fertility, and weed management practices.",
       "journal": "Weed Science",
       "stage": "Accepted manuscript",
-      "linkText": "Publisher listing",
-      "url": "https://www.cambridge.org/core/journals/weed-science/accepted-manuscripts#:~:text=Weed%20communities%20and%20their%20relation%20to%20management%20practices"
+      "linkText": "Read the article",
+      "url": "https://www.cambridge.org/core/journals/weed-science/article/weed-communities-and-their-relation-to-management-practices-on-forage-land-in-atlantic-canada/9F3700AB79D442DE91ECCCC2F650CE38"
     },
     {
       "title": "Terminating glyphosate-resistant alfalfa before sugar beet",
@@ -116,6 +144,21 @@
       "stage": "Accepted manuscript",
       "linkText": "Read the article",
       "url": "https://www.cambridge.org/core/journals/weed-technology/article/volunteer-glyphosateresistant-alfalfa-interference-and-management-in-sugar-beet/1758824FE22D52DB97B737CF4467CBD0"
+    },
+    {
+      "title": "Experimental herbicide screening in wheat and cotton",
+      "date": "2026-12-15",
+      "crops": [
+        "wheat",
+        "cotton"
+      ],
+      "topic": "Herbicides and weeds",
+      "priority": false,
+      "summary": "Miao et al. screened experimental herbicides for weed control. The lead compound showed better wheat and cotton tolerance than diflufenican in crop safety tests.",
+      "journal": "Pest Management Science",
+      "stage": "Early View",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1002/ps.71577"
     },
     {
       "title": "Postemergence weed control in Wisconsin corn",
