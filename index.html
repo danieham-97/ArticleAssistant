@@ -131,7 +131,7 @@ details p { max-width: 75ch; }
 </main>
 <script type="application/json" id="watch-data">
 {
-  "mode": "public",
+  "mode": "snapshot",
   "checked": "December 16, 2026, 9:54 a.m. CST",
   "coverage": "Checks covered all 11 journals through available publisher listings and indexed copies. Some APS and Wiley sources, the Journal of Insect Science advance listing, and Crossref had limited or unavailable coverage.",
   "articles": [
@@ -371,96 +371,114 @@ details p { max-width: 75ch; }
 <script>
 "use strict";
 
-const data = JSON.parse(document.getElementById("watch-data").textContent);
-const filters = document.getElementById("filters");
-const query = document.getElementById("query");
-const crop = document.getElementById("crop");
-const stage = document.getElementById("stage");
-const results = document.getElementById("results");
-const empty = document.getElementById("empty");
-const count = document.getElementById("count");
-const dateFormat = new Intl.DateTimeFormat("en-US", {dateStyle: "medium", timeZone: "UTC"});
-const cropNames = {
-  corn: ["Corn", "maize", "Zea mays"],
-  soybean: ["Soybean", "soybeans", "soya", "Glycine max"],
-  wheat: ["Wheat", "Triticum"],
-  alfalfa: ["Alfalfa", "lucerne", "Medicago sativa"],
-  cotton: ["Cotton", "Gossypium"],
-  barley: ["Barley", "Hordeum vulgare"]
-};
+function initialize(data) {
+  const filters = document.getElementById("filters");
+  const query = document.getElementById("query");
+  const crop = document.getElementById("crop");
+  const stage = document.getElementById("stage");
+  const results = document.getElementById("results");
+  const empty = document.getElementById("empty");
+  const count = document.getElementById("count");
+  const dateFormat = new Intl.DateTimeFormat("en-US", {dateStyle: "medium", timeZone: "UTC"});
+  const cropNames = {
+    corn: ["Corn", "maize", "Zea mays"],
+    soybean: ["Soybean", "soybeans", "soya", "Glycine max"],
+    wheat: ["Wheat", "Triticum"],
+    alfalfa: ["Alfalfa", "lucerne", "Medicago sativa"],
+    cotton: ["Cotton", "Gossypium"],
+    barley: ["Barley", "Hordeum vulgare"]
+  };
 
-function node(tag, value, className) {
-  const item = document.createElement(tag);
-  item.textContent = value;
-  if (className) item.className = className;
-  return item;
+  function node(tag, value, className) {
+    const item = document.createElement(tag);
+    item.textContent = value;
+    if (className) item.className = className;
+    return item;
+  }
+
+  function link(label, url) {
+    const item = node("a", label);
+    const parsed = new URL(url);
+    if (parsed.protocol === "https:") item.href = parsed.href;
+    return item;
+  }
+
+  function normalize(value) {
+    return value.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  }
+
+  function card(article) {
+    const item = document.createElement("article");
+    const tags = node("div", "", "tags");
+    for (const key of article.crops) tags.append(node("span", cropNames[key][0], "tag"));
+    if (article.priority) tags.append(node("span", "Priority", "tag priority"));
+    const date = node("time", dateFormat.format(new Date(article.date)));
+    date.dateTime = article.date;
+    const meta = node("p", "", "meta");
+    meta.append(date, " · ", article.journal, " · ", article.stage);
+    const footer = document.createElement("footer");
+    const source = link(article.linkText, article.url);
+    source.setAttribute("aria-label", article.linkText + " for " + article.title);
+    footer.append(source);
+    item.append(tags, node("h3", article.title), meta, node("p", article.summary), footer);
+    return item;
+  }
+
+  const searchable = [...data.articles].sort((a, b) => b.date.localeCompare(a.date)).map(article => ({
+    article,
+    haystack: normalize([
+      article.title, article.topic, article.summary, article.journal, article.stage,
+      ...article.crops.flatMap(key => cropNames[key])
+    ].join(" "))
+  }));
+
+  function render() {
+    const words = normalize(query.value).split(" ").filter(Boolean);
+    const matches = searchable.filter(({article, haystack}) => {
+      const publicationStage = article.stage === "Published" ? "published" : "early";
+      return (!crop.value || article.crops.includes(crop.value)) &&
+        (!stage.value || stage.value === publicationStage) &&
+        words.every(word => haystack.includes(word));
+    });
+    results.replaceChildren(...matches.map(({article}) => card(article)));
+    empty.hidden = matches.length > 0;
+    count.textContent = matches.length === 1 ? "1 article" : matches.length + " articles";
+  }
+
+  document.getElementById("status").textContent = data.mode === "snapshot"
+    ? "Snapshot · Sources checked " + data.checked
+    : "Sources checked " + data.checked;
+  document.getElementById("coverage").textContent = data.coverage;
+  const sources = document.getElementById("sources");
+  for (const [title, url] of data.sources) {
+    const item = document.createElement("li");
+    item.append(link(title, url));
+    sources.append(item);
+  }
+
+  filters.addEventListener("submit", event => event.preventDefault());
+  filters.addEventListener("input", render);
+  filters.addEventListener("reset", () => requestAnimationFrame(render));
+  filters.hidden = false;
+  render();
 }
 
-function link(label, url) {
-  const item = node("a", label);
-  const parsed = new URL(url);
-  if (parsed.protocol === "https:") item.href = parsed.href;
-  return item;
+async function loadArticles() {
+  try {
+    const response = await fetch("./articles.json", { cache: "no-cache" });
+    if (!response.ok) throw new Error("The article feed is unavailable");
+    const data = await response.json();
+    if (!Array.isArray(data.articles) || !Array.isArray(data.sources)) {
+      throw new Error("The article feed is incomplete");
+    }
+    return data;
+  } catch {
+    const snapshot = JSON.parse(document.getElementById("watch-data").textContent);
+    return snapshot;
+  }
 }
 
-function normalize(value) {
-  return value.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
-}
-
-function card(article) {
-  const item = document.createElement("article");
-  const tags = node("div", "", "tags");
-  for (const key of article.crops) tags.append(node("span", cropNames[key][0], "tag"));
-  if (article.priority) tags.append(node("span", "Priority", "tag priority"));
-  const date = node("time", dateFormat.format(new Date(article.date)));
-  date.dateTime = article.date;
-  const meta = node("p", "", "meta");
-  meta.append(date, " · ", article.journal, " · ", article.stage);
-  const footer = document.createElement("footer");
-  const source = link(article.linkText, article.url);
-  source.setAttribute("aria-label", article.linkText + " for " + article.title);
-  footer.append(source);
-  item.append(tags, node("h3", article.title), meta, node("p", article.summary), footer);
-  return item;
-}
-
-const searchable = [...data.articles].sort((a, b) => b.date.localeCompare(a.date)).map(article => ({
-  article,
-  haystack: normalize([
-    article.title, article.topic, article.summary, article.journal, article.stage,
-    ...article.crops.flatMap(key => cropNames[key])
-  ].join(" "))
-}));
-
-function render() {
-  const words = normalize(query.value).split(" ").filter(Boolean);
-  const matches = searchable.filter(({article, haystack}) => {
-    const publicationStage = article.stage === "Published" ? "published" : "early";
-    return (!crop.value || article.crops.includes(crop.value)) &&
-      (!stage.value || stage.value === publicationStage) &&
-      words.every(word => haystack.includes(word));
-  });
-  results.replaceChildren(...matches.map(({article}) => card(article)));
-  empty.hidden = matches.length > 0;
-  count.textContent = matches.length === 1 ? "1 article" : matches.length + " articles";
-}
-
-document.getElementById("status").textContent = data.mode === "snapshot"
-  ? "Snapshot · Sources checked " + data.checked
-  : "Sources checked " + data.checked;
-document.getElementById("coverage").textContent = data.coverage;
-const sources = document.getElementById("sources");
-for (const [title, url] of data.sources) {
-  const item = document.createElement("li");
-  item.append(link(title, url));
-  sources.append(item);
-}
-
-filters.addEventListener("submit", event => event.preventDefault());
-filters.addEventListener("input", render);
-filters.addEventListener("reset", () => requestAnimationFrame(render));
-filters.hidden = false;
-render();
+loadArticles().then(initialize);
 </script>
 </body>
 </html>
