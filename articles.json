@@ -1,8 +1,22 @@
 {
   "mode": "public",
-  "checked": "December 16, 2026, 3:55 p.m. CST",
-  "coverage": "Checked all 11 core journals, three supplemental journals, and six listed institutional sources for Dec 9–16, with additional journal and Extension searches. Coverage was partial. Core checks used Cambridge and Oxford listings, Wiley current issues, and indexed APS listings. Supplemental checks used Crop Protection’s in-press and issue listings, Pest Management Science’s current issue and Early View, and indexed Phytopathology listings. Institutional checks used Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA listings, plus a Texas A&M index search. Direct APS and Texas A&M listings, several Wiley and Oxford early-publication paths, and Crossref were unavailable.",
+  "checked": "December 16, 2026, 4:55 p.m. CST",
+  "coverage": "Checked all 11 core journals, three supplemental journals, and six listed institutional sources for Dec 9–16, plus additional research and Extension searches. Coverage was partial. Core checks used Cambridge and Oxford listings, Wiley current issues, and indexed APS results. Supplemental checks used Crop Protection’s in-press and issue listings, Pest Management Science’s Early View and current issue, and indexed Phytopathology results. Institutional checks used Crop Protection Network, Iowa State, Nebraska, Minnesota, USDA, and the Texas Row Crops Newsletter homepage, with an index search for Texas A&M field-crop IPM. Direct APS listings, several Wiley and Oxford early-publication paths, the Texas A&M field-crop IPM listing, and Crossref were unavailable.",
   "articles": [
+    {
+      "title": "Regional insecticide performance against soybean stink bugs in Brazil",
+      "date": "2026-12-16",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Stink bugs and insecticides",
+      "priority": true,
+      "summary": "Dos Santos et al. analyzed historical insecticide trials from 15 Brazilian soybean sites. Control of the Neotropical stink bug generally performed better in southern than in central locations. The study did not establish what caused that difference.",
+      "journal": "Neotropical Entomology",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1007/s13744-026-01452-0"
+    },
     {
       "title": "Soybean preemergence herbicides with a seed oil adjuvant",
       "date": "2026-12-16",
