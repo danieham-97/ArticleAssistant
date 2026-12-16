@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 16, 2026, 11:13 a.m. CST",
-  "coverage": "Added-source check covered 3 supplemental journals and 6 institutional sources through publisher listings or public indexes. Direct Phytopathology First Look and some Texas A&M pages were unavailable, so indexed copies provided partial coverage. The core journals were checked earlier today, with direct APS listings, Wiley early feeds, the Journal of Insect Science advance listing, and Crossref unavailable in that scan.",
+  "checked": "December 16, 2026, 12:54 p.m. CST",
+  "coverage": "Checked 11 core journals, three supplemental journals, and six institutional sources. Coverage was partial. Core checks used Cambridge and Oxford listings, Wiley current issues, and indexed APS copies. Some early listings and Crossref were unavailable. Supplemental checks used Wiley Early View and current issues, indexed Phytopathology listings, and indexed Elsevier results. Institutional checks used Crop Protection Network, Extension, and USDA listings. Texas A&M’s direct listings were unavailable.",
   "articles": [
     {
       "title": "Soybean preemergence herbicides with a seed oil adjuvant",
@@ -28,8 +28,8 @@
       "summary": "Godar et al. studied preharvest desiccation and harvest weed seed control for Palmer amaranth across five Arkansas site-years.",
       "journal": "Weed Technology",
       "stage": "Accepted manuscript",
-      "linkText": "Publisher listing",
-      "url": "https://www.cambridge.org/core/journals/weed-technology/accepted-manuscripts#:~:text=Impact%20of%20Pre%2DHarvest%20Soybean%20Desiccation"
+      "linkText": "Read the article",
+      "url": "https://www.cambridge.org/core/journals/weed-technology/article/impact-of-preharvest-soybean-desiccation-on-palmer-amaranth-seed-shattering-header-loss-and-harvest-weed-seed-control/0FCB84C85B090BC4BBF2CFC47C974DE3"
     },
     {
       "title": "U.S. county survey of herbicide-resistant weeds",
@@ -58,8 +58,8 @@
       "summary": "Chen et al. confirmed herbicide resistance in horseweed populations from Connecticut and New York and evaluated alternative controls in greenhouse trials.",
       "journal": "Weed Technology",
       "stage": "Accepted manuscript",
-      "linkText": "Publisher listing",
-      "url": "https://www.cambridge.org/core/journals/weed-technology/accepted-manuscripts#:~:text=Characterization%20and%20Control%20of%20Glyphosate"
+      "linkText": "Read the article",
+      "url": "https://www.cambridge.org/core/journals/weed-technology/article/characterization-and-control-of-glyphosate-and-alsinhibitorresistant-horseweed-conyza-canadensis-in-connecticut-and-new-york/28C846AE078E76D21F9F516F837AAF8C"
     },
     {
       "title": "Wheat and weed responses to soil amelioration",
