@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
-  <meta name="description" content="Search crop pest management research and early releases from 11 scientific journals.">
+  <meta name="description" content="Search crop pest management research, early releases, Extension updates, and public research resources.">
   <title>Crop Pest Research Watch</title>
   <style>
     :root {
@@ -195,12 +195,12 @@
   <header class="masthead">
     <div class="wrap">
       <nav class="utility" aria-label="Page sections">
-        <a href="#journals">Journals and coverage</a>
+        <a href="#journals">Sources and coverage</a>
         <a href="#accessibility">Accessibility</a>
       </nav>
       <div class="hero">
         <h1>Crop Pest Research Watch</h1>
-        <p>New research and early journal releases on pests, diseases, and weeds in corn, soybean, wheat, alfalfa, cotton, and barley.</p>
+        <p>Journal research, early releases, and Extension updates on pests, diseases, and weeds in corn, soybean, wheat, alfalfa, cotton, and barley.</p>
       </div>
     </div>
   </header>
@@ -338,9 +338,9 @@
     </div>
     <div class="notes">
       <section aria-labelledby="journals">
-        <h2 id="journals">Journals and coverage</h2>
+        <h2 id="journals" tabindex="-1">Sources and coverage</h2>
         <p id="coverage">Checks covered all 11 journals through available publisher listings and indexed copies. Some APS and Wiley sources, the Journal of Insect Science advance listing, and Crossref had limited or unavailable coverage.</p>
-        <ul class="source-list" role="list">
+        <ul class="source-list" role="list" id="source-list">
           <li><a href="https://apsjournals.apsnet.org/journal/pdis">Plant Disease</a></li>
           <li><a href="https://apsjournals.apsnet.org/journal/php">Plant Health Progress</a></li>
           <li><a href="https://apsjournals.apsnet.org/journal/phytofr">PhytoFrontiers</a></li>
@@ -352,6 +352,15 @@
           <li><a href="https://academic.oup.com/ee">Environmental Entomology</a></li>
           <li><a href="https://www.cambridge.org/core/journals/weed-science">Weed Science</a></li>
           <li><a href="https://www.cambridge.org/core/journals/weed-technology">Weed Technology</a></li>
+          <li><a href="https://apsjournals.apsnet.org/journal/phyto">Phytopathology</a></li>
+          <li><a href="https://www.sciencedirect.com/journal/crop-protection">Crop Protection</a></li>
+          <li><a href="https://scijournals.onlinelibrary.wiley.com/journal/15264998">Pest Management Science</a></li>
+          <li><a href="https://cropprotectionnetwork.org/library/">Crop Protection Network</a></li>
+          <li><a href="https://crops.extension.iastate.edu/cropnews">Iowa State Extension Integrated Crop Management</a></li>
+          <li><a href="https://cropwatch.unl.edu/">Nebraska Extension CropWatch</a></li>
+          <li><a href="https://blog-crop-news.extension.umn.edu/">University of Minnesota Extension Crop News</a></li>
+          <li><a href="https://southtexas.tamu.edu/programs-and-services/ipm/">Texas A&amp;M AgriLife Extension Field Crop IPM</a></li>
+          <li><a href="https://www.ars.usda.gov/research/publications/publications-latest/">USDA Agricultural Research Service</a></li>
         </ul>
       </section>
       <section aria-labelledby="accessibility">
@@ -665,7 +674,7 @@
     function buildSearchIndex(entries, cards) {
       return entries.map((entry, index) => ({
         card: cards[index],
-        published: entry.stage === "Published",
+        published: ["Published", "Extension update", "Agency report", "Research network resource"].includes(entry.stage),
         crops: entry.crops,
         text: normalize([
           entry.title, entry.topic, entry.summary, entry.journal, entry.stage,
@@ -690,6 +699,26 @@
       byId("empty").hidden = matches > 0;
     }
 
+    function updateSourceList(list, sources) {
+      if (!Array.isArray(sources)) return;
+      const links = [...list.querySelectorAll("a")];
+      if (links.length === sources.length && sources.every(([name, url], i) =>
+        links[i].textContent === name && links[i].href === url
+      )) return;
+
+      const activeHref = list.contains(document.activeElement) ? document.activeElement.href : null;
+      const items = sources.map(([name, url]) => {
+        const item = node("li");
+        item.append(link(name, url));
+        return item;
+      });
+      list.replaceChildren(...items);
+      if (activeHref) {
+        const matchingLink = [...list.querySelectorAll("a")].find(item => item.href === activeHref);
+        (matchingLink || byId("journals")).focus();
+      }
+    }
+
     async function refreshFeed() {
       const response = await fetch("./articles.json", {
         cache: "no-cache",
@@ -703,6 +732,8 @@
       const entries = [...data.articles].sort((a, b) => b.date.localeCompare(a.date));
       const cards = entries.map(createCard);
       const nextIndex = buildSearchIndex(entries, cards);
+      const sourceList = byId("source-list");
+      updateSourceList(sourceList, data.sources);
       const activeHref = results.contains(document.activeElement) ? document.activeElement.href : null;
       results.replaceChildren(...cards);
       searchIndex = nextIndex;
