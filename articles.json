@@ -1,0 +1,237 @@
+{
+  "mode": "public",
+  "checked": "December 16, 2026, 9:54 a.m. CST",
+  "coverage": "Checks covered all 11 journals through available publisher listings and indexed copies. Some APS and Wiley sources, the Journal of Insect Science advance listing, and Crossref had limited or unavailable coverage.",
+  "articles": [
+    {
+      "title": "Soybean preemergence herbicides with a seed oil adjuvant",
+      "date": "2026-12-16",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Herbicides and weeds",
+      "priority": false,
+      "summary": "Mobli et al. tested whether an esterified seed oil adjuvant affected how long two preemergence soybean herbicide premixes persisted in soil and how well they controlled weeds in Wisconsin.",
+      "journal": "Weed Technology",
+      "stage": "Accepted manuscript",
+      "linkText": "Publisher listing",
+      "url": "https://www.cambridge.org/core/journals/weed-technology/accepted-manuscripts#:~:text=Effect%20of%20Esterified%20Seed%20Oil%20Adjuvant"
+    },
+    {
+      "title": "Palmer amaranth seed loss and harvest weed seed control",
+      "date": "2026-12-15",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Weeds",
+      "priority": false,
+      "summary": "Godar et al. studied preharvest desiccation and harvest weed seed control for Palmer amaranth across five Arkansas site-years.",
+      "journal": "Weed Technology",
+      "stage": "Accepted manuscript",
+      "linkText": "Publisher listing",
+      "url": "https://www.cambridge.org/core/journals/weed-technology/accepted-manuscripts#:~:text=Impact%20of%20Pre%2DHarvest%20Soybean%20Desiccation"
+    },
+    {
+      "title": "U.S. county survey of herbicide-resistant weeds",
+      "date": "2026-12-15",
+      "crops": [
+        "corn",
+        "soybean",
+        "cotton"
+      ],
+      "topic": "Herbicide resistance",
+      "priority": false,
+      "summary": "Flessner et al. compiled a U.S. county-level baseline of where herbicide-resistant weeds were reported in these crops using 2017–18 survey data.",
+      "journal": "Weed Technology",
+      "stage": "Accepted manuscript",
+      "linkText": "Publisher listing",
+      "url": "https://www.cambridge.org/core/journals/weed-technology/accepted-manuscripts#:~:text=Survey%20of%20United%20States%20counties%20and%20area%20affected%20by%20herbicide"
+    },
+    {
+      "title": "Herbicide-resistant horseweed in Connecticut and New York",
+      "date": "2026-12-15",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Herbicide-resistant horseweed",
+      "priority": false,
+      "summary": "Chen et al. confirmed herbicide resistance in horseweed populations from Connecticut and New York and evaluated alternative controls in greenhouse trials.",
+      "journal": "Weed Technology",
+      "stage": "Accepted manuscript",
+      "linkText": "Publisher listing",
+      "url": "https://www.cambridge.org/core/journals/weed-technology/accepted-manuscripts#:~:text=Characterization%20and%20Control%20of%20Glyphosate"
+    },
+    {
+      "title": "Wheat and weed responses to soil amelioration",
+      "date": "2026-12-15",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Weed competition",
+      "priority": false,
+      "summary": "Peerzada et al. tested how simulated soil amelioration affected wheat and competing weeds in three Western Australian soils. Responses varied by soil and weed species.",
+      "journal": "Weed Science",
+      "stage": "Accepted manuscript",
+      "linkText": "Publisher listing",
+      "url": "https://www.cambridge.org/core/journals/weed-science/accepted-manuscripts#:~:text=Species%2Dspecific%20weed%20and%20wheat%20growth%20responses"
+    },
+    {
+      "title": "Weed communities in Atlantic Canadian forage fields",
+      "date": "2026-12-15",
+      "crops": [
+        "alfalfa"
+      ],
+      "topic": "Weed management",
+      "priority": false,
+      "summary": "McKenzie-Gopsill and Anderson surveyed Nova Scotia forage fields, many in alfalfa or alfalfa–grass mixtures, and related weed communities to cutting, fertility, and weed management practices.",
+      "journal": "Weed Science",
+      "stage": "Accepted manuscript",
+      "linkText": "Publisher listing",
+      "url": "https://www.cambridge.org/core/journals/weed-science/accepted-manuscripts#:~:text=Weed%20communities%20and%20their%20relation%20to%20management%20practices"
+    },
+    {
+      "title": "Postemergence weed control in Wisconsin corn",
+      "date": "2026-12-14",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Herbicides and weeds",
+      "priority": false,
+      "summary": "Zhu et al. evaluated postemergence weed control alternatives for corn in Wisconsin areas where atrazine is prohibited.",
+      "journal": "Weed Technology",
+      "stage": "Accepted manuscript",
+      "linkText": "Read the article",
+      "url": "https://www.cambridge.org/core/journals/weed-technology/article/evaluation-of-synergistic-postemergence-psii-and-hppdinhibitor-corn-herbicide-tank-mixes-for-broadspectrum-control-of-troublesome-broadleaf-and-grass-species-in-wisconsin-atrazineprohibited-areas/8AA74670C3E996B3DAC500D541015BF6"
+    },
+    {
+      "title": "Cotton thrips, variety, and acephate",
+      "date": "2026-12-10",
+      "crops": [
+        "cotton"
+      ],
+      "topic": "Insect pests and insecticides",
+      "priority": false,
+      "summary": "Wang et al. studied how cotton variety and acephate affected thrips species composition across the southeastern United States.",
+      "journal": "Journal of Economic Entomology",
+      "stage": "Advance article",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1093/jee/toag359"
+    },
+    {
+      "title": "Italian ryegrass herbicide susceptibility in North Carolina",
+      "date": "2026-12-09",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Italian ryegrass and herbicide susceptibility",
+      "priority": false,
+      "summary": "Contreras et al. screened 118 North Carolina Italian ryegrass populations in greenhouse trials. Nearly half showed poor or failed control with each of the two preemergence herbicides tested, flumioxazin and pyroxasulfone. Reduced susceptibility was widespread across the state.",
+      "journal": "Weed Technology",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1017/wet.2026.10165"
+    },
+    {
+      "title": "First report of soybean red crown rot in Ohio",
+      "date": "2026-12-07",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Red crown rot",
+      "priority": true,
+      "summary": "Calderon-Delgado et al. reported the first confirmed red crown rot in Ohio soybeans. At two Delaware County sites, symptomatic plants had lower yields than nearby asymptomatic plants.",
+      "journal": "Plant Health Progress",
+      "stage": "First Look",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1094/PHP-07-26-0151-SC"
+    },
+    {
+      "title": "Biological control of Fusarium crown rot in wheat",
+      "date": "2026-12-06",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Crown rot",
+      "priority": true,
+      "summary": "Idris et al. evaluated a beneficial bacterium for biological control of Fusarium crown rot in wheat.",
+      "journal": "Plant Disease",
+      "stage": "First Look",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1094/PDIS-09-26-1788-RE"
+    },
+    {
+      "title": "Factors associated with Verticillium wilt in cotton",
+      "date": "2026-12-06",
+      "crops": [
+        "cotton"
+      ],
+      "topic": "Verticillium wilt",
+      "priority": false,
+      "summary": "Yu et al. used multiyear Australian field data to examine how weather and cotton genetics were associated with wilt symptoms at different growth stages.",
+      "journal": "Plant Disease",
+      "stage": "First Look",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1094/PDIS-08-26-1632-RE"
+    },
+    {
+      "title": "A test for corn cyst nematode",
+      "date": "2026-12-06",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Corn cyst nematode",
+      "priority": false,
+      "summary": "Li et al. evaluated a portable test for identifying corn cyst nematode to support field surveillance.",
+      "journal": "Plant Disease",
+      "stage": "First Look",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1094/PDIS-04-26-0793-RE"
+    }
+  ],
+  "sources": [
+    [
+      "Plant Disease",
+      "https://apsjournals.apsnet.org/journal/pdis"
+    ],
+    [
+      "Plant Health Progress",
+      "https://apsjournals.apsnet.org/journal/php"
+    ],
+    [
+      "PhytoFrontiers",
+      "https://apsjournals.apsnet.org/journal/phytofr"
+    ],
+    [
+      "Crop, Forage & Turfgrass Management",
+      "https://acsess.onlinelibrary.wiley.com/journal/23743832"
+    ],
+    [
+      "Agronomy Journal",
+      "https://acsess.onlinelibrary.wiley.com/journal/14350645"
+    ],
+    [
+      "Journal of Integrated Pest Management",
+      "https://academic.oup.com/jipm"
+    ],
+    [
+      "Journal of Economic Entomology",
+      "https://academic.oup.com/jee"
+    ],
+    [
+      "Journal of Insect Science",
+      "https://academic.oup.com/jinsectscience"
+    ],
+    [
+      "Environmental Entomology",
+      "https://academic.oup.com/ee"
+    ],
+    [
+      "Weed Science",
+      "https://www.cambridge.org/core/journals/weed-science"
+    ],
+    [
+      "Weed Technology",
+      "https://www.cambridge.org/core/journals/weed-technology"
+    ]
+  ]
+}
