@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 16, 2026, 12:54 p.m. CST",
-  "coverage": "Checked 11 core journals, three supplemental journals, and six institutional sources. Coverage was partial. Core checks used Cambridge and Oxford listings, Wiley current issues, and indexed APS copies. Some early listings and Crossref were unavailable. Supplemental checks used Wiley Early View and current issues, indexed Phytopathology listings, and indexed Elsevier results. Institutional checks used Crop Protection Network, Extension, and USDA listings. Texas A&M’s direct listings were unavailable.",
+  "checked": "December 16, 2026, 2:57 p.m. CST",
+  "coverage": "Checked all 11 core journals, three listed supplemental journals, and six listed institutional sources for Dec 9–16, and searched additional journals and Extension sources. Coverage was partial. Core checks used Cambridge and Oxford listings, Wiley current issues, and indexed APS results. Supplemental checks used the Pest Management Science current issue and indexed Phytopathology and Crop Protection results. Institutional checks used Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA listings and a Texas A&M index search. Direct APS and Crop Protection listings, several early-publication paths, Texas A&M listings, and Crossref were unavailable.",
   "articles": [
     {
       "title": "Soybean preemergence herbicides with a seed oil adjuvant",
@@ -132,6 +132,20 @@
       "url": "https://cropwatch.unl.edu/wheat-stem-sawfly-continues-spread-southwest-nebraska/"
     },
     {
+      "title": "Corn weed control and crop-associated fungi",
+      "date": "2026-12-14",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Herbicides and weeds",
+      "priority": false,
+      "summary": "Aceves-Suriano et al. compared glyphosate, paraquat, and hand weeding in a central Mexico maize field trial and examined how the treatments affected fungal communities in and around the crop.",
+      "journal": "Scientific Reports",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1038/s41598-026-67419-8"
+    },
+    {
       "title": "Common smut in Ethiopian grain and seed maize",
       "date": "2026-12-12",
       "crops": [
@@ -172,6 +186,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1017/wet.2026.10165"
+    },
+    {
+      "title": "Ohio’s 2026 preharvest soybean weed survey",
+      "date": "2026-12-09",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Weed scouting",
+      "priority": false,
+      "summary": "Ohio State University Extension surveyed 4,544 soybean fields across 47 counties. Volunteer corn and waterhemp were the most common weed escapes, found in 16% and 14% of surveyed fields, respectively.",
+      "journal": "Ohio State University Extension via Ohio’s Country Journal",
+      "stage": "Extension update",
+      "linkText": "Read the update",
+      "url": "https://ocj.com/2026/12/2026-preharvest-weeds-survey-results/"
     },
     {
       "title": "First report of soybean red crown rot in Ohio",
