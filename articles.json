@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 16, 2026, 9:54 a.m. CST",
-  "coverage": "Checks covered all 11 journals through available publisher listings and indexed copies. Some APS and Wiley sources, the Journal of Insect Science advance listing, and Crossref had limited or unavailable coverage.",
+  "checked": "December 16, 2026, 10:54 a.m. CST",
+  "coverage": "Checked all 11 journals through publisher listings or indexed publisher copies. Cambridge early and current listings and Wiley and Oxford current issues were available. Direct APS listings, Wiley early listings and feeds, the Journal of Insect Science advance listing, and Crossref were unavailable.",
   "articles": [
     {
       "title": "Soybean preemergence herbicides with a seed oil adjuvant",
@@ -88,6 +88,20 @@
       "stage": "Accepted manuscript",
       "linkText": "Publisher listing",
       "url": "https://www.cambridge.org/core/journals/weed-science/accepted-manuscripts#:~:text=Weed%20communities%20and%20their%20relation%20to%20management%20practices"
+    },
+    {
+      "title": "Terminating glyphosate-resistant alfalfa before sugar beet",
+      "date": "2026-12-15",
+      "crops": [
+        "alfalfa"
+      ],
+      "topic": "Volunteer alfalfa and herbicides",
+      "priority": false,
+      "summary": "Sharma et al. evaluated fall termination of glyphosate-resistant alfalfa and control of volunteers in the following sugar beet crop. Earlier termination reduced competition and helped protect sugar beet yield in the study.",
+      "journal": "Weed Technology",
+      "stage": "Accepted manuscript",
+      "linkText": "Publisher listing",
+      "url": "https://www.cambridge.org/core/journals/weed-technology/accepted-manuscripts#:~:text=Volunteer%20Glyphosate%2Dresistant%20Alfalfa%20Interference"
     },
     {
       "title": "Postemergence weed control in Wisconsin corn",
