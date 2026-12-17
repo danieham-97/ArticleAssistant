@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 17, 2026, 6:56 a.m. CST",
-  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources. Additional journal and Extension searches included Dec 9 to catch delayed indexing. Coverage was partial. Core checks used Cambridge early and regular listings, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS early and issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Supplemental checks used the Pest Management Science current issue and indexed Early View, indexed Phytopathology listings, and indexed Crop Protection articles. Crop Protection’s in-press and current issue listings and the direct Pest Management Science Early View were unavailable. Institutional checks used current listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA. Texas A&M listings were unavailable directly, so checks used public search results.",
+  "checked": "December 17, 2026, 7:55 a.m. CST",
+  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, with additional journal and Extension searches. Coverage was partial. Core checks used Cambridge early and regular listings, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS early and issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Supplemental checks used the Crop Protection in-press listing and indexed issue articles, the Pest Management Science current issue and indexed Early View, and indexed Phytopathology listings. The Crop Protection current issue and direct Pest Management Science Early View were unavailable. Institutional checks used listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA. Texas A&M listings were unavailable directly, so checks used public search.",
   "articles": [
     {
       "title": "Wheat streak mosaic virus detection in cereal seed",
@@ -121,6 +121,49 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1007/s12550-026-00696-4"
+    },
+    {
+      "title": "CornSoyWeed image dataset for detecting row-crop weeds",
+      "date": "2026-12-17",
+      "crops": [
+        "corn",
+        "soybean"
+      ],
+      "topic": "Weed detection and precision spraying",
+      "priority": false,
+      "summary": "Singh et al. built an annotated dataset of 5,824 images covering seven weed groups in corn and soybean systems. They compared image detection models, with field testing on precision spraying equipment still pending.",
+      "journal": "Weed Science",
+      "stage": "Accepted manuscript",
+      "linkText": "Publisher listing",
+      "url": "https://www.cambridge.org/core/journals/weed-science/accepted-manuscripts#:~:text=CornSoyWeed"
+    },
+    {
+      "title": "Velvetleaf competition with corn under varying water supply",
+      "date": "2026-12-17",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Velvetleaf and crop competition",
+      "priority": false,
+      "summary": "In central Nebraska field trials, Lindquist et al. found that velvetleaf reduced the light and soil water available to corn. Reduced light was associated with lower corn yield in both years, and water supply also mattered in the drought year.",
+      "journal": "Weed Science",
+      "stage": "Accepted manuscript",
+      "linkText": "Publisher listing",
+      "url": "https://www.cambridge.org/core/journals/weed-science/accepted-manuscripts#:~:text=Mechanisms%20of%20Corn%2DVelvetleaf"
+    },
+    {
+      "title": "Corn tolerance to mesotrione under high temperatures",
+      "date": "2026-12-17",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Mesotrione and crop injury",
+      "priority": false,
+      "summary": "Parrey et al. found more mesotrione injury in corn grown under high temperatures in growth chambers. The results suggest that heat can change how corn absorbs and breaks down the herbicide under the conditions tested.",
+      "journal": "Weed Science",
+      "stage": "Accepted manuscript",
+      "linkText": "Publisher listing",
+      "url": "https://www.cambridge.org/core/journals/weed-science/accepted-manuscripts#:~:text=Physiological%20basis%20of%20corn%20injury%20to%20mesotrione"
     },
     {
       "title": "Microbial breakdown of fomesafen residues in a soybean study",
@@ -504,6 +547,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1007/s11427-026-3646-7"
+    },
+    {
+      "title": "Maize hybrid performance and charcoal rot resistance",
+      "date": "2026-12-11",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Charcoal rot and stalk rot resistance",
+      "priority": true,
+      "summary": "Patlolla et al. evaluated 39 maize hybrids across nine environments in India and screened for charcoal rot resistance. Several experimental hybrids combined favorable agronomic performance with resistance. Average disease severity was higher at the denser planting rate in the study.",
+      "journal": "Frontiers in Plant Science",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.3389/fpls.2026.1952370"
     },
     {
       "title": "Cotton thrips, variety, and acephate",
