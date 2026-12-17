@@ -1,8 +1,37 @@
 {
   "mode": "public",
-  "checked": "December 17, 2026, 4:55 p.m. CST",
-  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, plus additional journal and Extension searches. Coverage was partial. Core checks used Cambridge Accepted Manuscripts, FirstView, and latest volumes, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS First Look, Just Published, and available issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Supplemental checks used Crop Protection’s issue index and newest issue, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. Crop Protection’s in-press listing was unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA, with public search for Texas A&M and additional institutional sources.",
+  "checked": "December 17, 2026, 5:56 p.m. CST",
+  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, plus additional journal and Extension searches. Coverage was partial. Core checks used Cambridge Accepted Manuscripts, FirstView, and latest volumes, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS First Look, Just Published, and available issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Supplemental checks used Crop Protection’s issue index and newest issue, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. Crop Protection’s in-press listing was unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA, with public search for Texas A&M and additional institutions.",
   "articles": [
+    {
+      "title": "Palmer amaranth resistance to corn herbicides in Spain",
+      "date": "2026-12-17",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Palmer amaranth and herbicide resistance",
+      "priority": false,
+      "summary": "Jiménez-Martínez et al. found dicamba resistance and reduced sensitivity to S-metolachlor in two Spanish Palmer amaranth populations. One population also showed mesotrione resistance. These herbicides are used in corn weed management, and the study tested weed populations in bioassays.",
+      "journal": "Weed Science",
+      "stage": "Accepted manuscript",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1017/wsc.2026.10170"
+    },
+    {
+      "title": "Bixlozone resistance in annual ryegrass in southern Australia",
+      "date": "2026-12-17",
+      "crops": [
+        "wheat",
+        "barley"
+      ],
+      "topic": "Annual ryegrass and herbicide resistance",
+      "priority": false,
+      "summary": "Easter et al. found that bixlozone-resistant annual ryegrass populations from southern Australian cropping fields also resisted several other herbicides in dose-response tests. Bixlozone is used to manage this weed in Australian wheat and barley.",
+      "journal": "Weed Science",
+      "stage": "Accepted manuscript",
+      "linkText": "Publisher listing",
+      "url": "https://www.cambridge.org/core/journals/weed-science/accepted-manuscripts#:~:text=Field%20evolved%20resistance%20to%20bixlozone"
+    },
     {
       "title": "Prioritizing emerging mycotoxins for corn surveillance",
       "date": "2026-12-17",
