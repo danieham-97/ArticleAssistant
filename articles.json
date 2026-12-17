@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 17, 2026, 1:56 p.m. CST",
-  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, plus additional journal and Extension searches. Coverage was partial. Core checks used Cambridge Accepted Manuscripts, FirstView, and latest volumes, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS First Look, Just Published, or issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Supplemental checks used Crop Protection’s issue index and newest issue, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. Crop Protection’s in-press listing was unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA, with public search for Texas A&M because its direct listings were unavailable.",
+  "checked": "December 17, 2026, 2:56 p.m. CST",
+  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, plus additional journal and Extension searches. Coverage was partial. Core checks used Cambridge Accepted Manuscripts, FirstView, and latest volumes, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS First Look, Just Published, or issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Journal of Economic Entomology’s advance listing was reviewed through the search fallback. Supplemental checks used Crop Protection’s newest issue, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. Crop Protection’s in-press listing was unavailable. Institutional checks used public listings from the Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA, with public search for Texas A&M and the additional Penn State Extension update.",
   "articles": [
     {
       "title": "Wheat Fusarium diseases, fungicide activity, and mycotoxins",
@@ -491,6 +491,21 @@
       "stage": "Early View",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1002/ps.71577"
+    },
+    {
+      "title": "Winter weed control during Pennsylvania’s mild December",
+      "date": "2026-12-15",
+      "crops": [
+        "wheat",
+        "alfalfa"
+      ],
+      "topic": "Winter weeds, herbicide timing, and crop injury",
+      "priority": false,
+      "summary": "Penn State Extension reported that alfalfa had yet to go dormant across much of Pennsylvania during the mild spell. Its Dec. 15 guidance explains how fluctuating temperatures and wet soil can reduce winter weed control or increase the risk of injury in wheat and alfalfa.",
+      "journal": "Penn State Extension",
+      "stage": "Extension update",
+      "linkText": "Read the update",
+      "url": "https://extension.psu.edu/to-spray-or-not-to-spray-what-to-do-during-a-mild-december"
     },
     {
       "title": "Postemergence weed control in Wisconsin corn",
