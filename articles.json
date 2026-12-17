@@ -1,8 +1,22 @@
 {
   "mode": "public",
-  "checked": "December 17, 2026, 3:55 p.m. CST",
-  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, plus additional journal and Extension searches. Coverage was partial. Core checks used Cambridge Accepted Manuscripts and FirstView, Weed Technology’s latest volume, indexed Weed Science volume listings, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS early and published listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Supplemental checks used Crop Protection’s newest issue, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. Crop Protection’s in-press listing was unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA, with public search for Texas A&M and additional Extension sources.",
+  "checked": "December 17, 2026, 4:55 p.m. CST",
+  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, plus additional journal and Extension searches. Coverage was partial. Core checks used Cambridge Accepted Manuscripts, FirstView, and latest volumes, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS First Look, Just Published, and available issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Supplemental checks used Crop Protection’s issue index and newest issue, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. Crop Protection’s in-press listing was unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA, with public search for Texas A&M and additional institutional sources.",
   "articles": [
+    {
+      "title": "Prioritizing emerging mycotoxins for corn surveillance",
+      "date": "2026-12-17",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Mycotoxins and grain surveillance",
+      "priority": true,
+      "summary": "This peer-reviewed perspective proposes criteria for deciding which mycotoxins warrant closer surveillance. Using examples from European maize, it argues that monitoring should account for changes in contamination or exposure as well as newly detected compounds.",
+      "journal": "npj Science of Food",
+      "stage": "Accepted manuscript",
+      "linkText": "Read the article",
+      "url": "https://www.nature.com/articles/s41538-026-01363-9"
+    },
     {
       "title": "Wheat Fusarium diseases, fungicide activity, and mycotoxins",
       "date": "2026-12-17",
