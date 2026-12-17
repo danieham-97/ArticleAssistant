@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 17, 2026, 7:55 a.m. CST",
-  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, with additional journal and Extension searches. Coverage was partial. Core checks used Cambridge early and regular listings, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS early and issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Supplemental checks used the Crop Protection in-press listing and indexed issue articles, the Pest Management Science current issue and indexed Early View, and indexed Phytopathology listings. The Crop Protection current issue and direct Pest Management Science Early View were unavailable. Institutional checks used listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA. Texas A&M listings were unavailable directly, so checks used public search.",
+  "checked": "December 17, 2026, 8:56 a.m. CST",
+  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, with additional journal and Extension searches. Coverage was partial. Core checks used Cambridge early and regular listings, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS early and issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Supplemental checks used Crop Protection’s in-press listing and indexed issue articles, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. The Crop Protection current issue listing was unavailable. Institutional checks used listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA. Texas A&M listings were unavailable directly, so checks used public search results.",
   "articles": [
     {
       "title": "Wheat streak mosaic virus detection in cereal seed",
@@ -164,6 +164,34 @@
       "stage": "Accepted manuscript",
       "linkText": "Publisher listing",
       "url": "https://www.cambridge.org/core/journals/weed-science/accepted-manuscripts#:~:text=Physiological%20basis%20of%20corn%20injury%20to%20mesotrione"
+    },
+    {
+      "title": "Soybean resistance to bacterial foliar diseases",
+      "date": "2026-12-17",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Bacterial foliar disease and host resistance",
+      "priority": true,
+      "summary": "Merritt et al. evaluated four experimental soybean lines for resistance to bacterial disease. Two showed greater resistance to bacterial pustule, and one also showed greater resistance to bacterial blight. The line with the strongest resistance grew less and yielded less.",
+      "journal": "Frontiers in Plant Science",
+      "stage": "Accepted manuscript",
+      "linkText": "Read the article",
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.2037182/abstract"
+    },
+    {
+      "title": "Fall armyworm growth stage and parasitoid success",
+      "date": "2026-12-17",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Fall armyworm and biological control",
+      "priority": false,
+      "summary": "In laboratory tests, Giraldo-Vanegas et al. found that a parasitoid wasp successfully completed development only in the youngest fall armyworm larvae. The results may inform biological control research for this corn pest. The study used laboratory-reared insects.",
+      "journal": "Journal of Insect Behavior",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1007/s10905-026-09932-2"
     },
     {
       "title": "Microbial breakdown of fomesafen residues in a soybean study",
