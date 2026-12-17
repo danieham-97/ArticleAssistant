@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 17, 2026, 1:56 a.m. CST",
-  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, with broader journal and Extension searches extending to Dec 9. Coverage was partial. Core checks used Oxford and Cambridge publisher listings, Wiley current issues, and indexed APS listings. The Weed Technology regular listing and some Oxford and Wiley early listings were unavailable. Supplemental checks used Crop Protection’s in-press listing, Pest Management Science’s Early View and current issue, and indexed Phytopathology and Crop Protection issue listings. Institutional checks used Crop Protection Network, Iowa State, Nebraska, Minnesota, USDA, and Oklahoma State listings. Texas A&M’s Field Crop IPM listing was unavailable, so checks used public search and the Texas Row Crops Newsletter landing page. Direct APS listings, the Crop Protection regular issue listing, and Crossref were unavailable.",
+  "checked": "December 17, 2026, 2:56 a.m. CST",
+  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, with additional journal and Extension searches including Oklahoma State and the University of Georgia. Coverage was partial. Core checks used Cambridge early and regular listings, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS listings. Direct APS listings and Wiley core early listings and feeds were unavailable. Supplemental checks used Crop Protection’s in-press listing and indexed issue results, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. Institutional checks used Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA listings. Texas A&M Field Crop IPM was unavailable, so the check used public search and the Texas Row Crops Newsletter landing page. Crossref and the Crop Protection regular issue listing were unavailable.",
   "articles": [
     {
       "title": "Wheat streak mosaic virus detection in cereal seed",
@@ -32,6 +32,95 @@
       "stage": "Advanced Online Publication",
       "linkText": "Publisher listing",
       "url": "https://www.chinaagrisci.com/Jwk_zgnykxen/EN/article/showNewArticle.do#:~:text=Multi%2Domics%20reveals%20the%20molecular%20mechanism"
+    },
+    {
+      "title": "Herbicide-resistant Italian ryegrass in Tennessee row crops",
+      "date": "2026-12-17",
+      "crops": [
+        "corn",
+        "soybean",
+        "cotton"
+      ],
+      "topic": "Italian ryegrass and herbicide resistance",
+      "priority": false,
+      "summary": "Love et al. screened 15 Tennessee Italian ryegrass accessions in greenhouse tests. They found reduced susceptibility to glyphosate or clethodim in some populations, with different resistance patterns across counties.",
+      "journal": "Weed Technology",
+      "stage": "Accepted manuscript",
+      "linkText": "Publisher listing",
+      "url": "https://www.cambridge.org/core/journals/weed-technology/accepted-manuscripts#:~:text=Distribution%20of%20Glyphosate%2D%20and%20Clethodim"
+    },
+    {
+      "title": "Pyridate combinations for waterhemp control in corn",
+      "date": "2026-12-17",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Waterhemp and herbicides",
+      "priority": false,
+      "summary": "Isaacs et al. evaluated herbicide combinations in field and greenhouse trials. Pyridate combined with mesotrione or tembotrione improved control of atrazine-resistant waterhemp under the study conditions.",
+      "journal": "Weed Technology",
+      "stage": "Accepted manuscript",
+      "linkText": "Publisher listing",
+      "url": "https://www.cambridge.org/core/journals/weed-technology/accepted-manuscripts#:~:text=Pyridate%20combinations%20with%20mesotrione%20and%20tembotrione"
+    },
+    {
+      "title": "Wheat–soybean relay intercropping and Palmer amaranth",
+      "date": "2026-12-17",
+      "crops": [
+        "soybean",
+        "wheat"
+      ],
+      "topic": "Palmer amaranth and cultural control",
+      "priority": false,
+      "summary": "In two Arkansas field seasons, Godar et al. found about 89% less Palmer amaranth emergence in wheat–soybean relay plots than in soybean monoculture. Soybean row spacing had little effect on weed emergence, and economic results varied by year and spacing.",
+      "journal": "Weed Technology",
+      "stage": "Accepted manuscript",
+      "linkText": "Publisher listing",
+      "url": "https://www.cambridge.org/core/journals/weed-technology/accepted-manuscripts#:~:text=Soybean%20row%20spacing%20in%20wheat"
+    },
+    {
+      "title": "Tetflupyrolimet crop tolerance in Mississippi field trials",
+      "date": "2026-12-17",
+      "crops": [
+        "corn",
+        "soybean",
+        "cotton"
+      ],
+      "topic": "Herbicide crop tolerance",
+      "priority": false,
+      "summary": "Whitt et al. tested tetflupyrolimet with clomazone in a Mississippi crop tolerance study that included corn, cotton, and soybean. The treatments produced no detectable differences in plant height or yield for the row crops evaluated.",
+      "journal": "Weed Technology",
+      "stage": "Accepted manuscript",
+      "linkText": "Publisher listing",
+      "url": "https://www.cambridge.org/core/journals/weed-technology/accepted-manuscripts#:~:text=Tetflupyrolimet%20tolerance%20in%20crops%20common"
+    },
+    {
+      "title": "Cereal rye termination timing for weed management in soybean",
+      "date": "2026-12-17",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Cover crops and Amaranthus control",
+      "priority": false,
+      "summary": "Across 20 U.S. site-years, Chudzik et al. found that ending cereal rye at soybean emergence increased rye biomass without a detectable yield penalty compared with ending it at planting. Adding a residual herbicide at termination further reduced Amaranthus density.",
+      "journal": "Weed Science",
+      "stage": "Accepted manuscript",
+      "linkText": "Publisher listing",
+      "url": "https://www.cambridge.org/core/journals/weed-science/accepted-manuscripts#:~:text=Critical%20Time%20for%20Cereal%20Rye%20Termination"
+    },
+    {
+      "title": "Hood canarygrass control in Australian wheat trials",
+      "date": "2026-12-17",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Hood canarygrass and herbicides",
+      "priority": false,
+      "summary": "Mahajan and Chauhan tested herbicide programs and crop competition in wheat and chickpea in northern Australia. Programs combining preemergence and postemergence treatments gave the most consistent weed control across trials.",
+      "journal": "Weed Science",
+      "stage": "Accepted manuscript",
+      "linkText": "Publisher listing",
+      "url": "https://www.cambridge.org/core/journals/weed-science/accepted-manuscripts#:~:text=Integrated%20management%20of%20hood%20canarygrass"
     },
     {
       "title": "Regional insecticide performance against soybean stink bugs in Brazil",
@@ -316,6 +405,20 @@
       "stage": "Advanced Online Publication",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1016/j.jia.2026.12.017"
+    },
+    {
+      "title": "Winter wheat weed scouting and control guidance for Middle Georgia",
+      "date": "2026-12-11",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Ryegrass and broadleaf weed management",
+      "priority": false,
+      "summary": "University of Georgia Cooperative Extension published early-season scouting and weed management guidance for Middle Georgia winter wheat. The update distinguishes fields with a history of ryegrass from broadleaf weed problems and explains why crop and weed growth stages matter.",
+      "journal": "University of Georgia Cooperative Extension",
+      "stage": "Extension update",
+      "linkText": "Read the update",
+      "url": "https://site.extension.uga.edu/threerivers/2026/12/wheat-weed-control-2/"
     },
     {
       "title": "Cotton thrips, variety, and acephate",
