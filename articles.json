@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 17, 2026, 8:56 a.m. CST",
-  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, with additional journal and Extension searches. Coverage was partial. Core checks used Cambridge early and regular listings, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS early and issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Supplemental checks used Crop Protection’s in-press listing and indexed issue articles, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. The Crop Protection current issue listing was unavailable. Institutional checks used listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA. Texas A&M listings were unavailable directly, so checks used public search results.",
+  "checked": "December 17, 2026, 9:56 a.m. CST",
+  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, with additional journal and Extension searches. Coverage was partial. Core checks used Cambridge early and regular listings, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS early and issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Supplemental checks used Crop Protection’s in-press listing, issue index and selected issue articles, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. The newest Crop Protection issue table of contents was unavailable. Institutional checks used listings from Crop Protection Network, Iowa State, Nebraska, Minnesota’s December archive, USDA, and the Texas Row Crops Newsletter. The Texas A&M Field Crop IPM listing was unavailable, so checks also used public search.",
   "articles": [
     {
       "title": "Wheat streak mosaic virus detection in cereal seed",
@@ -192,6 +192,34 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1007/s10905-026-09932-2"
+    },
+    {
+      "title": "Soybean seed-treatment compatibility after storage",
+      "date": "2026-12-17",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Seed treatments and seed vigor",
+      "priority": false,
+      "summary": "Radünz et al. tested ten microbial or microbial-derived treatments alongside a conventional chemical soybean seed treatment. Germination and vigor responses varied with storage time. The laboratory study assessed seed performance and did not measure pest or disease control.",
+      "journal": "Discover Plants",
+      "stage": "Accepted manuscript",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1007/s44372-026-01090-1"
+    },
+    {
+      "title": "Wisconsin alfalfa disease-resistance guidance for wet conditions",
+      "date": "2026-12-17",
+      "crops": [
+        "alfalfa"
+      ],
+      "topic": "Disease risk and variety selection",
+      "priority": true,
+      "summary": "UW–Madison Extension educator Anastasia Kurth outlined ways to protect Wisconsin alfalfa stands under warmer, wetter conditions. She flagged risks including Aphanomyces, Phytophthora, leaf spots, and Sclerotinia and pointed growers to published variety resistance ratings.",
+      "journal": "UW–Madison Division of Extension via Farm Progress",
+      "stage": "Extension update",
+      "linkText": "Read the update",
+      "url": "https://www.farmprogress.com/forage/warmer-winters-bring-new-challenges-for-alfalfa"
     },
     {
       "title": "Microbial breakdown of fomesafen residues in a soybean study",
