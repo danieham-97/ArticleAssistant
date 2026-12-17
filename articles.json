@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 16, 2026, 5:55 p.m. CST",
-  "coverage": "Checked all 11 core journals, three supplemental journals, and six listed institutional sources for Dec 9–16, with additional journal and Extension searches. Coverage was partial. Core checks used Cambridge and Oxford listings, Wiley current issues, and indexed APS listings. Supplemental checks used Crop Protection’s in-press and issue listings, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. Institutional checks used Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA listings, with a Texas A&M index search. Direct APS and Texas A&M listings, some Wiley and Oxford early-publication paths, and Crossref were unavailable.",
+  "checked": "December 16, 2026, 6:55 p.m. CST",
+  "coverage": "Checked all 11 core journals, three supplemental journals, and six listed institutional sources for Dec 9–16, with additional journal and Extension searches. Coverage was partial. Core checks used Cambridge and Oxford listings, Wiley current issues, and indexed APS listings. Supplemental checks used Crop Protection’s in-press and issue listings, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. Institutional checks used Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA listings, plus a Texas A&M index search. Direct APS and Texas A&M listings, some Wiley and Oxford early-publication paths, and Crossref were unavailable.",
   "articles": [
     {
       "title": "Regional insecticide performance against soybean stink bugs in Brazil",
@@ -28,8 +28,8 @@
       "summary": "Mobli et al. tested whether an esterified seed oil adjuvant affected how long two preemergence soybean herbicide premixes persisted in soil and how well they controlled weeds in Wisconsin.",
       "journal": "Weed Technology",
       "stage": "Accepted manuscript",
-      "linkText": "Publisher listing",
-      "url": "https://www.cambridge.org/core/journals/weed-technology/accepted-manuscripts#:~:text=Effect%20of%20Esterified%20Seed%20Oil%20Adjuvant"
+      "linkText": "Read the article",
+      "url": "https://www.cambridge.org/core/journals/weed-technology/article/effect-of-esterified-seed-oil-adjuvant-on-soil-persistence-and-weed-control-of-two-premix-soybean-preemergence-herbicides-in-wisconsin/D13BA21C432963540B27B0FB48517C45"
     },
     {
       "title": "Biological control of fall armyworm in sweet and field corn",
@@ -114,8 +114,8 @@
       "summary": "Peerzada et al. tested how simulated soil amelioration affected wheat and competing weeds in three Western Australian soils. Responses varied by soil and weed species.",
       "journal": "Weed Science",
       "stage": "Accepted manuscript",
-      "linkText": "Publisher listing",
-      "url": "https://www.cambridge.org/core/journals/weed-science/accepted-manuscripts#:~:text=Species%2Dspecific%20weed%20and%20wheat%20growth%20responses"
+      "linkText": "Read the article",
+      "url": "https://www.cambridge.org/core/journals/weed-science/article/speciesspecific-weed-and-wheat-growth-responses-to-simulated-soil-amelioration-practices-in-contrasting-western-australian-soils/2CCFD014D14FBCE8EE6AD61C5F763A05"
     },
     {
       "title": "Weed communities in Atlantic Canadian forage fields",
