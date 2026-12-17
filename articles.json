@@ -1,8 +1,24 @@
 {
   "mode": "public",
-  "checked": "December 16, 2026, 10:55 p.m. CST",
-  "coverage": "Reviewed Dec 9–16 across all 11 core journals, three supplemental journals, and six listed institutional sources, with additional journal and Extension searches. Coverage was partial. Core checks used Cambridge and Oxford listings, Wiley current issues, and indexed APS listings. Supplemental checks used Crop Protection and Pest Management Science issue listings, indexed Pest Management Science Early View and Phytopathology listings, and an index search for Crop Protection’s in-press listings. Institutional checks used Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA listings, with a Texas A&M index search. Direct APS and Texas A&M listings, several early-publication paths, and Crossref were unavailable.",
+  "checked": "December 16, 2026, 11:55 p.m. CST",
+  "coverage": "Reviewed Dec 9–16 across all 11 core journals, three supplemental journals, and six listed institutional sources, with additional journal and Extension searches. Coverage was partial. Core checks used Cambridge and Oxford listings, Wiley current issues, and indexed APS listings. Supplemental checks used Crop Protection and Pest Management Science issue listings, indexed Pest Management Science Early View and Phytopathology listings, and title searches for Crop Protection articles in press. Institutional checks used Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA listings, plus indexed Texas A&M results. Direct APS and Texas A&M listings, several early-publication listings, including Crop Protection’s in-press page, and Crossref were unavailable.",
   "articles": [
+    {
+      "title": "Wheat streak mosaic virus detection in cereal seed",
+      "date": "2026-12-17",
+      "crops": [
+        "corn",
+        "wheat",
+        "barley"
+      ],
+      "topic": "Wheat streak mosaic virus diagnostics",
+      "priority": false,
+      "summary": "Jin et al. evaluated a rapid test for wheat streak mosaic virus in seed samples that included corn, wheat, and barley collected during import inspections. They compared the test with conventional RT-PCR to assess its potential for seed screening.",
+      "journal": "Phytopathology Research",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1186/s42483-026-00482-1"
+    },
     {
       "title": "Regional insecticide performance against soybean stink bugs in Brazil",
       "date": "2026-12-16",
