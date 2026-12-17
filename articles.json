@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 16, 2026, 11:55 p.m. CST",
-  "coverage": "Reviewed Dec 9–16 across all 11 core journals, three supplemental journals, and six listed institutional sources, with additional journal and Extension searches. Coverage was partial. Core checks used Cambridge and Oxford listings, Wiley current issues, and indexed APS listings. Supplemental checks used Crop Protection and Pest Management Science issue listings, indexed Pest Management Science Early View and Phytopathology listings, and title searches for Crop Protection articles in press. Institutional checks used Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA listings, plus indexed Texas A&M results. Direct APS and Texas A&M listings, several early-publication listings, including Crop Protection’s in-press page, and Crossref were unavailable.",
+  "checked": "December 17, 2026, 12:55 a.m. CST",
+  "coverage": "Reviewed Dec 10–17 across 11 core journals, three supplemental journals, and six listed institutional sources, with additional journal and Extension searches. Coverage was partial. Core checks used Cambridge and Oxford listings, Wiley current issues, and indexed APS listings. Supplemental checks used Crop Protection’s in-press listing, Pest Management Science’s Early View and current issue, and indexed Phytopathology and Crop Protection issue results. Institutional checks used Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA listings, with a Texas A&M index search. Direct APS and Texas A&M listings, the Crop Protection issue listing, several core early-publication paths, and Crossref were unavailable.",
   "articles": [
     {
       "title": "Wheat streak mosaic virus detection in cereal seed",
@@ -18,6 +18,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1186/s42483-026-00482-1"
+    },
+    {
+      "title": "Microbial breakdown of fomesafen residues in a soybean study",
+      "date": "2026-12-17",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Herbicide residues and soil remediation",
+      "priority": false,
+      "summary": "Wu et al. studied how a soil bacterium breaks down fomesafen and measured stress responses in soybean seedlings. The findings address herbicide residues and potential soil remediation.",
+      "journal": "Journal of Integrative Agriculture",
+      "stage": "Advanced Online Publication",
+      "linkText": "Publisher listing",
+      "url": "https://www.chinaagrisci.com/Jwk_zgnykxen/EN/article/showNewArticle.do#:~:text=Multi%2Domics%20reveals%20the%20molecular%20mechanism"
     },
     {
       "title": "Regional insecticide performance against soybean stink bugs in Brazil",
@@ -274,6 +288,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.3390/agronomy16242513"
+    },
+    {
+      "title": "How the soybean bean bug detects aggregation signals",
+      "date": "2026-12-11",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Bean bug and insect behavior",
+      "priority": false,
+      "summary": "Zhang et al. investigated how the bean bug Riptortus pedestris responds to aggregation signals. The laboratory findings identify a potential target for future pest control research.",
+      "journal": "Journal of Integrative Agriculture",
+      "stage": "Advanced Online Publication",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1016/j.jia.2026.12.017"
     },
     {
       "title": "Cotton thrips, variety, and acephate",
