@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 16, 2026, 9:55 p.m. CST",
-  "coverage": "Reviewed Dec 9–16 across all 11 core journals, three supplemental journals, and six listed institutional sources, with additional journal and Extension searches. Coverage was partial. Core checks used Cambridge and Oxford listings, Wiley current issues, and indexed APS listings. Supplemental checks used Crop Protection’s in-press and issue listings, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. Institutional checks used Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA listings, with indexed results for Texas A&M. Direct APS and Texas A&M listings, several Wiley and Oxford early-publication paths, and Crossref were unavailable.",
+  "checked": "December 16, 2026, 10:55 p.m. CST",
+  "coverage": "Reviewed Dec 9–16 across all 11 core journals, three supplemental journals, and six listed institutional sources, with additional journal and Extension searches. Coverage was partial. Core checks used Cambridge and Oxford listings, Wiley current issues, and indexed APS listings. Supplemental checks used Crop Protection and Pest Management Science issue listings, indexed Pest Management Science Early View and Phytopathology listings, and an index search for Crop Protection’s in-press listings. Institutional checks used Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA listings, with a Texas A&M index search. Direct APS and Texas A&M listings, several early-publication paths, and Crossref were unavailable.",
   "articles": [
     {
       "title": "Regional insecticide performance against soybean stink bugs in Brazil",
@@ -73,6 +73,20 @@
       "stage": "Accepted manuscript",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1007/s42452-026-10145-7"
+    },
+    {
+      "title": "Screening root-associated bacteria against corn late wilt",
+      "date": "2026-12-16",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Late wilt and biological control",
+      "priority": false,
+      "summary": "Matos et al. screened bacteria associated with corn roots for activity against the fungus that causes late wilt. Several isolates inhibited fungal growth in laboratory tests. Greenhouse and field validation remain pending.",
+      "journal": "Biology",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.3390/biology15242378"
     },
     {
       "title": "Palmer amaranth seed loss and harvest weed seed control",
