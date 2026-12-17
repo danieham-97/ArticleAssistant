@@ -1,8 +1,22 @@
 {
   "mode": "public",
-  "checked": "December 17, 2026, 11:56 a.m. CST",
-  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, with additional journal and Extension searches. Coverage was partial. Core checks used Cambridge early and regular listings, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS early and issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Supplemental checks used Crop Protection’s issue index and newest issue listing, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. Crop Protection’s in-press listing was unavailable. Institutional checks used listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA. Texas A&M listings were checked through public search because direct access was unavailable.",
+  "checked": "December 17, 2026, 12:56 p.m. CST",
+  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, plus additional journal and Extension searches. Coverage was partial. Core checks used Cambridge Accepted Manuscripts, FirstView, and latest volumes, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS First Look, Just Published, or issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Journal of Economic Entomology advance articles were reviewed through the indexed publisher listing. Supplemental checks used Crop Protection’s issue index and newest issue listing, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. Crop Protection’s in-press listing was unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA. Texas A&M coverage relied on public search because its direct listings were unavailable.",
   "articles": [
+    {
+      "title": "Wheat Fusarium diseases, fungicide activity, and mycotoxins",
+      "date": "2026-12-17",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Fusarium head blight, crown rot, and mycotoxins",
+      "priority": true,
+      "summary": "Abi Saad et al. compared fungicides in laboratory tests on Fusarium isolates associated with wheat head blight and crown rot. Fungicide activity varied by isolate, and the study assessed fungal growth and mycotoxin production as separate outcomes.",
+      "journal": "Toxins",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.3390/toxins18120550"
+    },
     {
       "title": "Wheat streak mosaic virus detection in cereal seed",
       "date": "2026-12-17",
