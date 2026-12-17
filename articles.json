@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 17, 2026, 5:55 a.m. CST",
-  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, with additional journal, Extension, and research network searches. Coverage was partial. Core checks used Cambridge early and regular listings, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS early and issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Supplemental checks used Pest Management Science’s Early View and current issue, indexed Phytopathology listings, and the Crop Protection journal page and indexed articles. Crop Protection’s in-press and regular issue listings were unavailable. Institutional checks used listings from the Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA, plus original CottonInfo reporting. Texas A&M listings were unavailable directly, so checks used public search results.",
+  "checked": "December 17, 2026, 6:56 a.m. CST",
+  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources. Additional journal and Extension searches included Dec 9 to catch delayed indexing. Coverage was partial. Core checks used Cambridge early and regular listings, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS early and issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Supplemental checks used the Pest Management Science current issue and indexed Early View, indexed Phytopathology listings, and indexed Crop Protection articles. Crop Protection’s in-press and current issue listings and the direct Pest Management Science Early View were unavailable. Institutional checks used current listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA. Texas A&M listings were unavailable directly, so checks used public search results.",
   "articles": [
     {
       "title": "Wheat streak mosaic virus detection in cereal seed",
@@ -436,6 +436,20 @@
       "url": "https://doi.org/10.3390/toxins18120542"
     },
     {
+      "title": "How resistant maize lines respond to southern corn rust",
+      "date": "2026-12-12",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Southern rust and host resistance",
+      "priority": true,
+      "summary": "Hu et al. compared two resistant maize lines with a susceptible line. The resistant lines showed different timing of defense responses, with one showing heightened activity before infection and the other responding more strongly early in infection.",
+      "journal": "BMC Plant Biology",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1186/s12870-026-10618-2"
+    },
+    {
       "title": "Comparing two herbicide application methods in corn",
       "date": "2026-12-11",
       "crops": [
@@ -576,6 +590,34 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.3390/plants15243895"
+    },
+    {
+      "title": "Mapping wild oat risk in wheat fields in southern Iran",
+      "date": "2026-12-09",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Wild oat and weed mapping",
+      "priority": false,
+      "summary": "Siroosi et al. compared three ways to map areas likely to have high wild oat pressure in wheat around Shiraz, Iran. Validation used points from the same sampled fields, so performance in new locations remains uncertain.",
+      "journal": "Discover Agriculture",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1007/s44279-026-00840-9"
+    },
+    {
+      "title": "Image-based detection of small insect pests in maize",
+      "date": "2026-12-09",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Insect pest detection",
+      "priority": false,
+      "summary": "Wang et al. evaluated an image model on a dataset covering seven maize-associated insect categories, including fall armyworm and maize borers. The model identified more small insects than its baseline on the dataset, with performance varying by metric.",
+      "journal": "Sensors",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.3390/s26247774"
     },
     {
       "title": "First report of soybean red crown rot in Ohio",
