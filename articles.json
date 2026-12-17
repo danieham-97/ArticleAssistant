@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 16, 2026, 6:55 p.m. CST",
-  "coverage": "Checked all 11 core journals, three supplemental journals, and six listed institutional sources for Dec 9–16, with additional journal and Extension searches. Coverage was partial. Core checks used Cambridge and Oxford listings, Wiley current issues, and indexed APS listings. Supplemental checks used Crop Protection’s in-press and issue listings, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. Institutional checks used Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA listings, plus a Texas A&M index search. Direct APS and Texas A&M listings, some Wiley and Oxford early-publication paths, and Crossref were unavailable.",
+  "checked": "December 16, 2026, 7:56 p.m. CST",
+  "coverage": "Reviewed Dec 9–16 across 11 core journals, three supplemental journals, and six listed institutional sources, with additional journal and Extension searches. Coverage was partial. Core checks used Cambridge and Oxford listings, Wiley current issues, and indexed APS listings. Supplemental checks used Crop Protection’s in-press and issue listings plus indexed Phytopathology and Pest Management Science listings. Institutional checks used Crop Protection Network, Iowa State, Nebraska, Minnesota, USDA, and the Texas Row Crops Newsletter homepage, with index searches for Texas A&M field-crop IPM. Direct APS and Pest Management Science listings, several core early-publication paths, the Texas A&M field-crop IPM listing, and Crossref were unavailable.",
   "articles": [
     {
       "title": "Regional insecticide performance against soybean stink bugs in Brazil",
@@ -257,6 +257,20 @@
       "stage": "Extension update",
       "linkText": "Read the update",
       "url": "https://ocj.com/2026/12/2026-preharvest-weeds-survey-results/"
+    },
+    {
+      "title": "Plant powders against maize weevils in stored corn",
+      "date": "2026-12-09",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Maize weevil and stored grain",
+      "priority": false,
+      "summary": "Achiri et al. tested four plant leaf powders in a Cameroon laboratory study. All four reduced the number of maize weevil offspring emerging from treated grain compared with untreated grain.",
+      "journal": "Discover Plants",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1007/s44372-026-01084-z"
     },
     {
       "title": "First report of soybean red crown rot in Ohio",
