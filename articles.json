@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 17, 2026, 2:56 a.m. CST",
-  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, with additional journal and Extension searches including Oklahoma State and the University of Georgia. Coverage was partial. Core checks used Cambridge early and regular listings, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS listings. Direct APS listings and Wiley core early listings and feeds were unavailable. Supplemental checks used Crop Protection’s in-press listing and indexed issue results, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. Institutional checks used Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA listings. Texas A&M Field Crop IPM was unavailable, so the check used public search and the Texas Row Crops Newsletter landing page. Crossref and the Crop Protection regular issue listing were unavailable.",
+  "checked": "December 17, 2026, 3:56 a.m. CST",
+  "coverage": "Reviewed Dec 10–17 across 11 core journals, three supplemental journals, and six listed institutional sources, plus additional journal and Extension searches. Coverage was partial. Core checks used Cambridge early and regular listings, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS early and issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Supplemental checks used Crop Protection’s in-press listing and indexed issue results, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. The Crop Protection regular issue listing was unavailable. Institutional checks used Crop Protection Network, Iowa State, Nebraska, and USDA listings and Minnesota and Texas A&M public search results. The Minnesota Crop News and Texas A&M Field Crop IPM listings were unavailable.",
   "articles": [
     {
       "title": "Wheat streak mosaic virus detection in cereal seed",
@@ -18,20 +18,6 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1186/s42483-026-00482-1"
-    },
-    {
-      "title": "Microbial breakdown of fomesafen residues in a soybean study",
-      "date": "2026-12-17",
-      "crops": [
-        "soybean"
-      ],
-      "topic": "Herbicide residues and soil remediation",
-      "priority": false,
-      "summary": "Wu et al. studied how a soil bacterium breaks down fomesafen and measured stress responses in soybean seedlings. The findings address herbicide residues and potential soil remediation.",
-      "journal": "Journal of Integrative Agriculture",
-      "stage": "Advanced Online Publication",
-      "linkText": "Publisher listing",
-      "url": "https://www.chinaagrisci.com/Jwk_zgnykxen/EN/article/showNewArticle.do#:~:text=Multi%2Domics%20reveals%20the%20molecular%20mechanism"
     },
     {
       "title": "Herbicide-resistant Italian ryegrass in Tennessee row crops",
@@ -123,6 +109,20 @@
       "url": "https://www.cambridge.org/core/journals/weed-science/accepted-manuscripts#:~:text=Integrated%20management%20of%20hood%20canarygrass"
     },
     {
+      "title": "Microbial breakdown of fomesafen residues in a soybean study",
+      "date": "2026-12-16",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Herbicide residues and soil remediation",
+      "priority": false,
+      "summary": "Wu et al. studied how a soil bacterium breaks down fomesafen and measured stress responses in soybean seedlings. The findings address herbicide residues and potential soil remediation.",
+      "journal": "Journal of Integrative Agriculture",
+      "stage": "Advanced Online Publication",
+      "linkText": "Read the article",
+      "url": "https://www.chinaagrisci.com/Jwk_zgnykxen/EN/10.1016/j.jia.2026.12.020"
+    },
+    {
       "title": "Regional insecticide performance against soybean stink bugs in Brazil",
       "date": "2026-12-16",
       "crops": [
@@ -206,6 +206,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.3390/biology15242378"
+    },
+    {
+      "title": "Soybean resistance to powdery mildew",
+      "date": "2026-12-16",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Powdery mildew and foliar disease resistance",
+      "priority": true,
+      "summary": "Wen et al. evaluated powdery mildew resistance in 402 soybean accessions. They identified a region associated with resistance and narrowed the list of candidate genes for follow-up, with implications for breeding resistant varieties.",
+      "journal": "BMC Plant Biology",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1186/s12870-026-10557-y"
     },
     {
       "title": "Palmer amaranth seed loss and harvest weed seed control",
@@ -419,6 +433,20 @@
       "stage": "Extension update",
       "linkText": "Read the update",
       "url": "https://site.extension.uga.edu/threerivers/2026/12/wheat-weed-control-2/"
+    },
+    {
+      "title": "Regional differences in soybean root rot in China",
+      "date": "2026-12-11",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Root rot and disease surveillance",
+      "priority": false,
+      "summary": "Gao et al. analyzed soybean root rot samples from three production regions in China. The mix of pathogens differed by region, and Phytophthora sojae was the strongest marker of disease in the Northeast samples. The findings support region-specific surveillance.",
+      "journal": "Science China Life Sciences",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1007/s11427-026-3646-7"
     },
     {
       "title": "Cotton thrips, variety, and acephate",
