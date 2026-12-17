@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 16, 2026, 8:55 p.m. CST",
-  "coverage": "Reviewed Dec 9–16 across all 11 core journals, three supplemental journals, and six listed institutional sources, plus additional journal and Extension searches. Coverage was partial. Core checks used Cambridge and Oxford listings, Wiley current issues, and indexed APS and Weed Technology issue listings. Supplemental checks used Crop Protection’s in-press and issue listings, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. Institutional checks used Crop Protection Network, Iowa State, Nebraska, Minnesota, USDA, and the Texas Row Crops Newsletter homepage, plus a Texas A&M field-crop IPM index search. Direct APS listings, several core early-publication paths, the Texas A&M field-crop IPM listing, and Crossref were unavailable.",
+  "checked": "December 16, 2026, 9:55 p.m. CST",
+  "coverage": "Reviewed Dec 9–16 across all 11 core journals, three supplemental journals, and six listed institutional sources, with additional journal and Extension searches. Coverage was partial. Core checks used Cambridge and Oxford listings, Wiley current issues, and indexed APS listings. Supplemental checks used Crop Protection’s in-press and issue listings, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. Institutional checks used Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA listings, with indexed results for Texas A&M. Direct APS and Texas A&M listings, several Wiley and Oxford early-publication paths, and Crossref were unavailable.",
   "articles": [
     {
       "title": "Regional insecticide performance against soybean stink bugs in Brazil",
@@ -230,6 +230,20 @@
       "stage": "Journal pre-proof",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1016/j.cropro.2026.108004"
+    },
+    {
+      "title": "Comparing two herbicide application methods in corn",
+      "date": "2026-12-11",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Herbicides and weeds",
+      "priority": false,
+      "summary": "Psiroukis et al. compared drone and ground boom herbicide application in a central Greece corn field. Both treated areas had better weed control than the untreated area in this single-field trial.",
+      "journal": "Agronomy",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.3390/agronomy16242513"
     },
     {
       "title": "Cotton thrips, variety, and acephate",
