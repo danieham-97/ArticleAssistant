@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 17, 2026, 2:56 p.m. CST",
-  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, plus additional journal and Extension searches. Coverage was partial. Core checks used Cambridge Accepted Manuscripts, FirstView, and latest volumes, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS First Look, Just Published, or issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Journal of Economic Entomology’s advance listing was reviewed through the search fallback. Supplemental checks used Crop Protection’s newest issue, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. Crop Protection’s in-press listing was unavailable. Institutional checks used public listings from the Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA, with public search for Texas A&M and the additional Penn State Extension update.",
+  "checked": "December 17, 2026, 3:55 p.m. CST",
+  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, plus additional journal and Extension searches. Coverage was partial. Core checks used Cambridge Accepted Manuscripts and FirstView, Weed Technology’s latest volume, indexed Weed Science volume listings, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS early and published listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Supplemental checks used Crop Protection’s newest issue, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. Crop Protection’s in-press listing was unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA, with public search for Texas A&M and additional Extension sources.",
   "articles": [
     {
       "title": "Wheat Fusarium diseases, fungicide activity, and mycotoxins",
@@ -506,6 +506,34 @@
       "stage": "Extension update",
       "linkText": "Read the update",
       "url": "https://extension.psu.edu/to-spray-or-not-to-spray-what-to-do-during-a-mild-december"
+    },
+    {
+      "title": "Fusarium head blight resistance in durum wheat",
+      "date": "2026-12-15",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Fusarium head blight and host resistance",
+      "priority": true,
+      "summary": "Poursafar et al. evaluated durum wheat lines in greenhouse and North Dakota field trials. Three regions associated with lower head blight severity appeared in at least two test environments, giving breeders candidates to follow up.",
+      "journal": "Theoretical and Applied Genetics",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1007/s00122-026-05452-x"
+    },
+    {
+      "title": "Alfalfa weevil and potato leafhopper in Pennsylvania forage trials",
+      "date": "2026-12-15",
+      "crops": [
+        "alfalfa"
+      ],
+      "topic": "Alfalfa weevil, potato leafhopper, and scouting",
+      "priority": false,
+      "summary": "Penn State Extension reported low alfalfa weevil activity at first cutting in the 2026 Rock Springs trials, where early harvest was the main control. Potato leafhoppers appeared after the first cutting and prompted treatment before the second.",
+      "journal": "Penn State Extension",
+      "stage": "Extension update",
+      "linkText": "Read the update",
+      "url": "https://extension.psu.edu/2026-forage-variety-trials-report"
     },
     {
       "title": "Postemergence weed control in Wisconsin corn",
