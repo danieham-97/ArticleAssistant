@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 17, 2026, 12:56 p.m. CST",
-  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, plus additional journal and Extension searches. Coverage was partial. Core checks used Cambridge Accepted Manuscripts, FirstView, and latest volumes, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS First Look, Just Published, or issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Journal of Economic Entomology advance articles were reviewed through the indexed publisher listing. Supplemental checks used Crop Protection’s issue index and newest issue listing, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. Crop Protection’s in-press listing was unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA. Texas A&M coverage relied on public search because its direct listings were unavailable.",
+  "checked": "December 17, 2026, 1:56 p.m. CST",
+  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, plus additional journal and Extension searches. Coverage was partial. Core checks used Cambridge Accepted Manuscripts, FirstView, and latest volumes, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS First Look, Just Published, or issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Supplemental checks used Crop Protection’s issue index and newest issue, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. Crop Protection’s in-press listing was unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA, with public search for Texas A&M because its direct listings were unavailable.",
   "articles": [
     {
       "title": "Wheat Fusarium diseases, fungicide activity, and mycotoxins",
@@ -46,8 +46,8 @@
       "summary": "Love et al. screened 15 Tennessee Italian ryegrass accessions in greenhouse tests. They found reduced susceptibility to glyphosate or clethodim in some populations, with different resistance patterns across counties.",
       "journal": "Weed Technology",
       "stage": "Accepted manuscript",
-      "linkText": "Publisher listing",
-      "url": "https://www.cambridge.org/core/journals/weed-technology/accepted-manuscripts#:~:text=Distribution%20of%20Glyphosate%2D%20and%20Clethodim"
+      "linkText": "Read the article",
+      "url": "https://www.cambridge.org/core/journals/weed-technology/article/distribution-of-glyphosate-and-clethodim-resistant-italian-ryegrass-lolium-perenne-ssp-multiflorum-in-tennessee/C7341C6A341964B5E20A179ACA860E3A"
     },
     {
       "title": "Pyridate combinations for waterhemp control in corn",
@@ -60,8 +60,8 @@
       "summary": "Isaacs et al. evaluated herbicide combinations in field and greenhouse trials. Pyridate combined with mesotrione or tembotrione improved control of atrazine-resistant waterhemp under the study conditions.",
       "journal": "Weed Technology",
       "stage": "Accepted manuscript",
-      "linkText": "Publisher listing",
-      "url": "https://www.cambridge.org/core/journals/weed-technology/accepted-manuscripts#:~:text=Pyridate%20combinations%20with%20mesotrione%20and%20tembotrione"
+      "linkText": "Read the article",
+      "url": "https://www.cambridge.org/core/journals/weed-technology/article/pyridate-combinations-with-mesotrione-and-tembotrione-for-waterhemp-amaranthus-tuberculatus-management-in-corn/545397F826B17581F8C14B784245626E"
     },
     {
       "title": "Wheat–soybean relay intercropping and Palmer amaranth",
@@ -75,8 +75,8 @@
       "summary": "In two Arkansas field seasons, Godar et al. found about 89% less Palmer amaranth emergence in wheat–soybean relay plots than in soybean monoculture. Soybean row spacing had little effect on weed emergence, and economic results varied by year and spacing.",
       "journal": "Weed Technology",
       "stage": "Accepted manuscript",
-      "linkText": "Publisher listing",
-      "url": "https://www.cambridge.org/core/journals/weed-technology/accepted-manuscripts#:~:text=Soybean%20row%20spacing%20in%20wheat"
+      "linkText": "Read the article",
+      "url": "https://www.cambridge.org/core/journals/weed-technology/article/soybean-row-spacing-in-wheatsoybean-relay-intercrop-and-fullseason-monocrop-systems-palmer-amaranth-emergence-and-economic-productivity/61C1BE52C69F59AB0981EB46E8A72C54"
     },
     {
       "title": "Tetflupyrolimet crop tolerance in Mississippi field trials",
@@ -91,8 +91,8 @@
       "summary": "Whitt et al. tested tetflupyrolimet with clomazone in a Mississippi crop tolerance study that included corn, cotton, and soybean. The treatments produced no detectable differences in plant height or yield for the row crops evaluated.",
       "journal": "Weed Technology",
       "stage": "Accepted manuscript",
-      "linkText": "Publisher listing",
-      "url": "https://www.cambridge.org/core/journals/weed-technology/accepted-manuscripts#:~:text=Tetflupyrolimet%20tolerance%20in%20crops%20common"
+      "linkText": "Read the article",
+      "url": "https://www.cambridge.org/core/journals/weed-technology/article/tetflupyrolimet-tolerance-in-crops-common-to-the-midsouthern-united-states/209C417BD21B7C25079D608A32963503"
     },
     {
       "title": "Cereal rye termination timing for weed management in soybean",
@@ -105,8 +105,8 @@
       "summary": "Across 20 U.S. site-years, Chudzik et al. found that ending cereal rye at soybean emergence increased rye biomass without a detectable yield penalty compared with ending it at planting. Adding a residual herbicide at termination further reduced Amaranthus density.",
       "journal": "Weed Science",
       "stage": "Accepted manuscript",
-      "linkText": "Publisher listing",
-      "url": "https://www.cambridge.org/core/journals/weed-science/accepted-manuscripts#:~:text=Critical%20Time%20for%20Cereal%20Rye%20Termination"
+      "linkText": "Read the article",
+      "url": "https://www.cambridge.org/core/journals/weed-science/article/critical-time-for-cereal-rye-termination-in-earlyplanted-soybean/DC0E8B9FE8C221FCF0AD96BE8D6434B2"
     },
     {
       "title": "Hood canarygrass control in Australian wheat trials",
@@ -119,8 +119,8 @@
       "summary": "Mahajan and Chauhan tested herbicide programs and crop competition in wheat and chickpea in northern Australia. Programs combining preemergence and postemergence treatments gave the most consistent weed control across trials.",
       "journal": "Weed Science",
       "stage": "Accepted manuscript",
-      "linkText": "Publisher listing",
-      "url": "https://www.cambridge.org/core/journals/weed-science/accepted-manuscripts#:~:text=Integrated%20management%20of%20hood%20canarygrass"
+      "linkText": "Read the article",
+      "url": "https://www.cambridge.org/core/journals/weed-science/article/integrated-management-of-hood-canarygrass-phalaris-paradoxa-in-wheat-and-chickpea-across-multiple-environments-in-the-northern-grain-region-of-australia/E40C76C960043EACE75F12D4244D94C5"
     },
     {
       "title": "Fumonisins and zearalenone in Brazilian maize",
@@ -148,8 +148,8 @@
       "summary": "Singh et al. built an annotated dataset of 5,824 images covering seven weed groups in corn and soybean systems. They compared image detection models, with field testing on precision spraying equipment still pending.",
       "journal": "Weed Science",
       "stage": "Accepted manuscript",
-      "linkText": "Publisher listing",
-      "url": "https://www.cambridge.org/core/journals/weed-science/accepted-manuscripts#:~:text=CornSoyWeed"
+      "linkText": "Read the article",
+      "url": "https://www.cambridge.org/core/journals/weed-science/article/cornsoyweed-a-novel-dataset-advancing-multiclass-weed-detection-using-yolo-models-in-row-crops/B254143F0EA0D4F306524B3D88BBFB86"
     },
     {
       "title": "Velvetleaf competition with corn under varying water supply",
@@ -248,6 +248,35 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.3390/insects17121325"
+    },
+    {
+      "title": "Parasitoid nutrition and biological control of corn pests",
+      "date": "2026-12-17",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Asian corn borer and biological control",
+      "priority": false,
+      "summary": "Wang et al. tested how access to sugars affected three parasitoid wasps, including two collected from Asian corn borer eggs in maize fields in China. Feeding increased adult survival and parasitism in laboratory tests, with effects varying by wasp species. Field efficacy remains to be tested.",
+      "journal": "Insects",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.3390/insects17121318"
+    },
+    {
+      "title": "Projected weed overlap with corn and alfalfa under climate change",
+      "date": "2026-12-17",
+      "crops": [
+        "corn",
+        "alfalfa"
+      ],
+      "topic": "Invasive weeds and geographic risk",
+      "priority": false,
+      "summary": "Jin et al. modeled where four invasive weeds and three crops, including corn and alfalfa, could overlap by midcentury. The projected overlap of common ragweed and corn expanded even as their modeled environmental niches became less similar.",
+      "journal": "Weed Science",
+      "stage": "Published",
+      "linkText": "Publisher listing",
+      "url": "https://www.cambridge.org/core/journals/weed-science/listing?pageNum=1#:~:text=Climate%20change%20reshapes%20environmental%20niche%20overlap"
     },
     {
       "title": "Microbial breakdown of fomesafen residues in a soybean study",
@@ -645,6 +674,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.3389/fpls.2026.1952370"
+    },
+    {
+      "title": "Corn earworm insecticide susceptibility in Colorado and Florida",
+      "date": "2026-12-11",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Corn earworm and insecticide resistance",
+      "priority": true,
+      "summary": "Twaibu et al. found reduced susceptibility to bifenthrin and chlorantraniliprole in laboratory tests of corn earworms from Colorado and Florida sweet corn fields. The study also found evidence of migration into Colorado. Field control was outside the study’s scope.",
+      "journal": "Pest Management Science",
+      "stage": "Ahead of print",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1002/ps.71549"
     },
     {
       "title": "Cotton thrips, variety, and acephate",
