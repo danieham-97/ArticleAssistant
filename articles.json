@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 17, 2026, 4:56 a.m. CST",
-  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, with additional journal and Extension searches. Coverage was partial. Core checks used Cambridge early and regular listings, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS early and issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Supplemental checks used Crop Protection’s in-press listing and indexed issue results, Pest Management Science’s Early View and issue index, and indexed Phytopathology listings. The current issue tables of contents for Crop Protection and Pest Management Science were unavailable. Institutional checks used listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA. Texas A&M listings were unavailable directly, so checks used public search results.",
+  "checked": "December 17, 2026, 5:55 a.m. CST",
+  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, with additional journal, Extension, and research network searches. Coverage was partial. Core checks used Cambridge early and regular listings, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS early and issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Supplemental checks used Pest Management Science’s Early View and current issue, indexed Phytopathology listings, and the Crop Protection journal page and indexed articles. Crop Protection’s in-press and regular issue listings were unavailable. Institutional checks used listings from the Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA, plus original CottonInfo reporting. Texas A&M listings were unavailable directly, so checks used public search results.",
   "articles": [
     {
       "title": "Wheat streak mosaic virus detection in cereal seed",
@@ -393,6 +393,20 @@
       "url": "https://extension.okstate.edu/e-pest-alerts/2026/winter-grain-mites-in-wheat"
     },
     {
+      "title": "Early-season cotton disease surveillance in Australia",
+      "date": "2026-12-14",
+      "crops": [
+        "cotton"
+      ],
+      "topic": "Foliar disease and regional scouting",
+      "priority": true,
+      "summary": "CottonInfo and the Australian Cotton Disease Collaboration reported regional scouting and diagnostic findings. The Queensland team found reniform nematode and black root rot in several Central Queensland samples and Fusarium wilt in early-season St George samples. Recent surveillance also recorded several foliar diseases in Central Queensland.",
+      "journal": "CottonInfo and Australian Cotton Disease Collaboration",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "url": "https://www.cottoninfo.com.au/news-and-publications/news-and-media/disease-quarterly-december-2026"
+    },
+    {
       "title": "Common smut in Ethiopian grain and seed maize",
       "date": "2026-12-12",
       "crops": [
@@ -490,6 +504,20 @@
       "stage": "Advance article",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1093/jee/toag359"
+    },
+    {
+      "title": "Experimental gold nanocluster treatment for wheat stripe rust",
+      "date": "2026-12-10",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Stripe rust and host resistance",
+      "priority": true,
+      "summary": "Qi et al. tested an experimental gold nanocluster treatment in wheat and reported less stripe rust infection in treated plants. The results concern the experimental conditions, and field performance is yet to be established.",
+      "journal": "Functional Plant Biology",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1071/FP26224"
     },
     {
       "title": "Italian ryegrass herbicide susceptibility in North Carolina",
