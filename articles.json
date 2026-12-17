@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 17, 2026, 12:55 a.m. CST",
-  "coverage": "Reviewed Dec 10–17 across 11 core journals, three supplemental journals, and six listed institutional sources, with additional journal and Extension searches. Coverage was partial. Core checks used Cambridge and Oxford listings, Wiley current issues, and indexed APS listings. Supplemental checks used Crop Protection’s in-press listing, Pest Management Science’s Early View and current issue, and indexed Phytopathology and Crop Protection issue results. Institutional checks used Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA listings, with a Texas A&M index search. Direct APS and Texas A&M listings, the Crop Protection issue listing, several core early-publication paths, and Crossref were unavailable.",
+  "checked": "December 17, 2026, 1:56 a.m. CST",
+  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, with broader journal and Extension searches extending to Dec 9. Coverage was partial. Core checks used Oxford and Cambridge publisher listings, Wiley current issues, and indexed APS listings. The Weed Technology regular listing and some Oxford and Wiley early listings were unavailable. Supplemental checks used Crop Protection’s in-press listing, Pest Management Science’s Early View and current issue, and indexed Phytopathology and Crop Protection issue listings. Institutional checks used Crop Protection Network, Iowa State, Nebraska, Minnesota, USDA, and Oklahoma State listings. Texas A&M’s Field Crop IPM listing was unavailable, so checks used public search and the Texas Row Crops Newsletter landing page. Direct APS listings, the Crop Protection regular issue listing, and Crossref were unavailable.",
   "articles": [
     {
       "title": "Wheat streak mosaic virus detection in cereal seed",
@@ -262,6 +262,20 @@
       "url": "https://doi.org/10.1038/s41598-026-67419-8"
     },
     {
+      "title": "Winter grain mites confirmed in Oklahoma Panhandle wheat",
+      "date": "2026-12-14",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Winter grain mites and scouting",
+      "priority": false,
+      "summary": "Oklahoma State University Extension confirmed winter grain mites in wheat in the Oklahoma Panhandle. The alert explains how to distinguish them from brown wheat mites and recommends scouting in December and again in January.",
+      "journal": "Oklahoma State University Extension",
+      "stage": "Extension update",
+      "linkText": "Read the update",
+      "url": "https://extension.okstate.edu/e-pest-alerts/2026/winter-grain-mites-in-wheat"
+    },
+    {
       "title": "Common smut in Ethiopian grain and seed maize",
       "date": "2026-12-12",
       "crops": [
@@ -358,6 +372,22 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1007/s44372-026-01084-z"
+    },
+    {
+      "title": "Review of major crop diseases and integrated management",
+      "date": "2026-12-09",
+      "crops": [
+        "corn",
+        "soybean",
+        "wheat"
+      ],
+      "topic": "Crop diseases and integrated management",
+      "priority": true,
+      "summary": "Zhang et al. reviewed major crop diseases and management options, including corn ear rot and associated mycotoxins, wheat stripe rust, and soybean cyst nematode. The review compares resistant varieties and integrated management practices across crops.",
+      "journal": "Plants",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.3390/plants15243895"
     },
     {
       "title": "First report of soybean red crown rot in Ohio",
