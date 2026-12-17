@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 16, 2026, 7:56 p.m. CST",
-  "coverage": "Reviewed Dec 9–16 across 11 core journals, three supplemental journals, and six listed institutional sources, with additional journal and Extension searches. Coverage was partial. Core checks used Cambridge and Oxford listings, Wiley current issues, and indexed APS listings. Supplemental checks used Crop Protection’s in-press and issue listings plus indexed Phytopathology and Pest Management Science listings. Institutional checks used Crop Protection Network, Iowa State, Nebraska, Minnesota, USDA, and the Texas Row Crops Newsletter homepage, with index searches for Texas A&M field-crop IPM. Direct APS and Pest Management Science listings, several core early-publication paths, the Texas A&M field-crop IPM listing, and Crossref were unavailable.",
+  "checked": "December 16, 2026, 8:55 p.m. CST",
+  "coverage": "Reviewed Dec 9–16 across all 11 core journals, three supplemental journals, and six listed institutional sources, plus additional journal and Extension searches. Coverage was partial. Core checks used Cambridge and Oxford listings, Wiley current issues, and indexed APS and Weed Technology issue listings. Supplemental checks used Crop Protection’s in-press and issue listings, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. Institutional checks used Crop Protection Network, Iowa State, Nebraska, Minnesota, USDA, and the Texas Row Crops Newsletter homepage, plus a Texas A&M field-crop IPM index search. Direct APS listings, several core early-publication paths, the Texas A&M field-crop IPM listing, and Crossref were unavailable.",
   "articles": [
     {
       "title": "Regional insecticide performance against soybean stink bugs in Brazil",
@@ -58,6 +58,21 @@
       "stage": "Accepted manuscript",
       "linkText": "Read the article",
       "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.2023586/abstract"
+    },
+    {
+      "title": "Image-based detection of foliar diseases in corn and wheat",
+      "date": "2026-12-16",
+      "crops": [
+        "corn",
+        "wheat"
+      ],
+      "topic": "Foliar disease diagnostics and stripe rust",
+      "priority": true,
+      "summary": "Naik et al. evaluated an image classifier on a public dataset that included corn leaf diseases and wheat stripe rust and Septoria. The reported 97.3% test accuracy was pooled across six plant types. Field validation remains pending.",
+      "journal": "Discover Applied Sciences",
+      "stage": "Accepted manuscript",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1007/s42452-026-10145-7"
     },
     {
       "title": "Palmer amaranth seed loss and harvest weed seed control",
