@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 17, 2026, 3:56 a.m. CST",
-  "coverage": "Reviewed Dec 10–17 across 11 core journals, three supplemental journals, and six listed institutional sources, plus additional journal and Extension searches. Coverage was partial. Core checks used Cambridge early and regular listings, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS early and issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Supplemental checks used Crop Protection’s in-press listing and indexed issue results, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. The Crop Protection regular issue listing was unavailable. Institutional checks used Crop Protection Network, Iowa State, Nebraska, and USDA listings and Minnesota and Texas A&M public search results. The Minnesota Crop News and Texas A&M Field Crop IPM listings were unavailable.",
+  "checked": "December 17, 2026, 4:56 a.m. CST",
+  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, with additional journal and Extension searches. Coverage was partial. Core checks used Cambridge early and regular listings, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS early and issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Supplemental checks used Crop Protection’s in-press listing and indexed issue results, Pest Management Science’s Early View and issue index, and indexed Phytopathology listings. The current issue tables of contents for Crop Protection and Pest Management Science were unavailable. Institutional checks used listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA. Texas A&M listings were unavailable directly, so checks used public search results.",
   "articles": [
     {
       "title": "Wheat streak mosaic virus detection in cereal seed",
@@ -107,6 +107,20 @@
       "stage": "Accepted manuscript",
       "linkText": "Publisher listing",
       "url": "https://www.cambridge.org/core/journals/weed-science/accepted-manuscripts#:~:text=Integrated%20management%20of%20hood%20canarygrass"
+    },
+    {
+      "title": "Fumonisins and zearalenone in Brazilian maize",
+      "date": "2026-12-17",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Mycotoxins and grain surveillance",
+      "priority": true,
+      "summary": "Fernandes et al. analyzed 989 maize samples from 176 Brazilian municipalities collected in 2015–16. Mycotoxin levels varied by region, year, and growing season. No Bt trait consistently predicted lower fumonisin levels.",
+      "journal": "Mycotoxin Research",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1007/s12550-026-00696-4"
     },
     {
       "title": "Microbial breakdown of fomesafen residues in a soybean study",
@@ -391,6 +405,21 @@
       "stage": "Journal pre-proof",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1016/j.cropro.2026.108004"
+    },
+    {
+      "title": "Mycotoxin screening of retail corn and wheat products",
+      "date": "2026-12-12",
+      "crops": [
+        "corn",
+        "wheat"
+      ],
+      "topic": "Mycotoxins and postharvest testing",
+      "priority": true,
+      "summary": "Xu et al. evaluated a test for 35 mycotoxins and related compounds and applied it to 248 retail samples in Zhejiang, China, including corn and wheat products. Fumonisins in some corn flour and grit samples exceeded the study’s comparison value. The sample was drawn for convenience.",
+      "journal": "Toxins",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.3390/toxins18120542"
     },
     {
       "title": "Comparing two herbicide application methods in corn",
