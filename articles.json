@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 17, 2026, 9:56 a.m. CST",
-  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, with additional journal and Extension searches. Coverage was partial. Core checks used Cambridge early and regular listings, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS early and issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Supplemental checks used Crop Protection’s in-press listing, issue index and selected issue articles, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. The newest Crop Protection issue table of contents was unavailable. Institutional checks used listings from Crop Protection Network, Iowa State, Nebraska, Minnesota’s December archive, USDA, and the Texas Row Crops Newsletter. The Texas A&M Field Crop IPM listing was unavailable, so checks also used public search.",
+  "checked": "December 17, 2026, 11:56 a.m. CST",
+  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, with additional journal and Extension searches. Coverage was partial. Core checks used Cambridge early and regular listings, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS early and issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Supplemental checks used Crop Protection’s issue index and newest issue listing, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. Crop Protection’s in-press listing was unavailable. Institutional checks used listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA. Texas A&M listings were checked through public search because direct access was unavailable.",
   "articles": [
     {
       "title": "Wheat streak mosaic virus detection in cereal seed",
@@ -220,6 +220,20 @@
       "stage": "Extension update",
       "linkText": "Read the update",
       "url": "https://www.farmprogress.com/forage/warmer-winters-bring-new-challenges-for-alfalfa"
+    },
+    {
+      "title": "Endophytic fungi and fall armyworm control in maize",
+      "date": "2026-12-17",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Fall armyworm and biological control",
+      "priority": false,
+      "summary": "Cheng et al. evaluated two naturally occurring fungal isolates in laboratory and field trials. Fall armyworm larvae fed less on treated maize in laboratory tests, and the researchers observed reduced infestation at two field locations in China.",
+      "journal": "Insects",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.3390/insects17121325"
     },
     {
       "title": "Microbial breakdown of fomesafen residues in a soybean study",
@@ -515,7 +529,7 @@
       "priority": false,
       "summary": "Haile et al. examined where and when common smut occurs and which factors are associated with it in Ethiopian grain and seed maize systems. Publisher listing and title only.",
       "journal": "Crop Protection",
-      "stage": "Journal pre-proof",
+      "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1016/j.cropro.2026.108004"
     },
