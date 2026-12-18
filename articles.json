@@ -1,8 +1,22 @@
 {
   "mode": "public",
-  "checked": "December 17, 2026, 8:56 p.m. CST",
-  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, plus additional journal and Extension searches. Coverage was partial. Core checks used Cambridge Accepted Manuscripts, FirstView, and latest volumes, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS First Look, Just Published, and available issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Supplemental checks used Crop Protection’s issue index and indexed article records, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. Crop Protection’s in-press and newest issue contents were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA, plus public search for Texas A&M and additional institutions.",
+  "checked": "December 18, 2026, 4:55 a.m. CST",
+  "coverage": "Reviewed Dec 10–18 across all 11 core journals, three supplemental journals, and six listed institutional sources, with partial coverage. Core checks used Cambridge Accepted Manuscripts, FirstView, and latest volumes, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS records. Direct APS listings, Wiley core Early View and RSS, and Crossref were unavailable. Supplemental checks used Crop Protection volumes 213–214 and the issue index, Pest Management Science Early View and current issue, and indexed Phytopathology records. Crop Protection Articles in Press and RSS were unavailable, and some issue records showed only issue dates. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA, plus public search for Texas A&M because its direct listings were unavailable. Additional peer-reviewed journal and Extension searches included Toxins, Agronomy, Insects, and Plants.",
   "articles": [
+    {
+      "title": "Determination of Ochratoxin A and Zearalenone by Homogeneous Fluorescence Enhancement Immunoassays",
+      "date": "2026-12-17",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Mycotoxins and grain testing",
+      "priority": true,
+      "summary": "Agapov et al. tested separate fluorescence assays for ochratoxin A and zearalenone in fortified wheat samples. The results are a proof of concept, and performance on naturally contaminated grain still needs validation.",
+      "journal": "Toxins",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.3390/toxins18120552"
+    },
     {
       "title": "Soybean tolerance to post-emergence metribuzin",
       "date": "2026-12-17",
