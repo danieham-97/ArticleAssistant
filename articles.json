@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 17, 2026, 6:55 p.m. CST",
-  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, plus additional journal and Extension searches. Coverage was partial. Core checks used Cambridge Accepted Manuscripts, FirstView, and latest volumes, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS First Look, Just Published, and available issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Supplemental checks used Crop Protection’s newest issue, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. Crop Protection’s in-press listing was unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA, with public search for Texas A&M and additional institutions.",
+  "checked": "December 17, 2026, 8:56 p.m. CST",
+  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, plus additional journal and Extension searches. Coverage was partial. Core checks used Cambridge Accepted Manuscripts, FirstView, and latest volumes, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS First Look, Just Published, and available issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Supplemental checks used Crop Protection’s issue index and indexed article records, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. Crop Protection’s in-press and newest issue contents were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA, plus public search for Texas A&M and additional institutions.",
   "articles": [
     {
       "title": "Soybean tolerance to post-emergence metribuzin",
@@ -447,6 +447,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1186/s12870-026-10557-y"
+    },
+    {
+      "title": "Pendimethalin effects on a cotton aphid parasitoid",
+      "date": "2026-12-15",
+      "crops": [
+        "cotton"
+      ],
+      "topic": "Cotton aphid, biological control, and herbicide effects",
+      "priority": false,
+      "summary": "Zou et al. found that pendimethalin exposure shortened the lifespan of the parasitoid wasp Binodoxys communis and reduced its parasitism and adult emergence in laboratory tests. The wasp is a natural enemy of cotton aphids. Field effects remain unverified.",
+      "journal": "Pest Management Science",
+      "stage": "Early View",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1002/ps.71563"
     },
     {
       "title": "Palmer amaranth seed loss and harvest weed seed control",
