@@ -1,8 +1,22 @@
 {
   "mode": "public",
-  "checked": "December 18, 2026, 5:56 a.m. CST",
-  "coverage": "Reviewed Dec 10–18 across all 11 core journals, three supplemental journals, and six designated institutional sources, with partial coverage. Core checks used Cambridge Accepted Manuscripts, FirstView, and latest volumes, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS records. Direct APS listings, Wiley core Early View and RSS, and Crossref were unavailable. Supplemental checks used Crop Protection’s Articles in Press and indexed issue or article records, Pest Management Science’s Early View and current issue, and indexed Phytopathology records. The Crop Protection RSS feed and some direct issue listings were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA, plus public search for Texas A&M because its direct listings were unavailable. Additional journal and Extension searches included Plants, Toxins, Agronomy, and Insects.",
+  "checked": "December 18, 2026, 6:55 a.m. CST",
+  "coverage": "Reviewed Dec 10–18 across all 11 core journals, three supplemental journals, and six designated institutional sources, with partial coverage. Core checks used Cambridge Accepted Manuscripts, FirstView, and latest volumes, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS records. Direct APS listings, Wiley core Early View and RSS, and Crossref were unavailable. Supplemental checks used Crop Protection’s Articles in Press and indexed article records, Pest Management Science’s Early View and current issue, and indexed Phytopathology records. The Crop Protection RSS feed and current issue listings were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA, plus public search for Texas A&M because its direct listings were unavailable. Additional searches included Plant Methods, Plants, Toxins, Agronomy, Insects, and land-grant Extension sources.",
   "articles": [
+    {
+      "title": "Estimating cotton leaf area under Verticillium wilt stress",
+      "date": "2026-12-18",
+      "crops": [
+        "cotton"
+      ],
+      "topic": "Verticillium wilt and canopy monitoring",
+      "priority": false,
+      "summary": "Tian et al. used drone images to estimate leaf area in cotton affected by Verticillium wilt. They compared the estimates with ground measurements from a single field in Xinjiang, China.",
+      "journal": "Plant Methods",
+      "stage": "Accepted manuscript",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1186/s13007-026-01630-6"
+    },
     {
       "title": "Cotton-associated microbes for disease suppression",
       "date": "2026-12-17",
