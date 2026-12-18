@@ -1,8 +1,22 @@
 {
   "mode": "public",
-  "checked": "December 18, 2026, 4:55 a.m. CST",
-  "coverage": "Reviewed Dec 10–18 across all 11 core journals, three supplemental journals, and six listed institutional sources, with partial coverage. Core checks used Cambridge Accepted Manuscripts, FirstView, and latest volumes, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS records. Direct APS listings, Wiley core Early View and RSS, and Crossref were unavailable. Supplemental checks used Crop Protection volumes 213–214 and the issue index, Pest Management Science Early View and current issue, and indexed Phytopathology records. Crop Protection Articles in Press and RSS were unavailable, and some issue records showed only issue dates. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA, plus public search for Texas A&M because its direct listings were unavailable. Additional peer-reviewed journal and Extension searches included Toxins, Agronomy, Insects, and Plants.",
+  "checked": "December 18, 2026, 5:56 a.m. CST",
+  "coverage": "Reviewed Dec 10–18 across all 11 core journals, three supplemental journals, and six designated institutional sources, with partial coverage. Core checks used Cambridge Accepted Manuscripts, FirstView, and latest volumes, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS records. Direct APS listings, Wiley core Early View and RSS, and Crossref were unavailable. Supplemental checks used Crop Protection’s Articles in Press and indexed issue or article records, Pest Management Science’s Early View and current issue, and indexed Phytopathology records. The Crop Protection RSS feed and some direct issue listings were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA, plus public search for Texas A&M because its direct listings were unavailable. Additional journal and Extension searches included Plants, Toxins, Agronomy, and Insects.",
   "articles": [
+    {
+      "title": "Cotton-associated microbes for disease suppression",
+      "date": "2026-12-17",
+      "crops": [
+        "cotton"
+      ],
+      "topic": "Biological control of cotton diseases",
+      "priority": false,
+      "summary": "Irizarry reviewed studies of cotton-associated bacteria and fungi that can suppress Verticillium wilt, Fusarium wilt, and seedling damping-off. The review notes that effectiveness can vary by cultivar and growing conditions.",
+      "journal": "Plants",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.3390/plants15244026"
+    },
     {
       "title": "Determination of Ochratoxin A and Zearalenone by Homogeneous Fluorescence Enhancement Immunoassays",
       "date": "2026-12-17",
