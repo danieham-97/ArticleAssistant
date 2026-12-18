@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 18, 2026, 7:55 a.m. CST",
-  "coverage": "Reviewed Dec 10–18 across all 11 core journals, three supplemental journals, and six designated institutional sources, with partial coverage. Core checks used Cambridge Accepted Manuscripts, FirstView, and latest volumes, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS records. Direct APS listings, Wiley core Early View and RSS, and Crossref were unavailable. Supplemental checks used Crop Protection’s Articles in Press, issue index, and indexed article records, Pest Management Science’s Early View and current issue, and indexed Phytopathology records. Crop Protection’s RSS feed and the full listings for volumes 213–214 were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA, plus public search for Texas A&M because its direct listings were unavailable. Additional searches included peer-reviewed journals and land-grant Extension sources.",
+  "checked": "December 18, 2026, 9:55 a.m. CST",
+  "coverage": "Reviewed Dec 10–18 across all 11 core journals, three supplemental journals, and six designated institutional sources, with partial coverage. Core checks used Cambridge Accepted Manuscripts, FirstView, and latest volumes, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS records. Direct APS listings, Wiley core Early View and RSS, and Crossref were unavailable. Supplemental checks used Pest Management Science Early View and current issue, indexed Phytopathology records, and indexed Crop Protection article records. Crop Protection’s direct in-press and issue listings and RSS were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA, plus indexed Texas A&M pages because its direct listings were unavailable. Additional peer-reviewed journals and Extension sources were searched.",
   "articles": [
     {
       "title": "Estimating cotton leaf area under Verticillium wilt stress",
@@ -374,8 +374,8 @@
       "summary": "Jin et al. modeled where four invasive weeds and three crops, including corn and alfalfa, could overlap by midcentury. The projected overlap of common ragweed and corn expanded even as their modeled environmental niches became less similar.",
       "journal": "Weed Science",
       "stage": "Published",
-      "linkText": "Publisher listing",
-      "url": "https://www.cambridge.org/core/journals/weed-science/listing?pageNum=1#:~:text=Climate%20change%20reshapes%20environmental%20niche%20overlap"
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1017/wsc.2026.10163"
     },
     {
       "title": "Microbial breakdown of fomesafen residues in a soybean study",
