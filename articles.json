@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 18, 2026, 6:55 a.m. CST",
-  "coverage": "Reviewed Dec 10–18 across all 11 core journals, three supplemental journals, and six designated institutional sources, with partial coverage. Core checks used Cambridge Accepted Manuscripts, FirstView, and latest volumes, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS records. Direct APS listings, Wiley core Early View and RSS, and Crossref were unavailable. Supplemental checks used Crop Protection’s Articles in Press and indexed article records, Pest Management Science’s Early View and current issue, and indexed Phytopathology records. The Crop Protection RSS feed and current issue listings were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA, plus public search for Texas A&M because its direct listings were unavailable. Additional searches included Plant Methods, Plants, Toxins, Agronomy, Insects, and land-grant Extension sources.",
+  "checked": "December 18, 2026, 7:55 a.m. CST",
+  "coverage": "Reviewed Dec 10–18 across all 11 core journals, three supplemental journals, and six designated institutional sources, with partial coverage. Core checks used Cambridge Accepted Manuscripts, FirstView, and latest volumes, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS records. Direct APS listings, Wiley core Early View and RSS, and Crossref were unavailable. Supplemental checks used Crop Protection’s Articles in Press, issue index, and indexed article records, Pest Management Science’s Early View and current issue, and indexed Phytopathology records. Crop Protection’s RSS feed and the full listings for volumes 213–214 were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA, plus public search for Texas A&M because its direct listings were unavailable. Additional searches included peer-reviewed journals and land-grant Extension sources.",
   "articles": [
     {
       "title": "Estimating cotton leaf area under Verticillium wilt stress",
@@ -85,8 +85,8 @@
       "summary": "Easter et al. found that bixlozone-resistant annual ryegrass populations from southern Australian cropping fields also resisted several other herbicides in dose-response tests. Bixlozone is used to manage this weed in Australian wheat and barley.",
       "journal": "Weed Science",
       "stage": "Accepted manuscript",
-      "linkText": "Publisher listing",
-      "url": "https://www.cambridge.org/core/journals/weed-science/accepted-manuscripts#:~:text=Field%20evolved%20resistance%20to%20bixlozone"
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1017/wsc.2026.10177"
     },
     {
       "title": "Prioritizing emerging mycotoxins for corn surveillance",
@@ -261,8 +261,8 @@
       "summary": "In central Nebraska field trials, Lindquist et al. found that velvetleaf reduced the light and soil water available to corn. Reduced light was associated with lower corn yield in both years, and water supply also mattered in the drought year.",
       "journal": "Weed Science",
       "stage": "Accepted manuscript",
-      "linkText": "Publisher listing",
-      "url": "https://www.cambridge.org/core/journals/weed-science/accepted-manuscripts#:~:text=Mechanisms%20of%20Corn%2DVelvetleaf"
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1017/wsc.2026.10176"
     },
     {
       "title": "Corn tolerance to mesotrione under high temperatures",
@@ -275,8 +275,8 @@
       "summary": "Parrey et al. found more mesotrione injury in corn grown under high temperatures in growth chambers. The results suggest that heat can change how corn absorbs and breaks down the herbicide under the conditions tested.",
       "journal": "Weed Science",
       "stage": "Accepted manuscript",
-      "linkText": "Publisher listing",
-      "url": "https://www.cambridge.org/core/journals/weed-science/accepted-manuscripts#:~:text=Physiological%20basis%20of%20corn%20injury%20to%20mesotrione"
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1017/wsc.2026.10175"
     },
     {
       "title": "Soybean resistance to bacterial foliar diseases",
