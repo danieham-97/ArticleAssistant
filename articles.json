@@ -1,8 +1,22 @@
 {
   "mode": "public",
-  "checked": "December 17, 2026, 5:56 p.m. CST",
-  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, plus additional journal and Extension searches. Coverage was partial. Core checks used Cambridge Accepted Manuscripts, FirstView, and latest volumes, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS First Look, Just Published, and available issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Supplemental checks used Crop Protection’s issue index and newest issue, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. Crop Protection’s in-press listing was unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA, with public search for Texas A&M and additional institutions.",
+  "checked": "December 17, 2026, 6:55 p.m. CST",
+  "coverage": "Reviewed Dec 10–17 across all 11 core journals, three supplemental journals, and six listed institutional sources, plus additional journal and Extension searches. Coverage was partial. Core checks used Cambridge Accepted Manuscripts, FirstView, and latest volumes, Oxford advance or Latest Articles and current issues, Wiley current issues, and indexed APS First Look, Just Published, and available issue listings. Direct APS listings, Wiley core early listings and feeds, and Crossref were unavailable. Supplemental checks used Crop Protection’s newest issue, Pest Management Science’s Early View and current issue, and indexed Phytopathology listings. Crop Protection’s in-press listing was unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA, with public search for Texas A&M and additional institutions.",
   "articles": [
+    {
+      "title": "Soybean tolerance to post-emergence metribuzin",
+      "date": "2026-12-17",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Metribuzin and crop tolerance",
+      "priority": false,
+      "summary": "Zhou et al. screened 178 soybean accessions in two greenhouse trials and found genetic regions associated with less injury from post-emergence metribuzin. The results identify candidates for breeding research and still need field validation.",
+      "journal": "BMC Plant Biology",
+      "stage": "Accepted manuscript",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1186/s12870-026-10584-9"
+    },
     {
       "title": "Palmer amaranth resistance to corn herbicides in Spain",
       "date": "2026-12-17",
