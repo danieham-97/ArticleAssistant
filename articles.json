@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 19, 2026, 1:56 p.m. CST",
-  "coverage": "December 10–19 review found one new research network update and no verified new journal articles, publication-stage changes, or link corrections. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley current issues, and indexed APS listings. The Weed Science Accepted Manuscripts article list was reviewed through search-indexed publisher results. Direct APS listings, Wiley core Early View and RSS, and Crossref index queries were unavailable. Supplemental checks used Crop Protection’s issue index, Volume 213 and public article records, Pest Management Science Early View and current issue, and indexed Phytopathology listings. Crop Protection’s direct Articles in Press, Volume 214 and RSS were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA ARS, plus indexed Texas A&M listings because its direct listings were unavailable. Additional peer-reviewed journals and research and Extension networks were searched.",
+  "checked": "December 19, 2026, 2:55 p.m. CST",
+  "coverage": "December 10–19 review found one newly verified peer-reviewed journal article and one agency report. No publication-stage changes or link corrections were verified. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley current issues, and indexed APS listings. Direct APS listings, Wiley core Early View and RSS, and Crossref index queries were unavailable. Supplemental checks used Crop Protection Articles in Press and indexed regular issue or article records, Pest Management Science Early View and current issue, and indexed Phytopathology listings. Direct Crop Protection regular issue listings and RSS were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA ARS, with indexed Texas A&M records because its direct listings were unavailable. Additional journal, Extension, and public plant protection sources were searched.",
   "articles": [
     {
       "title": "Estimating cotton leaf area under Verticillium wilt stress",
@@ -30,6 +30,20 @@
       "stage": "Research network resource",
       "linkText": "Read the update",
       "url": "https://interreg-baltic.eu/project-posts/pestspace/field-visit-in-west-pomerania-tracking-powdery-mildew-despite-the-cold/"
+    },
+    {
+      "title": "Official fall armyworm detection in Morocco",
+      "date": "2026-12-18",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Fall armyworm and pest detection",
+      "priority": false,
+      "summary": "Morocco’s plant protection authority reported its first confirmed fall armyworm detections at two maize production sites in Taroudant province. Its preliminary report describes a restricted distribution under official control.",
+      "journal": "International Plant Protection Convention",
+      "stage": "Agency report",
+      "linkText": "Read the update",
+      "url": "https://www.ippc.int/en/countries/morocco/pestreports/2026/12/pest-report-spodoptera-frugiperda-morocco/"
     },
     {
       "title": "Cotton-associated microbes for disease suppression",
@@ -533,6 +547,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1094/PHP-07-26-0144-RS"
+    },
+    {
+      "title": "Bipolaris leaf spot and corn yield in Paraguay",
+      "date": "2026-12-16",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Bipolaris leaf spot and foliar disease management",
+      "priority": true,
+      "summary": "Fernández-Gamarra et al. tested five corn hybrids at two sites in Paraguay over one season. Greater leaf spot severity was associated with lower yields, and fungicide-treated plots yielded more in eight of ten hybrid-by-site comparisons.",
+      "journal": "Revista de la Sociedad Científica del Paraguay",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://sociedadcientifica.org.py/ojs/index.php/rscpy/article/view/523"
     },
     {
       "title": "Pendimethalin effects on a cotton aphid parasitoid",
