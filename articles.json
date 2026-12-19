@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 19, 2026, 2:55 p.m. CST",
-  "coverage": "December 10–19 review found one newly verified peer-reviewed journal article and one agency report. No publication-stage changes or link corrections were verified. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley current issues, and indexed APS listings. Direct APS listings, Wiley core Early View and RSS, and Crossref index queries were unavailable. Supplemental checks used Crop Protection Articles in Press and indexed regular issue or article records, Pest Management Science Early View and current issue, and indexed Phytopathology listings. Direct Crop Protection regular issue listings and RSS were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA ARS, with indexed Texas A&M records because its direct listings were unavailable. Additional journal, Extension, and public plant protection sources were searched.",
+  "checked": "December 19, 2026, 4:56 p.m. CST",
+  "coverage": "The December 10–19 overlap yielded two newly verified research network updates. No new journal articles, publication-stage changes, or link corrections were verified. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley current issues, and indexed APS listings. Direct APS listings, Wiley core Early View and RSS, and Crossref index queries were unavailable. Supplemental checks used Crop Protection Articles in Press and Volumes 213 and 214, the Pest Management Science current issue and indexed Early View, and indexed Phytopathology listings. Crop Protection’s issue index and RSS and the direct Pest Management Science Early View listing were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, and USDA ARS, and indexed Minnesota and Texas A&M listings because their direct listings were unavailable. Additional peer-reviewed, Extension, research network, and public plant protection sources were searched.",
   "articles": [
     {
       "title": "Estimating cotton leaf area under Verticillium wilt stress",
@@ -945,6 +945,34 @@
       "stage": "Extension update",
       "linkText": "Read the update",
       "url": "https://smallgrains.wsu.edu/26wintermites/"
+    },
+    {
+      "title": "Johnson grass detected in a Bay of Plenty corn crop",
+      "date": "2026-12-11",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Johnson grass and weed detection",
+      "priority": false,
+      "summary": "New Zealand’s Foundation for Arable Research reported that a grower identified Johnson grass in a Bay of Plenty corn crop in late November. Seed and Grain Readiness and Response is working with Biosecurity New Zealand on the response.",
+      "journal": "Foundation for Arable Research",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "url": "https://www.far.org.nz/resources/biosecurity-alert-johnson-grass-detected-in-bay-of-plenty-maize-crop"
+    },
+    {
+      "title": "December fall armyworm scouting in New Zealand corn",
+      "date": "2026-12-11",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Fall armyworm and scouting",
+      "priority": false,
+      "summary": "The Foundation for Arable Research reported one confirmed fall armyworm moth in a Northland trap in early December. A suspected Westland specimen remained unconfirmed, and the network called for continued scouting.",
+      "journal": "Foundation for Arable Research",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "url": "https://www.far.org.nz/resources/crop-action-issue-22-2026"
     },
     {
       "title": "Cotton thrips, variety, and acephate",
