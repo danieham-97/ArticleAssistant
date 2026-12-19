@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 19, 2026, 3:55 a.m. CST",
-  "coverage": "Reviewed December 10–19 across all 11 core journals, three supplemental journals, and six designated institutional sources, with partial coverage. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest issues, both Wiley current issues, and indexed APS listings. Direct APS listings, Wiley core Early View and RSS, and Crossref index queries were unavailable. Supplemental checks used Pest Management Science Early View and current issue, indexed Phytopathology listings, and Crop Protection’s Articles in Press and public article records. Direct Crop Protection issue listings and RSS were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA ARS, and indexed records for Texas A&M. Additional peer-reviewed and land-grant Extension sources were searched, including the indexed Washington State University Extension alert.",
+  "checked": "December 19, 2026, 4:55 a.m. CST",
+  "coverage": "Reviewed December 10–19 across all 11 core journals, three supplemental journals, and six designated institutional sources, with partial coverage. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest issues, both Wiley current issues, and indexed APS listings. Direct APS listings, Wiley core Early View and RSS, and Crossref index queries were unavailable. Supplemental checks used Pest Management Science Early View and current issue, indexed Phytopathology listings, and Crop Protection volume 213 and public article records. Crop Protection’s Articles in Press, volume 214 listing and RSS were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA ARS, and indexed records for Texas A&M because its direct listings were unavailable. Additional peer-reviewed and land-grant Extension sources were searched.",
   "articles": [
     {
       "title": "Estimating cotton leaf area under Verticillium wilt stress",
@@ -429,7 +429,7 @@
       "priority": false,
       "summary": "Rajchanuwong et al. evaluated three biological treatments for fall armyworm in Thai sweet corn and field corn. Effects on larval numbers and crop damage varied by crop and season.",
       "journal": "Crop Protection",
-      "stage": "Journal pre-proof",
+      "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1016/j.cropro.2026.108013"
     },
