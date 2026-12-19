@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 19, 2026, 5:55 a.m. CST",
-  "coverage": "Reviewed December 10–19 across all 11 core journals, three supplemental journals, and six designated institutional sources, with partial coverage. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest issues, both Wiley current issues, and indexed APS listings. Direct APS listings, Wiley core Early View and RSS, and Crossref index queries were unavailable. Supplemental checks used Pest Management Science Early View and current issue, indexed Phytopathology listings, and indexed Crop Protection article records. Direct Crop Protection listings and RSS were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA ARS, plus indexed records for Texas A&M because its direct listings were unavailable. Additional peer-reviewed and institutional sources were searched. The Prairie Crop Disease Monitoring Network summary and publication date were verified from the publisher’s indexed text because the direct page and report PDF were unavailable.",
+  "checked": "December 19, 2026, 8:56 a.m. CST",
+  "coverage": "Reviewed December 10–19 across all 11 core journals, three supplemental journals, and six designated institutional sources, with partial coverage. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest issues, both Wiley current issues, and indexed APS listings. Direct APS listings, Wiley core Early View and RSS, and Crossref index queries were unavailable. Supplemental checks used Pest Management Science Early View and current issue, indexed Phytopathology listings, and public Crop Protection article records. Direct Crop Protection early and issue listings and RSS were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA ARS, plus indexed records for Texas A&M because its direct listings were unavailable. Additional peer-reviewed and institutional sources were searched, including the publishers of the two new journal entries.",
   "articles": [
     {
       "title": "Estimating cotton leaf area under Verticillium wilt stress",
@@ -376,6 +376,22 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1017/wsc.2026.10163"
+    },
+    {
+      "title": "Review of nematode and fungal diseases in field crops",
+      "date": "2026-12-17",
+      "crops": [
+        "soybean",
+        "wheat",
+        "cotton"
+      ],
+      "topic": "Nematodes, sudden death syndrome, and fungal disease",
+      "priority": true,
+      "summary": "This review covers mixed nematode and fungal diseases in eight crops, including soybean, wheat, and cotton. It discusses soybean cyst nematode and sudden death syndrome and identifies gaps in field-tested management and decision thresholds for mixed infections.",
+      "journal": "Crops",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.3390/crops6060134"
     },
     {
       "title": "Microbial breakdown of fomesafen residues in a soybean study",
@@ -915,6 +931,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1071/FP26224"
+    },
+    {
+      "title": "Fungicide sensitivity in the wheat head blight pathogen",
+      "date": "2026-12-10",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Fusarium head blight and fungicide sensitivity",
+      "priority": true,
+      "summary": "A laboratory study tested 152 North American isolates of the fungus that causes Fusarium head blight in wheat. Sensitivity varied, but the isolates generally remained sensitive to propiconazole and tebuconazole.",
+      "journal": "Microbiology",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1099/mic.0.001803"
     },
     {
       "title": "Italian ryegrass herbicide susceptibility in North Carolina",
