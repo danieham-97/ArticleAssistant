@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 18, 2026, 11:56 a.m. CST",
-  "coverage": "Reviewed December 10–18 across all 11 core journals, three supplemental journals, and six designated institutional sources, with partial coverage. Core checks used Cambridge Accepted Manuscripts, FirstView, and latest volumes, Oxford current issues and Advance Articles or Latest Articles, Wiley current issues, and indexed APS listings, including Plant Health Progress Just Published. Direct APS listings, Wiley core Early View and RSS, and Crossref queries were unavailable. Supplemental checks used Crop Protection articles in press and volumes 213–214, Pest Management Science Early View and current issue, and indexed Phytopathology listings. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA. Texas A&M direct listings were unavailable, so indexed records were checked. Additional peer-reviewed and land-grant Extension sources were searched.",
+  "checked": "December 19, 2026, 3:55 a.m. CST",
+  "coverage": "Reviewed December 10–19 across all 11 core journals, three supplemental journals, and six designated institutional sources, with partial coverage. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest issues, both Wiley current issues, and indexed APS listings. Direct APS listings, Wiley core Early View and RSS, and Crossref index queries were unavailable. Supplemental checks used Pest Management Science Early View and current issue, indexed Phytopathology listings, and Crop Protection’s Articles in Press and public article records. Direct Crop Protection issue listings and RSS were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA ARS, and indexed records for Texas A&M. Additional peer-reviewed and land-grant Extension sources were searched, including the indexed Washington State University Extension alert.",
   "articles": [
     {
       "title": "Estimating cotton leaf area under Verticillium wilt stress",
@@ -858,6 +858,20 @@
       "stage": "Ahead of print",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1002/ps.71549"
+    },
+    {
+      "title": "Winter grain mite reported again in Washington wheat",
+      "date": "2026-12-11",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Winter grain mites and scouting",
+      "priority": false,
+      "summary": "Washington State University Extension reported a new winter grain mite sighting in winter wheat near Wilbur, Washington. The alert links the local report to earlier Extension guidance on identifying the mite and recognizing crop injury.",
+      "journal": "Washington State University Extension",
+      "stage": "Extension update",
+      "linkText": "Read the update",
+      "url": "https://smallgrains.wsu.edu/26wintermites/"
     },
     {
       "title": "Cotton thrips, variety, and acephate",
