@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 19, 2026, 4:55 a.m. CST",
-  "coverage": "Reviewed December 10–19 across all 11 core journals, three supplemental journals, and six designated institutional sources, with partial coverage. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest issues, both Wiley current issues, and indexed APS listings. Direct APS listings, Wiley core Early View and RSS, and Crossref index queries were unavailable. Supplemental checks used Pest Management Science Early View and current issue, indexed Phytopathology listings, and Crop Protection volume 213 and public article records. Crop Protection’s Articles in Press, volume 214 listing and RSS were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA ARS, and indexed records for Texas A&M because its direct listings were unavailable. Additional peer-reviewed and land-grant Extension sources were searched.",
+  "checked": "December 19, 2026, 5:55 a.m. CST",
+  "coverage": "Reviewed December 10–19 across all 11 core journals, three supplemental journals, and six designated institutional sources, with partial coverage. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest issues, both Wiley current issues, and indexed APS listings. Direct APS listings, Wiley core Early View and RSS, and Crossref index queries were unavailable. Supplemental checks used Pest Management Science Early View and current issue, indexed Phytopathology listings, and indexed Crop Protection article records. Direct Crop Protection listings and RSS were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA ARS, plus indexed records for Texas A&M because its direct listings were unavailable. Additional peer-reviewed and institutional sources were searched. The Prairie Crop Disease Monitoring Network summary and publication date were verified from the publisher’s indexed text because the direct page and report PDF were unavailable.",
   "articles": [
     {
       "title": "Estimating cotton leaf area under Verticillium wilt stress",
@@ -731,6 +731,21 @@
       "stage": "Research network resource",
       "linkText": "Read the update",
       "url": "https://www.cottoninfo.com.au/news-and-publications/news-and-media/disease-quarterly-december-2026"
+    },
+    {
+      "title": "2026 wheat and barley disease survey in the Canadian Prairies",
+      "date": "2026-12-14",
+      "crops": [
+        "wheat",
+        "barley"
+      ],
+      "topic": "Cereal disease surveillance and stripe rust",
+      "priority": true,
+      "summary": "The network summarized 2026 cereal disease surveys across the Canadian Prairies. It reported wheat stripe rust near Saskatoon, bacterial leaf streak in Alberta wheat and barley, and more severe Fusarium head blight than usual in Manitoba.",
+      "journal": "Prairie Crop Disease Monitoring Network",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "url": "https://prairiecropdisease.com/2026/12/14/western-committee-on-plant-disease-cereal-crop-disease-summary/"
     },
     {
       "title": "Common smut in Ethiopian grain and seed maize",
