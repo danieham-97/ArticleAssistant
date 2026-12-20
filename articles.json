@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 19, 2026, 7:56 p.m. CST",
-  "coverage": "The December 10–19 overlap yielded one newly verified agency report. No new journal articles, publication-stage changes, or link corrections were verified. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley current issues, and indexed APS listings. Direct APS listings, Wiley core Early View and RSS, and Crossref index queries were unavailable. Supplemental checks used Crop Protection Articles in Press, its issue index and Volumes 213 and 214, Pest Management Science Early View and current issue, and indexed Phytopathology listings. Crop Protection RSS and direct Phytopathology listings were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA ARS, plus indexed Texas A&M listings because its direct listings were unavailable. Additional peer-reviewed, Extension, research network, and public plant protection sources were searched.",
+  "checked": "December 19, 2026, 8:56 p.m. CST",
+  "coverage": "The December 10–19 overlap yielded one newly verified agency report. No new journal articles, publication-stage changes, or link corrections were verified. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley current issues, and journal-specific indexed APS results. Direct APS listings, Wiley core Early View and RSS, and Crossref index queries were unavailable. Supplemental checks used Crop Protection Articles in Press and Volume 213, Pest Management Science Early View and current issue, and indexed Phytopathology listings. Crop Protection’s issue index, Volume 214 and RSS, and direct Phytopathology listings were unavailable. Institutional checks used the public listings of Crop Protection Network, Iowa State, Nebraska, Minnesota, USDA ARS and the Texas Row Crops Newsletter. Texas A&M’s South Texas field crop IPM page was unavailable directly and was checked through public search. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
   "articles": [
     {
       "title": "Estimating cotton leaf area under Verticillium wilt stress",
@@ -434,6 +434,20 @@
       "stage": "Research network resource",
       "linkText": "Read the update",
       "url": "https://www.maizar.org.ar/vertext.php?id=1048"
+    },
+    {
+      "title": "Brazilian crop monitoring detects Asian soybean rust in Mato Grosso do Sul",
+      "date": "2026-12-17",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Asian soybean rust and scouting",
+      "priority": true,
+      "summary": "Brazil’s national crop monitoring bulletin reported scattered Asian soybean rust detections in the southern border region of Mato Grosso do Sul during its December 1–15 survey. Persistent rain hindered scouting and disease management in the state.",
+      "journal": "Companhia Nacional de Abastecimento (Conab)",
+      "stage": "Agency report",
+      "linkText": "Read the update",
+      "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-graos/monitoramento-agricola/boletim-de-monitoramento-dos-cultivos-de-verao-inverno-dezembro-2026/view"
     },
     {
       "title": "Microbial breakdown of fomesafen residues in a soybean study",
