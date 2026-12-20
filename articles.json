@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 20, 2026, 8:55 a.m. CST",
-  "coverage": "The December 12–20 review found one new core journal article. No new supplemental articles, institutional updates, publication-stage changes, or link corrections were verified in the sources checked. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley journal homepages and current issues, and indexed APS listings. Direct APS listings and RSS, Wiley core Early View and RSS, and direct Crossref index queries were unavailable. Supplemental checks used Pest Management Science Early View and current issue, Crop Protection Articles in Press and Volumes 213 and 214, and indexed Phytopathology listings. Direct Phytopathology listings and RSS and Crop Protection RSS were unavailable. Institutional checks used direct listings from Crop Protection Network, Iowa State, Nebraska, Minnesota and USDA ARS and indexed listings from Texas A&M. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
+  "checked": "December 20, 2026, 11:56 a.m. CST",
+  "coverage": "The December 12–20 review verified one new Extension update, on soybean stem canker in Arkansas. No new journal matches, publication-stage changes, or link corrections were verified in the sources checked. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley journal homepages and current issues, and indexed APS listings. Direct APS listings and RSS, Wiley core Early View and RSS, and direct Crossref queries were unavailable. Supplemental checks used Pest Management Science Early View and the current issue, Crop Protection Volume 213, and indexed Phytopathology and Crop Protection results. Direct Phytopathology listings and RSS and the Crop Protection Articles in Press listing, issue index, Volume 214 and RSS were unavailable. Institutional checks used direct listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA ARS. Texas A&M AgriLife listings were checked through public search after direct access failed. Additional peer-reviewed, Extension, research network, and public agency sources were searched. The Arkansas report was verified through indexed text from its original Extension publisher.",
   "articles": [
     {
       "title": "Penn State tests fungicides for Gibberella ear rot in corn",
@@ -532,6 +532,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1002/agj2.70659"
+    },
+    {
+      "title": "Stem Canker in Arkansas, 2026",
+      "date": "2026-12-17",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Stem canker and Diaporthe",
+      "priority": true,
+      "summary": "Arkansas Extension reported widespread soybean stem canker in 2026. Samples from affected fields frequently yielded Diaporthe longicolla, alongside other Diaporthe species. The report notes that resistance to southern stem canker may give growers limited information about how a variety responds to the other species.",
+      "journal": "University of Arkansas System Division of Agriculture Cooperative Extension Service",
+      "stage": "Extension update",
+      "linkText": "Read the update",
+      "url": "https://arkansascrops.uada.edu/posts/disease/stem-canker-2026.aspx"
     },
     {
       "title": "Microbial breakdown of fomesafen residues in a soybean study",
