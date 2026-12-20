@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 19, 2026, 9:56 p.m. CST",
-  "coverage": "The December 10–19 overlap yielded one newly verified core journal article and one Extension update. No publication-stage changes or link corrections were verified. Coverage was partial across 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley current issues, and journal-specific public searches and bibliographic indexes for APS. Direct APS listings and RSS, Wiley core Early View and RSS, and direct Crossref index queries were unavailable. Supplemental checks used Crop Protection Volume 213 and indexed records, Pest Management Science Early View and current issue, and indexed Phytopathology results. Direct Phytopathology listings and Crop Protection Articles in Press, the issue index, Volume 214 and RSS were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota and USDA ARS, plus indexed Texas A&M results because its direct listings were unavailable. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
+  "checked": "December 19, 2026, 10:55 p.m. CST",
+  "coverage": "The December 10–19 overlap yielded one newly verified peer-reviewed article from an additional journal. No new core or designated supplemental journal articles, institutional updates, publication-stage changes, or link corrections were verified. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley current issues, and journal-specific indexed APS results. Direct APS listings and RSS, Wiley core Early View and RSS, and direct Crossref index queries were unavailable. Supplemental checks used Crop Protection Volume 213 and indexed records, Pest Management Science Early View and current issue, and indexed Phytopathology results. Direct Phytopathology listings and Crop Protection Articles in Press, the issue index, Volume 214 and RSS were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota and USDA ARS. Texas A&M’s two listings were unavailable directly and were checked through public search. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
   "articles": [
     {
       "title": "Penn State tests fungicides for Gibberella ear rot in corn",
@@ -58,6 +58,20 @@
       "stage": "Agency report",
       "linkText": "Read the update",
       "url": "https://www.ippc.int/en/countries/morocco/pestreports/2026/12/pest-report-spodoptera-frugiperda-morocco/"
+    },
+    {
+      "title": "Missouri field trial of foliar insecticides for corn leafhopper",
+      "date": "2026-12-18",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Corn leafhopper and foliar insecticides",
+      "priority": false,
+      "summary": "Friedrich et al. compared foliar insecticides at one Missouri research farm. Three treatments had fewer corn leafhoppers than the untreated plots 21 days after application. Counts had risen by day 21 in every treatment.",
+      "journal": "Arthropod Management Tests",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1093/amt/tsag124"
     },
     {
       "title": "Cotton-associated microbes for disease suppression",
