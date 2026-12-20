@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 19, 2026, 6:56 p.m. CST",
-  "coverage": "The December 10–19 overlap yielded two newly verified research network updates and one agency report. No new journal articles, publication-stage changes, or link corrections were verified. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley current issues, and indexed APS listings. Direct APS listings, Wiley core Early View and RSS, and Crossref index queries were unavailable. Supplemental checks used Crop Protection Articles in Press, Volume 214 and indexed Volume 213 records, Pest Management Science Early View and current issue, and indexed Phytopathology listings. Crop Protection’s issue index, direct Volume 213 listing, and RSS were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA ARS, plus indexed Texas A&M listings because its direct listings were unavailable. Additional peer-reviewed, Extension, research network, and public plant protection sources were searched.",
+  "checked": "December 19, 2026, 7:56 p.m. CST",
+  "coverage": "The December 10–19 overlap yielded one newly verified agency report. No new journal articles, publication-stage changes, or link corrections were verified. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley current issues, and indexed APS listings. Direct APS listings, Wiley core Early View and RSS, and Crossref index queries were unavailable. Supplemental checks used Crop Protection Articles in Press, its issue index and Volumes 213 and 214, Pest Management Science Early View and current issue, and indexed Phytopathology listings. Crop Protection RSS and direct Phytopathology listings were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA ARS, plus indexed Texas A&M listings because its direct listings were unavailable. Additional peer-reviewed, Extension, research network, and public plant protection sources were searched.",
   "articles": [
     {
       "title": "Estimating cotton leaf area under Verticillium wilt stress",
@@ -575,6 +575,21 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://sociedadcientifica.org.py/ojs/index.php/rscpy/article/view/523"
+    },
+    {
+      "title": "Brittany wheat and barley scouting bulletin for aphids and slugs",
+      "date": "2026-12-16",
+      "crops": [
+        "wheat",
+        "barley"
+      ],
+      "topic": "Aphids, slugs, and scouting",
+      "priority": false,
+      "summary": "Brittany’s crop surveillance network monitored 24 winter wheat and 13 winter barley fields from December 10 to 15. Aphids persisted in several fields. Five of 30 fields checked for slug injury showed damage, and none reached the bulletin’s risk threshold.",
+      "journal": "DRAAF Bretagne",
+      "stage": "Agency report",
+      "linkText": "Read the update",
+      "url": "https://draaf.bretagne.agriculture.gouv.fr/bsv-gc-no38-du-15-12-2026-a4069.html"
     },
     {
       "title": "Pendimethalin effects on a cotton aphid parasitoid",
