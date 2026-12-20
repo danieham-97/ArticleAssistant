@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 19, 2026, 4:56 p.m. CST",
-  "coverage": "The December 10–19 overlap yielded two newly verified research network updates. No new journal articles, publication-stage changes, or link corrections were verified. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley current issues, and indexed APS listings. Direct APS listings, Wiley core Early View and RSS, and Crossref index queries were unavailable. Supplemental checks used Crop Protection Articles in Press and Volumes 213 and 214, the Pest Management Science current issue and indexed Early View, and indexed Phytopathology listings. Crop Protection’s issue index and RSS and the direct Pest Management Science Early View listing were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, and USDA ARS, and indexed Minnesota and Texas A&M listings because their direct listings were unavailable. Additional peer-reviewed, Extension, research network, and public plant protection sources were searched.",
+  "checked": "December 19, 2026, 6:56 p.m. CST",
+  "coverage": "The December 10–19 overlap yielded two newly verified research network updates and one agency report. No new journal articles, publication-stage changes, or link corrections were verified. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley current issues, and indexed APS listings. Direct APS listings, Wiley core Early View and RSS, and Crossref index queries were unavailable. Supplemental checks used Crop Protection Articles in Press, Volume 214 and indexed Volume 213 records, Pest Management Science Early View and current issue, and indexed Phytopathology listings. Crop Protection’s issue index, direct Volume 213 listing, and RSS were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA ARS, plus indexed Texas A&M listings because its direct listings were unavailable. Additional peer-reviewed, Extension, research network, and public plant protection sources were searched.",
   "articles": [
     {
       "title": "Estimating cotton leaf area under Verticillium wilt stress",
@@ -422,6 +422,20 @@
       "url": "https://doi.org/10.3390/crops6060134"
     },
     {
+      "title": "Argentina’s December corn leafhopper monitoring report",
+      "date": "2026-12-17",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Corn leafhopper and corn stunt surveillance",
+      "priority": false,
+      "summary": "Argentina’s monitoring network surveyed 337 locations in the first half of December. Corn leafhopper catches were absent or low across much of the country, but four sites in Corrientes and Misiones recorded high catches.",
+      "journal": "Red Nacional de Monitoreo de Dalbulus maidis via MAIZAR",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "url": "https://www.maizar.org.ar/vertext.php?id=1048"
+    },
+    {
       "title": "Microbial breakdown of fomesafen residues in a soybean study",
       "date": "2026-12-16",
       "crops": [
@@ -721,6 +735,20 @@
       "url": "https://extension.psu.edu/2026-forage-variety-trials-report"
     },
     {
+      "title": "2026 corn pest surveillance in Poitou-Charentes",
+      "date": "2026-12-15",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Western corn rootworm and seasonal pest surveillance",
+      "priority": true,
+      "summary": "The Poitou-Charentes plant health bulletin reported that western corn rootworm infestations expanded in 2026, with little observed injury. Leafhopper pressure was unusually high, while disease pressure was low in the monitored area.",
+      "journal": "DRAAF Nouvelle-Aquitaine",
+      "stage": "Agency report",
+      "linkText": "Read the update",
+      "url": "https://draaf.nouvelle-aquitaine.agriculture.gouv.fr/IMG/pdf/bsv_na_grandes_cultures_pc_42_bilan_mais_20261215.pdf"
+    },
+    {
       "title": "Postemergence weed control in Wisconsin corn",
       "date": "2026-12-14",
       "crops": [
@@ -1015,6 +1043,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1099/mic.0.001803"
+    },
+    {
+      "title": "Aphid and leafhopper scouting in Occitanie durum wheat",
+      "date": "2026-12-10",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Aphids, leafhoppers, and scouting",
+      "priority": false,
+      "summary": "ARVALIS reported widespread aphids and leafhoppers in early-sown durum wheat in Occitanie, France, during mild December conditions. Its advisory distinguishes risk by sowing date and calls for continued scouting of young stands.",
+      "journal": "ARVALIS",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "url": "https://www.arvalis.fr/infos-techniques/ble-dur-proteger-au-moins-une-fois-contre-les-cicadelles-et-pucerons"
     },
     {
       "title": "Italian ryegrass herbicide susceptibility in North Carolina",
