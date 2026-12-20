@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 20, 2026, 4:56 a.m. CST",
-  "coverage": "The December 12–20 review found one new Extension update and no verified new journal articles, publication-stage changes, or link corrections in the sources checked. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley current issues, and journal-specific indexed APS listings. Direct APS listings and RSS, Wiley core Early View and RSS, and Crossref index queries were unavailable. Supplemental checks used Pest Management Science Early View and current issue and indexed Phytopathology and Crop Protection results. Direct Phytopathology and Crop Protection listings and RSS were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota and USDA ARS. Texas A&M’s two listings were checked through public search because direct access failed. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
+  "checked": "December 20, 2026, 5:55 a.m. CST",
+  "coverage": "The December 12–20 review found one new core journal article and no verified institutional additions, stage changes, or corrected links in the sources checked. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley current issues, and journal-specific indexed APS listings. Direct APS listings and RSS, Wiley core Early View and RSS, and Crossref index queries were unavailable. Supplemental checks used Pest Management Science Early View and current issue and indexed Phytopathology and Crop Protection results. Direct Phytopathology and Crop Protection listings and RSS were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota and USDA ARS. Texas A&M’s two listings were checked through public search after direct access failed. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
   "articles": [
     {
       "title": "Penn State tests fungicides for Gibberella ear rot in corn",
@@ -860,6 +860,22 @@
       "stage": "Agency report",
       "linkText": "Read the update",
       "url": "https://draaf.nouvelle-aquitaine.agriculture.gouv.fr/IMG/pdf/bsv_na_grandes_cultures_pc_42_bilan_mais_20261215.pdf"
+    },
+    {
+      "title": "Herbicide timing and seed viability in glyphosate-resistant Italian ryegrass",
+      "date": "2026-12-15",
+      "crops": [
+        "corn",
+        "soybean",
+        "cotton"
+      ],
+      "topic": "Italian ryegrass and spring burndown timing",
+      "priority": false,
+      "summary": "In two seasons of Louisiana fallow-field trials, Dhaka et al. tested spring burndown herbicides used in corn, soybean, and cotton systems. Several treatments reduced seed viability and subsequent germination more when applied around flowering or early seed fill than at late grain fill.",
+      "journal": "Weed Technology",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1017/wet.2026.10162"
     },
     {
       "title": "Postemergence weed control in Wisconsin corn",
