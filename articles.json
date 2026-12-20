@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 20, 2026, 1:55 p.m. CST",
-  "coverage": "The December 12–20 review found no verified new articles, institutional updates, or link corrections in the sources checked. Two existing BMC Plant Biology entries were corrected to Accepted manuscript after the publisher confirmed they were early versions. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley journal homepages and current issues, and indexed APS listings. Direct APS listings and RSS, Wiley core Early View and RSS, and direct Crossref queries were unavailable. Supplemental checks used Pest Management Science Early View and the current issue, the Crop Protection issue index and Volumes 213 and 214, and indexed Phytopathology and Crop Protection results. Direct Phytopathology listings and RSS and the Crop Protection Articles in Press listing and RSS were unavailable. Institutional checks used direct listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA ARS. Both Texas A&M AgriLife listings were checked through public search after direct access failed. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
+  "checked": "December 20, 2026, 2:55 p.m. CST",
+  "coverage": "The December 12–20 review and targeted checks of earlier December publications added two entries with their original dates: one core journal article on cotton Verticillium wilt from December 11 and one Extension update on soybean red crown rot from December 7. No new supplemental journal matches, publication-stage changes, or link corrections were verified. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley journal homepages and current issues, and indexed APS listings. Direct APS listings and RSS, Wiley core Early View and RSS, and direct Crossref queries were unavailable. Supplemental checks used Pest Management Science Early View and the current issue, the Crop Protection Articles in Press listing, issue index and Volume 213, and indexed Phytopathology and Crop Protection results. Direct Phytopathology listings and RSS and Crop Protection Volume 214 and RSS were unavailable. Institutional checks used direct listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA ARS. Both Texas A&M AgriLife listings were checked through public search after direct access failed. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
   "articles": [
     {
       "title": "Penn State tests fungicides for Gibberella ear rot in corn",
@@ -1217,6 +1217,20 @@
       "url": "https://doi.org/10.3390/microorganisms14122937"
     },
     {
+      "title": "Drone screening for Verticillium wilt resistance in cotton",
+      "date": "2026-12-11",
+      "crops": [
+        "cotton"
+      ],
+      "topic": "Verticillium wilt and resistance screening",
+      "priority": false,
+      "summary": "Si et al. used drone imagery to assess 450 upland cotton accessions across five growth stages in a field affected by Verticillium wilt. Their leaf chlorophyll estimates helped identify groups of potentially resistant accessions for follow-up screening.",
+      "journal": "Agronomy Journal",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1002/agj2.70645"
+    },
+    {
       "title": "Cotton thrips, variety, and acephate",
       "date": "2026-12-10",
       "crops": [
@@ -1385,6 +1399,20 @@
       "stage": "First Look",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1094/PHP-07-26-0151-SC"
+    },
+    {
+      "title": "Four-state soybean red crown rot trial results",
+      "date": "2026-12-07",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Red crown rot and fungicide field trials",
+      "priority": true,
+      "summary": "University of Illinois researchers released results from seven 2026 soybean sites in Illinois, Indiana, Kentucky, and Missouri. The trials compared fungicide treatments across soybean varieties. Site records show red crown rot severity across the season and yield by treatment.",
+      "journal": "University of Illinois farmdoc",
+      "stage": "Extension update",
+      "linkText": "Read the update",
+      "url": "https://farmdoc.illinois.edu/field-crop-production/red-crown-rot-trial-results-from-illinois-and-three-neighboring-states-now-online.html"
     },
     {
       "title": "Biological control of Fusarium crown rot in wheat",
