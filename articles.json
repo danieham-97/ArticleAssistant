@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 20, 2026, 6:56 a.m. CST",
-  "coverage": "The December 12–20 review found one new article from a journal outside the standing list. No new institutional updates, publication-stage changes, or link corrections were verified. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley current issues, and journal-specific indexed APS listings. Direct APS listings and RSS, Wiley core Early View and RSS, and Crossref index queries were unavailable. Supplemental checks used Pest Management Science Early View and current issue, Crop Protection Articles in Press and Volumes 213 and 214, and indexed Phytopathology listings. Direct Phytopathology listings and RSS and Crop Protection RSS were unavailable. Institutional checks used direct listings from Crop Protection Network, Iowa State, Nebraska and USDA ARS and indexed listings from Minnesota and Texas A&M. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
+  "checked": "December 20, 2026, 7:56 a.m. CST",
+  "coverage": "The December 12–20 review found one new core journal article. No supplemental articles, institutional updates, publication-stage changes, or link corrections were verified in the sources checked. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley current issues, and journal-specific indexed APS listings. Direct APS listings and RSS, Wiley core Early View and RSS, and Crossref index queries were unavailable. Supplemental checks used Pest Management Science Early View and current issue, Crop Protection Articles in Press and Volumes 213 and 214, and indexed Phytopathology listings. Direct Phytopathology listings and RSS and Crop Protection RSS were unavailable. Institutional checks used direct listings from Crop Protection Network, Iowa State, Nebraska, Minnesota and USDA ARS and indexed listings from Texas A&M. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
   "articles": [
     {
       "title": "Penn State tests fungicides for Gibberella ear rot in corn",
@@ -890,6 +890,21 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1017/wet.2026.10162"
+    },
+    {
+      "title": "Herbicide resistance in Irish blackgrass and Italian ryegrass",
+      "date": "2026-12-15",
+      "crops": [
+        "wheat",
+        "barley"
+      ],
+      "topic": "Blackgrass, Italian ryegrass, and herbicide resistance",
+      "priority": false,
+      "summary": "Morgan et al. confirmed herbicide resistance in 62 of 72 suspect blackgrass and Italian ryegrass populations from Ireland. Resistance to both herbicide groups was common among the resistant samples. Both grasses are management concerns in Irish winter cereals.",
+      "journal": "Weed Technology",
+      "stage": "Accepted manuscript",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1017/wet.2026.10171"
     },
     {
       "title": "Postemergence weed control in Wisconsin corn",
