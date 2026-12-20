@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 20, 2026, 12:56 a.m. CST",
-  "coverage": "The December 12–20 overlap yielded one newly verified core journal article. No new supplemental journal articles, institutional updates, publication-stage changes, or link corrections were verified. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley current issues, and journal-specific indexed APS listings. Direct APS listings and RSS, Wiley core Early View and RSS, and direct Crossref index queries were unavailable. Supplemental checks used Crop Protection Articles in Press and Volume 213, Pest Management Science Early View and current issue, and indexed Phytopathology results. Direct Phytopathology listings and the Crop Protection issue index, Volume 214 and RSS were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, the Texas Row Crops Newsletter, and USDA ARS. Minnesota Crop News and Texas A&M’s South Texas field crop IPM page were unavailable directly and were checked through public search. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
+  "checked": "December 20, 2026, 1:55 a.m. CST",
+  "coverage": "The December 12–20 review and delayed-index checks yielded one newly verified article from an additional journal, first published December 10. No new core or designated supplemental journal articles, institutional updates, publication-stage changes, or link corrections were verified. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley current issues, and journal-specific indexed APS listings. Direct APS listings and RSS, Wiley core Early View and RSS, and direct Crossref index queries were unavailable. Supplemental checks used Crop Protection Volumes 213 and 214 and indexed records, Pest Management Science Early View and current issue, and indexed Phytopathology results. Direct Phytopathology listings and Crop Protection Articles in Press, issue index, and RSS were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska and USDA ARS. Minnesota Crop News and Texas A&M’s two listings were unavailable directly and were checked through public search. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
   "articles": [
     {
       "title": "Penn State tests fungicides for Gibberella ear rot in corn",
@@ -1170,6 +1170,20 @@
       "stage": "Research network resource",
       "linkText": "Read the update",
       "url": "https://www.arvalis.fr/infos-techniques/ble-dur-proteger-au-moins-une-fois-contre-les-cicadelles-et-pucerons"
+    },
+    {
+      "title": "Fluorescence immunoassay for fumonisin B1 in corn",
+      "date": "2026-12-10",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Mycotoxins and grain testing",
+      "priority": true,
+      "summary": "Sotnikov et al. evaluated a fluorescence immunoassay for fumonisin B1 in corn. Recovery in fortified corn samples ranged from about 85% to 118%. The study also tested a naturally contaminated corn reference material.",
+      "journal": "Nanomaterials",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.3390/nano16241634"
     },
     {
       "title": "Italian ryegrass herbicide susceptibility in North Carolina",
