@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 20, 2026, 7:56 a.m. CST",
-  "coverage": "The December 12–20 review found one new core journal article. No supplemental articles, institutional updates, publication-stage changes, or link corrections were verified in the sources checked. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley current issues, and journal-specific indexed APS listings. Direct APS listings and RSS, Wiley core Early View and RSS, and Crossref index queries were unavailable. Supplemental checks used Pest Management Science Early View and current issue, Crop Protection Articles in Press and Volumes 213 and 214, and indexed Phytopathology listings. Direct Phytopathology listings and RSS and Crop Protection RSS were unavailable. Institutional checks used direct listings from Crop Protection Network, Iowa State, Nebraska, Minnesota and USDA ARS and indexed listings from Texas A&M. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
+  "checked": "December 20, 2026, 8:55 a.m. CST",
+  "coverage": "The December 12–20 review found one new core journal article. No new supplemental articles, institutional updates, publication-stage changes, or link corrections were verified in the sources checked. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley journal homepages and current issues, and indexed APS listings. Direct APS listings and RSS, Wiley core Early View and RSS, and direct Crossref index queries were unavailable. Supplemental checks used Pest Management Science Early View and current issue, Crop Protection Articles in Press and Volumes 213 and 214, and indexed Phytopathology listings. Direct Phytopathology listings and RSS and Crop Protection RSS were unavailable. Institutional checks used direct listings from Crop Protection Network, Iowa State, Nebraska, Minnesota and USDA ARS and indexed listings from Texas A&M. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
   "articles": [
     {
       "title": "Penn State tests fungicides for Gibberella ear rot in corn",
@@ -518,6 +518,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.30574/wjarr.2026.32.3.3141"
+    },
+    {
+      "title": "Cereal rye and crimson clover cover crops for weed suppression in corn",
+      "date": "2026-12-17",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Cover crops and weed suppression",
+      "priority": false,
+      "summary": "In a two-year Nashville field study, Yadav et al. found that cereal rye, alone or mixed with crimson clover, suppressed more weeds than clover alone. Corn grain yields were statistically similar across cover crop treatments.",
+      "journal": "Agronomy Journal",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1002/agj2.70659"
     },
     {
       "title": "Microbial breakdown of fomesafen residues in a soybean study",
