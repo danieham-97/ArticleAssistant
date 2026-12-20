@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 20, 2026, 5:55 a.m. CST",
-  "coverage": "The December 12–20 review found one new core journal article and no verified institutional additions, stage changes, or corrected links in the sources checked. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley current issues, and journal-specific indexed APS listings. Direct APS listings and RSS, Wiley core Early View and RSS, and Crossref index queries were unavailable. Supplemental checks used Pest Management Science Early View and current issue and indexed Phytopathology and Crop Protection results. Direct Phytopathology and Crop Protection listings and RSS were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota and USDA ARS. Texas A&M’s two listings were checked through public search after direct access failed. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
+  "checked": "December 20, 2026, 6:56 a.m. CST",
+  "coverage": "The December 12–20 review found one new article from a journal outside the standing list. No new institutional updates, publication-stage changes, or link corrections were verified. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley current issues, and journal-specific indexed APS listings. Direct APS listings and RSS, Wiley core Early View and RSS, and Crossref index queries were unavailable. Supplemental checks used Pest Management Science Early View and current issue, Crop Protection Articles in Press and Volumes 213 and 214, and indexed Phytopathology listings. Direct Phytopathology listings and RSS and Crop Protection RSS were unavailable. Institutional checks used direct listings from Crop Protection Network, Iowa State, Nebraska and USDA ARS and indexed listings from Minnesota and Texas A&M. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
   "articles": [
     {
       "title": "Penn State tests fungicides for Gibberella ear rot in corn",
@@ -504,6 +504,20 @@
       "stage": "Extension update",
       "linkText": "Read the update",
       "url": "https://smallgrains.ces.ncsu.edu/news/early-postemergence-weed-management-in-winter-wheat/"
+    },
+    {
+      "title": "Greenbug aphid infestation and bread wheat yield in Sonora",
+      "date": "2026-12-17",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Greenbug aphid and grain yield",
+      "priority": false,
+      "summary": "Rosas-Jáuregui et al. recorded lower grain yield and kernel weight in plots damaged by a natural greenbug infestation during one season at a Sonora research station. The study covered one bread wheat cultivar. December 17 is the indexed publication date.",
+      "journal": "World Journal of Advanced Research and Reviews",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.30574/wjarr.2026.32.3.3141"
     },
     {
       "title": "Microbial breakdown of fomesafen residues in a soybean study",
