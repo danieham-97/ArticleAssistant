@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 19, 2026, 11:55 p.m. CST",
-  "coverage": "The December 10–19 overlap yielded two newly verified peer-reviewed articles from additional journals. No new articles from the core or designated supplemental journals, institutional updates, publication-stage changes, or link corrections were verified. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley current issues, and indexed APS results. Direct APS listings and RSS, Wiley core Early View and RSS, and direct Crossref index queries were unavailable. Supplemental checks used Crop Protection Volume 213 and indexed records, Pest Management Science Early View and current issue, and indexed Phytopathology results. Direct Phytopathology listings and Crop Protection Articles in Press, the issue index, Volume 214 and RSS were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota and USDA ARS. Texas A&M’s two listings were unavailable directly and were checked through public search. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
+  "checked": "December 20, 2026, 12:56 a.m. CST",
+  "coverage": "The December 12–20 overlap yielded one newly verified core journal article. No new supplemental journal articles, institutional updates, publication-stage changes, or link corrections were verified. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley current issues, and journal-specific indexed APS listings. Direct APS listings and RSS, Wiley core Early View and RSS, and direct Crossref index queries were unavailable. Supplemental checks used Crop Protection Articles in Press and Volume 213, Pest Management Science Early View and current issue, and indexed Phytopathology results. Direct Phytopathology listings and the Crop Protection issue index, Volume 214 and RSS were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, the Texas Row Crops Newsletter, and USDA ARS. Minnesota Crop News and Texas A&M’s South Texas field crop IPM page were unavailable directly and were checked through public search. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
   "articles": [
     {
       "title": "Penn State tests fungicides for Gibberella ear rot in corn",
@@ -72,6 +72,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1093/amt/tsag124"
+    },
+    {
+      "title": "Cropping practices and soybean sudden death syndrome in Kansas and Iowa",
+      "date": "2026-12-18",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Sudden death syndrome and cropping practices",
+      "priority": true,
+      "summary": "Kessler et al. tested row spacing, seeding rate, and cultivar selection in Kansas and Iowa field trials from 2023 to 2025. Effects varied by site and year. Seeding rate had no detectable effect on yield, while the moderately resistant cultivar yielded more in most site-years.",
+      "journal": "Plant Health Progress",
+      "stage": "First Look",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1094/PHP-02-26-0025-RS"
     },
     {
       "title": "Cotton-associated microbes for disease suppression",
