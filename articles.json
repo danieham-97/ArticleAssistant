@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 20, 2026, 1:55 a.m. CST",
-  "coverage": "The December 12–20 review and delayed-index checks yielded one newly verified article from an additional journal, first published December 10. No new core or designated supplemental journal articles, institutional updates, publication-stage changes, or link corrections were verified. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley current issues, and journal-specific indexed APS listings. Direct APS listings and RSS, Wiley core Early View and RSS, and direct Crossref index queries were unavailable. Supplemental checks used Crop Protection Volumes 213 and 214 and indexed records, Pest Management Science Early View and current issue, and indexed Phytopathology results. Direct Phytopathology listings and Crop Protection Articles in Press, issue index, and RSS were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska and USDA ARS. Minnesota Crop News and Texas A&M’s two listings were unavailable directly and were checked through public search. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
+  "checked": "December 20, 2026, 4:56 a.m. CST",
+  "coverage": "The December 12–20 review found one new Extension update and no verified new journal articles, publication-stage changes, or link corrections in the sources checked. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley current issues, and journal-specific indexed APS listings. Direct APS listings and RSS, Wiley core Early View and RSS, and Crossref index queries were unavailable. Supplemental checks used Pest Management Science Early View and current issue and indexed Phytopathology and Crop Protection results. Direct Phytopathology and Crop Protection listings and RSS were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota and USDA ARS. Texas A&M’s two listings were checked through public search because direct access failed. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
   "articles": [
     {
       "title": "Penn State tests fungicides for Gibberella ear rot in corn",
@@ -490,6 +490,20 @@
       "stage": "Agency report",
       "linkText": "Read the update",
       "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-graos/monitoramento-agricola/boletim-de-monitoramento-dos-cultivos-de-verao-inverno-dezembro-2026/view"
+    },
+    {
+      "title": "Early-postemergence weed management in winter wheat",
+      "date": "2026-12-17",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Winter wheat weeds and herbicide timing",
+      "priority": false,
+      "summary": "NC State Extension’s December guidance addresses newly emerged weeds in North Carolina winter wheat. It matches control options to weed species and wheat growth stage, with specific guidance for Italian ryegrass, annual bluegrass, and winter annual broadleaves.",
+      "journal": "NC State Extension",
+      "stage": "Extension update",
+      "linkText": "Read the update",
+      "url": "https://smallgrains.ces.ncsu.edu/news/early-postemergence-weed-management-in-winter-wheat/"
     },
     {
       "title": "Microbial breakdown of fomesafen residues in a soybean study",
