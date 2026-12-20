@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 20, 2026, 12:56 p.m. CST",
-  "coverage": "The December 12–20 review verified one new peer-reviewed article beyond the named journals, on fall armyworm management in corn. Its date and publication details were confirmed through bibliographic indexes after the publisher page could not be opened. No new core journal articles, supplemental journal articles, institutional updates, publication-stage changes, or link corrections were verified in the sources checked. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley journal homepages and current issues, and indexed APS listings. Direct APS listings and RSS, Wiley core Early View and RSS, and direct Crossref queries were unavailable. Supplemental checks used Pest Management Science Early View and the current issue, Crop Protection Volume 213, and indexed Phytopathology and Crop Protection results. Direct Phytopathology listings and RSS and the Crop Protection Articles in Press listing, issue index, Volume 214 and RSS were unavailable. Institutional checks used direct listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA ARS. Texas A&M AgriLife listings were checked through public search after direct access failed. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
+  "checked": "December 20, 2026, 1:55 p.m. CST",
+  "coverage": "The December 12–20 review found no verified new articles, institutional updates, or link corrections in the sources checked. Two existing BMC Plant Biology entries were corrected to Accepted manuscript after the publisher confirmed they were early versions. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley journal homepages and current issues, and indexed APS listings. Direct APS listings and RSS, Wiley core Early View and RSS, and direct Crossref queries were unavailable. Supplemental checks used Pest Management Science Early View and the current issue, the Crop Protection issue index and Volumes 213 and 214, and indexed Phytopathology and Crop Protection results. Direct Phytopathology listings and RSS and the Crop Protection Articles in Press listing and RSS were unavailable. Institutional checks used direct listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA ARS. Both Texas A&M AgriLife listings were checked through public search after direct access failed. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
   "articles": [
     {
       "title": "Penn State tests fungicides for Gibberella ear rot in corn",
@@ -670,7 +670,7 @@
       "priority": true,
       "summary": "Wen et al. evaluated powdery mildew resistance in 402 soybean accessions. They identified a region associated with resistance and narrowed the list of candidate genes for follow-up, with implications for breeding resistant varieties.",
       "journal": "BMC Plant Biology",
-      "stage": "Published",
+      "stage": "Accepted manuscript",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1186/s12870-026-10557-y"
     },
@@ -1072,7 +1072,7 @@
       "priority": true,
       "summary": "Hu et al. compared two resistant maize lines with a susceptible line. The resistant lines showed different timing of defense responses, with one showing heightened activity before infection and the other responding more strongly early in infection.",
       "journal": "BMC Plant Biology",
-      "stage": "Published",
+      "stage": "Accepted manuscript",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1186/s12870-026-10618-2"
     },
