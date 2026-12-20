@@ -1,8 +1,22 @@
 {
   "mode": "public",
-  "checked": "December 19, 2026, 8:56 p.m. CST",
-  "coverage": "The December 10–19 overlap yielded one newly verified agency report. No new journal articles, publication-stage changes, or link corrections were verified. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley current issues, and journal-specific indexed APS results. Direct APS listings, Wiley core Early View and RSS, and Crossref index queries were unavailable. Supplemental checks used Crop Protection Articles in Press and Volume 213, Pest Management Science Early View and current issue, and indexed Phytopathology listings. Crop Protection’s issue index, Volume 214 and RSS, and direct Phytopathology listings were unavailable. Institutional checks used the public listings of Crop Protection Network, Iowa State, Nebraska, Minnesota, USDA ARS and the Texas Row Crops Newsletter. Texas A&M’s South Texas field crop IPM page was unavailable directly and was checked through public search. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
+  "checked": "December 19, 2026, 9:56 p.m. CST",
+  "coverage": "The December 10–19 overlap yielded one newly verified core journal article and one Extension update. No publication-stage changes or link corrections were verified. Coverage was partial across 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley current issues, and journal-specific public searches and bibliographic indexes for APS. Direct APS listings and RSS, Wiley core Early View and RSS, and direct Crossref index queries were unavailable. Supplemental checks used Crop Protection Volume 213 and indexed records, Pest Management Science Early View and current issue, and indexed Phytopathology results. Direct Phytopathology listings and Crop Protection Articles in Press, the issue index, Volume 214 and RSS were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota and USDA ARS, plus indexed Texas A&M results because its direct listings were unavailable. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
   "articles": [
+    {
+      "title": "Penn State tests fungicides for Gibberella ear rot in corn",
+      "date": "2026-12-19",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Gibberella ear rot and fungicides",
+      "priority": true,
+      "summary": "In a 2026 field trial at Rock Springs, Pennsylvania, none of ten fungicide treatments significantly reduced Gibberella ear rot severity. Several treatments reduced foliar disease and improved yield. Grain mycotoxin results were pending.",
+      "journal": "Penn State Extension",
+      "stage": "Extension update",
+      "linkText": "Read the update",
+      "url": "https://www.lancasterfarming.com/farming-news/field-crops/penn-state-tests-fungicides-for-gibberella-in-corn-results/article_85a8ae0c-a29c-51c1-b7cb-20be42f92bd5.html"
+    },
     {
       "title": "Estimating cotton leaf area under Verticillium wilt stress",
       "date": "2026-12-18",
@@ -604,6 +618,20 @@
       "stage": "Agency report",
       "linkText": "Read the update",
       "url": "https://draaf.bretagne.agriculture.gouv.fr/bsv-gc-no38-du-15-12-2026-a4069.html"
+    },
+    {
+      "title": "Soybean cultivar responses to soybean cyst nematode and Fusarium graminearum",
+      "date": "2026-12-16",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Soybean cyst nematode and Fusarium",
+      "priority": true,
+      "summary": "Yin and Lahr compared four soybean cultivars and found that responses to soybean cyst nematode and Fusarium graminearum varied with cultivar resistance. Public indexes list December 16 as the publication date. The publisher’s stage could not be confirmed.",
+      "journal": "Plant Disease",
+      "stage": "Stage unconfirmed",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1094/PDIS-10-26-2134-RE"
     },
     {
       "title": "Pendimethalin effects on a cotton aphid parasitoid",
