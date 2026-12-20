@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 20, 2026, 11:56 a.m. CST",
-  "coverage": "The December 12–20 review verified one new Extension update, on soybean stem canker in Arkansas. No new journal matches, publication-stage changes, or link corrections were verified in the sources checked. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley journal homepages and current issues, and indexed APS listings. Direct APS listings and RSS, Wiley core Early View and RSS, and direct Crossref queries were unavailable. Supplemental checks used Pest Management Science Early View and the current issue, Crop Protection Volume 213, and indexed Phytopathology and Crop Protection results. Direct Phytopathology listings and RSS and the Crop Protection Articles in Press listing, issue index, Volume 214 and RSS were unavailable. Institutional checks used direct listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA ARS. Texas A&M AgriLife listings were checked through public search after direct access failed. Additional peer-reviewed, Extension, research network, and public agency sources were searched. The Arkansas report was verified through indexed text from its original Extension publisher.",
+  "checked": "December 20, 2026, 12:56 p.m. CST",
+  "coverage": "The December 12–20 review verified one new peer-reviewed article beyond the named journals, on fall armyworm management in corn. Its date and publication details were confirmed through bibliographic indexes after the publisher page could not be opened. No new core journal articles, supplemental journal articles, institutional updates, publication-stage changes, or link corrections were verified in the sources checked. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley journal homepages and current issues, and indexed APS listings. Direct APS listings and RSS, Wiley core Early View and RSS, and direct Crossref queries were unavailable. Supplemental checks used Pest Management Science Early View and the current issue, Crop Protection Volume 213, and indexed Phytopathology and Crop Protection results. Direct Phytopathology listings and RSS and the Crop Protection Articles in Press listing, issue index, Volume 214 and RSS were unavailable. Institutional checks used direct listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA ARS. Texas A&M AgriLife listings were checked through public search after direct access failed. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
   "articles": [
     {
       "title": "Penn State tests fungicides for Gibberella ear rot in corn",
@@ -86,6 +86,20 @@
       "stage": "First Look",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1094/PHP-02-26-0025-RS"
+    },
+    {
+      "title": "Seed and foliar treatments for fall armyworm in maize",
+      "date": "2026-12-18",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Fall armyworm and seed and foliar treatments",
+      "priority": false,
+      "summary": "Sapkota et al. compared seed and foliar treatments for fall armyworm in a maize field experiment. Seed treatment delayed infestation by about a week. Among the combinations tested, imidacloprid seed treatment with foliar emamectin benzoate had the least crop damage and the highest grain yield.",
+      "journal": "PLOS One",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1371/journal.pone.0364606"
     },
     {
       "title": "Cotton-associated microbes for disease suppression",
