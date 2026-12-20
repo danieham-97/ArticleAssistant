@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 19, 2026, 10:55 p.m. CST",
-  "coverage": "The December 10–19 overlap yielded one newly verified peer-reviewed article from an additional journal. No new core or designated supplemental journal articles, institutional updates, publication-stage changes, or link corrections were verified. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley current issues, and journal-specific indexed APS results. Direct APS listings and RSS, Wiley core Early View and RSS, and direct Crossref index queries were unavailable. Supplemental checks used Crop Protection Volume 213 and indexed records, Pest Management Science Early View and current issue, and indexed Phytopathology results. Direct Phytopathology listings and Crop Protection Articles in Press, the issue index, Volume 214 and RSS were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota and USDA ARS. Texas A&M’s two listings were unavailable directly and were checked through public search. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
+  "checked": "December 19, 2026, 11:55 p.m. CST",
+  "coverage": "The December 10–19 overlap yielded two newly verified peer-reviewed articles from additional journals. No new articles from the core or designated supplemental journals, institutional updates, publication-stage changes, or link corrections were verified. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley current issues, and indexed APS results. Direct APS listings and RSS, Wiley core Early View and RSS, and direct Crossref index queries were unavailable. Supplemental checks used Crop Protection Volume 213 and indexed records, Pest Management Science Early View and current issue, and indexed Phytopathology results. Direct Phytopathology listings and Crop Protection Articles in Press, the issue index, Volume 214 and RSS were unavailable. Institutional checks used public listings from Crop Protection Network, Iowa State, Nebraska, Minnesota and USDA ARS. Texas A&M’s two listings were unavailable directly and were checked through public search. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
   "articles": [
     {
       "title": "Penn State tests fungicides for Gibberella ear rot in corn",
@@ -648,6 +648,20 @@
       "url": "https://doi.org/10.1094/PDIS-10-26-2134-RE"
     },
     {
+      "title": "Drone-based wheat height estimates in a powdery mildew field trial",
+      "date": "2026-12-16",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Powdery mildew and field phenotyping",
+      "priority": true,
+      "summary": "In a single-site wheat trial in Hebei, China, Wang et al. compared drone estimates of plant height with ground measurements and field scores for powdery mildew. Drone estimates captured broad height differences, while ground measurements were more reliable near height-group boundaries.",
+      "journal": "Applied Sciences",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.3390/app162412452"
+    },
+    {
       "title": "Pendimethalin effects on a cotton aphid parasitoid",
       "date": "2026-12-15",
       "crops": [
@@ -1072,6 +1086,20 @@
       "stage": "Research network resource",
       "linkText": "Read the update",
       "url": "https://www.far.org.nz/resources/crop-action-issue-22-2026"
+    },
+    {
+      "title": "Bacillus subtilis and fumonisin B1 in corn silage",
+      "date": "2026-12-11",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Mycotoxins and silage management",
+      "priority": true,
+      "summary": "In a controlled corn silage study, Zhang et al. found 51% less fumonisin B1 in the Bacillus subtilis group than in untreated silage at day 45. The groups had similar pH and organic acid levels.",
+      "journal": "Microorganisms",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.3390/microorganisms14122937"
     },
     {
       "title": "Cotton thrips, variety, and acephate",
