@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 21, 2026, 2:57 p.m. CST",
-  "coverage": "The December 12–21 review added two verified matches, a peer-reviewed Molecules study of common ragweed and corn and an Agency report from the European Food Safety Authority on a fungicide used in wheat and barley. It replaced the listing link on the existing Nature Communications wheat crown rot entry with the direct article link. No publication-stage changes were verified. Coverage was partial across all 11 core journals, all three supplemental journals, and all six designated institutional publishers. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley journal homepages and current issues, and indexed APS First Look, Just Published and issue results plus PubMed. Direct APS listings and RSS, core Wiley Early View and RSS, Oxford RSS and the separate Journal of Insect Science advance listing, and exact-journal Crossref queries were unavailable. Supplemental checks used Pest Management Science Early View and its current issue, the Crop Protection issue index and public search, and indexed Phytopathology listings. Direct Phytopathology listings, Crop Protection Articles in Press and full issue tables of contents, and supplemental RSS were unavailable. Institutional checks used Crop Protection Network’s library, Nebraska Extension CropWatch, Minnesota Extension’s December archive, Iowa State Extension’s corn listing and indexed blog, USDA ARS publications and news, and public search for Texas A&M AgriLife Field Crop IPM and Texas Row Crops. Additional peer-reviewed, Extension, research network, and agency sources were searched. EFSA’s author-supplied abstract and first electronic publication date were checked through PubMed. Exact first-online dates remain unverified for the Dickinson soybean seedling disease report, the Ohio Corn Performance Test, the Crop Protection cotton and soybean nematode studies, and the Entre Ríos corn leafhopper scouting bulletin.",
+  "checked": "December 21, 2026, 3:56 p.m. CST",
+  "coverage": "The December 12–21 review added one peer-reviewed study on an experimental botanical treatment for soybean anthracnose, first published December 14 in Revista de Ciencias Agrícolas. No new institutional items, publication-stage upgrades, or link corrections were verified in the coverage achieved. The review checked all 11 core journals, three supplemental journals, and six designated institutional publishers, with gaps. Core coverage used Oxford advance or latest listings and regular issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, Wiley’s two journal homepages and regular issues, and indexed APS First Look, Just Published and issue results plus PubMed. Direct APS listings and RSS, core Wiley Early View and RSS, Oxford RSS and the separate Journal of Insect Science advance listing, and the exact-journal Crossref API were unavailable. Supplemental coverage used Pest Management Science Early View and its regular issue, Crop Protection Articles in Press and public search, and indexed Phytopathology listings and PubMed. Direct Phytopathology listings, Crop Protection regular issue listings, and supplemental RSS were unavailable. Institutional coverage used the Crop Protection Network library, Nebraska Extension CropWatch, Minnesota Extension’s December archive, and USDA ARS publications and news. Iowa State Extension and Texas A&M AgriLife Field Crop IPM and Texas Row Crops were checked using public search after direct listings were unavailable. Additional peer-reviewed, Extension, research network, and agency sources were searched. Exact first-online dates remain unverified for the Dickinson soybean seedling disease report, Ohio Corn Performance Test, Crop Protection cotton and soybean nematode studies, and Entre Ríos corn leafhopper scouting bulletin.",
   "articles": [
     {
       "title": "How common ragweed affects corn germination and early growth",
@@ -1176,6 +1176,20 @@
       "stage": "Agency report",
       "linkText": "Read the update",
       "url": "https://fieldcropnews.com/2026/12/cobourg-agribusiness-breakfast-meeting-tuesday-december-8-2026/"
+    },
+    {
+      "title": "Testing pond apple essential oil against soybean anthracnose",
+      "date": "2026-12-14",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Anthracnose and botanical fungicides",
+      "priority": false,
+      "summary": "Neitzke et al. tested pond apple essential oil against soybean anthracnose in laboratory, greenhouse, and field experiments. The oil inhibited fungal growth in the laboratory and suppressed disease in soybean plants without visible crop injury at one tested concentration.",
+      "journal": "Revista de Ciencias Agrícolas",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://revistas.udenar.edu.co/index.php/rfacia/article/view/10122"
     },
     {
       "title": "Common smut in Ethiopian grain and seed maize",
