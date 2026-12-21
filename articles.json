@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 21, 2026, 12:56 p.m. CST",
-  "coverage": "The December 12–21 review found no verified new articles, institutional updates, or link corrections in the sources checked. One existing Plant Disease article was updated in place after PubMed confirmed its December 16 online-ahead-of-print status. Coverage was partial across 11 core journals, three supplemental journals, and six designated institutional publishers. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley journal homepages and current issues, and indexed APS listings. Direct APS listings and RSS, core Wiley Early View and RSS, Oxford RSS and the separate Journal of Insect Science advance listing, and exact-journal Crossref queries were unavailable. Supplemental checks used Pest Management Science Early View and its current issue, the Crop Protection homepage and Volume 214, and indexed Phytopathology and Crop Protection results. Direct Phytopathology listings, Crop Protection Articles in Press and the full issue index, and supplemental RSS were unavailable. Institutional checks used direct listings from Crop Protection Network, Nebraska Extension, Minnesota Extension, and USDA ARS. Iowa State Extension and Texas A&M AgriLife Field Crop IPM and Row Crops were checked through public search after direct listings were unavailable. Additional journals, Extension programs, research networks, and public agencies were searched. The Nature Communications wheat crown rot article remains linked through the publisher listing because the individual article page could not be verified. Exact first-online dates remain unverified for the Dickinson Research Extension Center soybean seedling disease report, the Ohio Corn Performance Test, two Crop Protection studies on cotton and soybean nematodes, and the Entre Ríos corn leafhopper scouting bulletin. Original institutional reports were unavailable for the maize aflatoxin trials covered in Bangladesh and the fall armyworm findings covered in Argentina.",
+  "checked": "December 21, 2026, 1:56 p.m. CST",
+  "coverage": "The December 12–21 review added one peer-reviewed Insects article on a leaf beetle pest of corn and soybean. It found no other verified additions, publication-stage changes, or link corrections in the sources checked. Coverage was partial across 11 core journals, three supplemental journals, and six designated institutional publishers. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley journal homepages and current issues, and indexed APS listings and PubMed records. Direct APS listings and RSS, core Wiley Early View and RSS, Oxford RSS and the separate Journal of Insect Science advance listing, and exact-journal Crossref queries were unavailable. Supplemental checks used Pest Management Science Early View and its current issue, the Crop Protection homepage and Articles in Press, and indexed Phytopathology and Crop Protection results. Direct Phytopathology listings, the full Crop Protection issue listings, and supplemental RSS were unavailable. Institutional checks used direct listings from Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS. Minnesota Extension and Texas A&M AgriLife Field Crop IPM and Row Crops were checked through public search after direct listings were unavailable. Additional peer-reviewed, Extension, research network, and agency sources were searched. The Nature Communications wheat crown rot article remains linked through its publisher listing. Exact first-online dates remain unverified for the Dickinson Research Extension Center soybean seedling disease report, the Ohio Corn Performance Test, the Crop Protection cotton and soybean nematode studies, and the Entre Ríos corn leafhopper scouting bulletin. Original institutional reports were unavailable for the December Paraná soybean rust counts, the maize aflatoxin trials covered in Bangladesh, and the fall armyworm findings covered in Argentina.",
   "articles": [
     {
       "title": "Calcium-dependent resistance to Fusarium crown rot in wheat",
@@ -16,6 +16,21 @@
       "stage": "Published",
       "linkText": "Publisher listing",
       "url": "https://www.nature.com/subjects/biological-sciences/ncomms#:~:text=Effective%20regulation"
+    },
+    {
+      "title": "Leaf beetle performance on corn and soybean tissues",
+      "date": "2026-12-21",
+      "crops": [
+        "corn",
+        "soybean"
+      ],
+      "topic": "Leaf beetle and host suitability",
+      "priority": false,
+      "summary": "In laboratory feeding trials, Ma et al. compared how the leaf beetle Monolepta hieroglyphica performed on four plant tissues, including corn and soybean. Females fed corn silk lived longest and laid the most eggs. The trials did not measure which hosts beetles choose in the field.",
+      "journal": "Insects",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.mdpi.com/2075-4450/17/12/1336"
     },
     {
       "title": "Experimental fungicide candidates for wheat take-all",
