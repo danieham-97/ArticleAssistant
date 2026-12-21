@@ -1,21 +1,21 @@
 {
   "mode": "public",
-  "checked": "December 21, 2026, 1:56 p.m. CST",
-  "coverage": "The December 12–21 review added one peer-reviewed Insects article on a leaf beetle pest of corn and soybean. It found no other verified additions, publication-stage changes, or link corrections in the sources checked. Coverage was partial across 11 core journals, three supplemental journals, and six designated institutional publishers. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley journal homepages and current issues, and indexed APS listings and PubMed records. Direct APS listings and RSS, core Wiley Early View and RSS, Oxford RSS and the separate Journal of Insect Science advance listing, and exact-journal Crossref queries were unavailable. Supplemental checks used Pest Management Science Early View and its current issue, the Crop Protection homepage and Articles in Press, and indexed Phytopathology and Crop Protection results. Direct Phytopathology listings, the full Crop Protection issue listings, and supplemental RSS were unavailable. Institutional checks used direct listings from Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS. Minnesota Extension and Texas A&M AgriLife Field Crop IPM and Row Crops were checked through public search after direct listings were unavailable. Additional peer-reviewed, Extension, research network, and agency sources were searched. The Nature Communications wheat crown rot article remains linked through its publisher listing. Exact first-online dates remain unverified for the Dickinson Research Extension Center soybean seedling disease report, the Ohio Corn Performance Test, the Crop Protection cotton and soybean nematode studies, and the Entre Ríos corn leafhopper scouting bulletin. Original institutional reports were unavailable for the December Paraná soybean rust counts, the maize aflatoxin trials covered in Bangladesh, and the fall armyworm findings covered in Argentina.",
+  "checked": "December 21, 2026, 2:57 p.m. CST",
+  "coverage": "The December 12–21 review added two verified matches, a peer-reviewed Molecules study of common ragweed and corn and an Agency report from the European Food Safety Authority on a fungicide used in wheat and barley. It replaced the listing link on the existing Nature Communications wheat crown rot entry with the direct article link. No publication-stage changes were verified. Coverage was partial across all 11 core journals, all three supplemental journals, and all six designated institutional publishers. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley journal homepages and current issues, and indexed APS First Look, Just Published and issue results plus PubMed. Direct APS listings and RSS, core Wiley Early View and RSS, Oxford RSS and the separate Journal of Insect Science advance listing, and exact-journal Crossref queries were unavailable. Supplemental checks used Pest Management Science Early View and its current issue, the Crop Protection issue index and public search, and indexed Phytopathology listings. Direct Phytopathology listings, Crop Protection Articles in Press and full issue tables of contents, and supplemental RSS were unavailable. Institutional checks used Crop Protection Network’s library, Nebraska Extension CropWatch, Minnesota Extension’s December archive, Iowa State Extension’s corn listing and indexed blog, USDA ARS publications and news, and public search for Texas A&M AgriLife Field Crop IPM and Texas Row Crops. Additional peer-reviewed, Extension, research network, and agency sources were searched. EFSA’s author-supplied abstract and first electronic publication date were checked through PubMed. Exact first-online dates remain unverified for the Dickinson soybean seedling disease report, the Ohio Corn Performance Test, the Crop Protection cotton and soybean nematode studies, and the Entre Ríos corn leafhopper scouting bulletin.",
   "articles": [
     {
-      "title": "Calcium-dependent resistance to Fusarium crown rot in wheat",
+      "title": "How common ragweed affects corn germination and early growth",
       "date": "2026-12-21",
       "crops": [
-        "wheat"
+        "corn"
       ],
-      "topic": "Fusarium crown rot and host resistance",
-      "priority": true,
-      "summary": "Bai et al. linked calcium signaling in wheat to stronger resistance to Fusarium crown rot. The publisher’s listing attributes the effect to changes in how the plant remodels lipids.",
-      "journal": "Nature Communications",
+      "topic": "Common ragweed and crop interference",
+      "priority": false,
+      "summary": "Babić et al. exposed seeds from three corn genotypes to common ragweed extract in laboratory tests. Germination declined in one genotype as extract concentration increased. Lower concentrations stimulated germination or early growth in the other two.",
+      "journal": "Molecules",
       "stage": "Published",
-      "linkText": "Publisher listing",
-      "url": "https://www.nature.com/subjects/biological-sciences/ncomms#:~:text=Effective%20regulation"
+      "linkText": "Read the article",
+      "url": "https://www.mdpi.com/1420-3049/31/24/4717"
     },
     {
       "title": "Leaf beetle performance on corn and soybean tissues",
@@ -31,6 +31,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.mdpi.com/2075-4450/17/12/1336"
+    },
+    {
+      "title": "Calcium-dependent resistance to Fusarium crown rot in wheat",
+      "date": "2026-12-21",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Fusarium crown rot and host resistance",
+      "priority": true,
+      "summary": "Bai et al. linked calcium signaling in wheat to stronger resistance to Fusarium crown rot. The study connects that defense response to changes in lipid remodeling in wheat.",
+      "journal": "Nature Communications",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.nature.com/articles/s41467-026-80393-z"
     },
     {
       "title": "Experimental fungicide candidates for wheat take-all",
@@ -73,6 +87,21 @@
       "stage": "Research network resource",
       "linkText": "Read the update",
       "url": "https://soybean.gocrops.ca/wp-content/uploads/sites/5/2026/12/OSVT_Report_2026.pdf"
+    },
+    {
+      "title": "European Food Safety Authority review of fenpropidin in wheat and barley",
+      "date": "2026-12-18",
+      "crops": [
+        "wheat",
+        "barley"
+      ],
+      "topic": "Fenpropidin and fungicide risk assessment",
+      "priority": false,
+      "summary": "The European Food Safety Authority reviewed pesticide risk assessments for representative fungicide uses of fenpropidin in wheat and barley. The report lists the evidence regulators can use, the data still needed, and concerns requiring further review.",
+      "journal": "European Food Safety Authority",
+      "stage": "Agency report",
+      "linkText": "Read the update",
+      "url": "https://doi.org/10.2903/j.efsa.2026.10558"
     },
     {
       "title": "Estimating cotton leaf area under Verticillium wilt stress",
@@ -242,6 +271,35 @@
       "stage": "Accepted manuscript",
       "linkText": "Read the article",
       "url": "https://www.nature.com/articles/s41538-026-01363-9"
+    },
+    {
+      "title": "Parasitoid nutrition and biological control of corn pests",
+      "date": "2026-12-17",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Asian corn borer and biological control",
+      "priority": false,
+      "summary": "Wang et al. tested how access to sugars affected three parasitoid wasps, including two collected from Asian corn borer eggs in maize fields in China. Feeding increased adult survival and parasitism in laboratory tests, with effects varying by wasp species. Field efficacy remains to be tested.",
+      "journal": "Insects",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.3390/insects17121318"
+    },
+    {
+      "title": "Projected weed overlap with corn and alfalfa under climate change",
+      "date": "2026-12-17",
+      "crops": [
+        "corn",
+        "alfalfa"
+      ],
+      "topic": "Invasive weeds and geographic risk",
+      "priority": false,
+      "summary": "Jin et al. modeled where four invasive weeds and three crops, including corn and alfalfa, could overlap by midcentury. The projected overlap of common ragweed and corn expanded even as their modeled environmental niches became less similar.",
+      "journal": "Weed Science",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1017/wsc.2026.10163"
     },
     {
       "title": "Wheat Fusarium diseases, fungicide activity, and mycotoxins",
@@ -490,35 +548,6 @@
       "url": "https://doi.org/10.3390/insects17121325"
     },
     {
-      "title": "Parasitoid nutrition and biological control of corn pests",
-      "date": "2026-12-17",
-      "crops": [
-        "corn"
-      ],
-      "topic": "Asian corn borer and biological control",
-      "priority": false,
-      "summary": "Wang et al. tested how access to sugars affected three parasitoid wasps, including two collected from Asian corn borer eggs in maize fields in China. Feeding increased adult survival and parasitism in laboratory tests, with effects varying by wasp species. Field efficacy remains to be tested.",
-      "journal": "Insects",
-      "stage": "Published",
-      "linkText": "Read the article",
-      "url": "https://doi.org/10.3390/insects17121318"
-    },
-    {
-      "title": "Projected weed overlap with corn and alfalfa under climate change",
-      "date": "2026-12-17",
-      "crops": [
-        "corn",
-        "alfalfa"
-      ],
-      "topic": "Invasive weeds and geographic risk",
-      "priority": false,
-      "summary": "Jin et al. modeled where four invasive weeds and three crops, including corn and alfalfa, could overlap by midcentury. The projected overlap of common ragweed and corn expanded even as their modeled environmental niches became less similar.",
-      "journal": "Weed Science",
-      "stage": "Published",
-      "linkText": "Read the article",
-      "url": "https://doi.org/10.1017/wsc.2026.10163"
-    },
-    {
       "title": "Review of nematode and fungal diseases in field crops",
       "date": "2026-12-17",
       "crops": [
@@ -619,6 +648,20 @@
       "url": "https://arkansascrops.uada.edu/posts/disease/stem-canker-2026.aspx"
     },
     {
+      "title": "Brown stink bug and weed scouting in Mato Grosso do Sul soybeans",
+      "date": "2026-12-16",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Brown stink bug, weeds, and scouting",
+      "priority": true,
+      "summary": "The SIGA-MS field survey reported high brown stink bug incidence in southern and southern-border areas of Mato Grosso do Sul, moderate incidence in the southwest, and low or no reports in several other regions. Scouts also recorded goosegrass, fleabane, and pigweeds among the recurring weeds.",
+      "journal": "Aprosoja/MS (Projeto SIGA-MS)",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "url": "https://aprosojams.org.br/noticia?id=n13273"
+    },
+    {
       "title": "Microbial breakdown of fomesafen residues in a soybean study",
       "date": "2026-12-16",
       "crops": [
@@ -645,6 +688,21 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1007/s13744-026-01452-0"
+    },
+    {
+      "title": "Image-based detection of foliar diseases in corn and wheat",
+      "date": "2026-12-16",
+      "crops": [
+        "corn",
+        "wheat"
+      ],
+      "topic": "Foliar disease diagnostics and stripe rust",
+      "priority": true,
+      "summary": "Naik et al. evaluated an image classifier on a public dataset that included corn leaf diseases and wheat stripe rust and Septoria. The reported 97.3% test accuracy was pooled across six plant types. Field validation remains pending.",
+      "journal": "Discover Applied Sciences",
+      "stage": "Accepted manuscript",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1007/s42452-026-10145-7"
     },
     {
       "title": "Soybean preemergence herbicides with a seed oil adjuvant",
@@ -687,21 +745,6 @@
       "stage": "Accepted manuscript",
       "linkText": "Read the article",
       "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.2023586/abstract"
-    },
-    {
-      "title": "Image-based detection of foliar diseases in corn and wheat",
-      "date": "2026-12-16",
-      "crops": [
-        "corn",
-        "wheat"
-      ],
-      "topic": "Foliar disease diagnostics and stripe rust",
-      "priority": true,
-      "summary": "Naik et al. evaluated an image classifier on a public dataset that included corn leaf diseases and wheat stripe rust and Septoria. The reported 97.3% test accuracy was pooled across six plant types. Field validation remains pending.",
-      "journal": "Discover Applied Sciences",
-      "stage": "Accepted manuscript",
-      "linkText": "Read the article",
-      "url": "https://doi.org/10.1007/s42452-026-10145-7"
     },
     {
       "title": "Screening root-associated bacteria against corn late wilt",
@@ -803,20 +846,6 @@
       "url": "https://doi.org/10.3390/app162412452"
     },
     {
-      "title": "Brown stink bug and weed scouting in Mato Grosso do Sul soybeans",
-      "date": "2026-12-16",
-      "crops": [
-        "soybean"
-      ],
-      "topic": "Brown stink bug, weeds, and scouting",
-      "priority": true,
-      "summary": "The SIGA-MS field survey reported high brown stink bug incidence in southern and southern-border areas of Mato Grosso do Sul, moderate incidence in the southwest, and low or no reports in several other regions. Scouts also recorded goosegrass, fleabane, and pigweeds among the recurring weeds.",
-      "journal": "Aprosoja/MS (Projeto SIGA-MS)",
-      "stage": "Research network resource",
-      "linkText": "Read the update",
-      "url": "https://aprosojams.org.br/noticia?id=n13273"
-    },
-    {
       "title": "Pendimethalin effects on a cotton aphid parasitoid",
       "date": "2026-12-15",
       "crops": [
@@ -829,6 +858,49 @@
       "stage": "Early View",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1002/ps.71563"
+    },
+    {
+      "title": "Fusarium head blight resistance in durum wheat",
+      "date": "2026-12-15",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Fusarium head blight and host resistance",
+      "priority": true,
+      "summary": "Poursafar et al. evaluated durum wheat lines in greenhouse and North Dakota field trials. Three regions associated with lower head blight severity appeared in at least two test environments, giving breeders candidates to follow up.",
+      "journal": "Theoretical and Applied Genetics",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1007/s00122-026-05452-x"
+    },
+    {
+      "title": "Alfalfa weevil and potato leafhopper in Pennsylvania forage trials",
+      "date": "2026-12-15",
+      "crops": [
+        "alfalfa"
+      ],
+      "topic": "Alfalfa weevil, potato leafhopper, and scouting",
+      "priority": false,
+      "summary": "Penn State Extension reported low alfalfa weevil activity at first cutting in the 2026 Rock Springs trials, where early harvest was the main control. Potato leafhoppers appeared after the first cutting and prompted treatment before the second.",
+      "journal": "Penn State Extension",
+      "stage": "Extension update",
+      "linkText": "Read the update",
+      "url": "https://extension.psu.edu/2026-forage-variety-trials-report"
+    },
+    {
+      "title": "Winter weed control during Pennsylvania’s mild December",
+      "date": "2026-12-15",
+      "crops": [
+        "wheat",
+        "alfalfa"
+      ],
+      "topic": "Winter weeds, herbicide timing, and crop injury",
+      "priority": false,
+      "summary": "Penn State Extension reported that alfalfa had yet to go dormant across much of Pennsylvania during the mild spell. Its Dec. 15 guidance explains how fluctuating temperatures and wet soil can reduce winter weed control or increase the risk of injury in wheat and alfalfa.",
+      "journal": "Penn State Extension",
+      "stage": "Extension update",
+      "linkText": "Read the update",
+      "url": "https://extension.psu.edu/to-spray-or-not-to-spray-what-to-do-during-a-mild-december"
     },
     {
       "title": "Palmer amaranth seed loss and harvest weed seed control",
@@ -932,49 +1004,6 @@
       "url": "https://doi.org/10.1002/ps.71577"
     },
     {
-      "title": "Winter weed control during Pennsylvania’s mild December",
-      "date": "2026-12-15",
-      "crops": [
-        "wheat",
-        "alfalfa"
-      ],
-      "topic": "Winter weeds, herbicide timing, and crop injury",
-      "priority": false,
-      "summary": "Penn State Extension reported that alfalfa had yet to go dormant across much of Pennsylvania during the mild spell. Its Dec. 15 guidance explains how fluctuating temperatures and wet soil can reduce winter weed control or increase the risk of injury in wheat and alfalfa.",
-      "journal": "Penn State Extension",
-      "stage": "Extension update",
-      "linkText": "Read the update",
-      "url": "https://extension.psu.edu/to-spray-or-not-to-spray-what-to-do-during-a-mild-december"
-    },
-    {
-      "title": "Fusarium head blight resistance in durum wheat",
-      "date": "2026-12-15",
-      "crops": [
-        "wheat"
-      ],
-      "topic": "Fusarium head blight and host resistance",
-      "priority": true,
-      "summary": "Poursafar et al. evaluated durum wheat lines in greenhouse and North Dakota field trials. Three regions associated with lower head blight severity appeared in at least two test environments, giving breeders candidates to follow up.",
-      "journal": "Theoretical and Applied Genetics",
-      "stage": "Published",
-      "linkText": "Read the article",
-      "url": "https://doi.org/10.1007/s00122-026-05452-x"
-    },
-    {
-      "title": "Alfalfa weevil and potato leafhopper in Pennsylvania forage trials",
-      "date": "2026-12-15",
-      "crops": [
-        "alfalfa"
-      ],
-      "topic": "Alfalfa weevil, potato leafhopper, and scouting",
-      "priority": false,
-      "summary": "Penn State Extension reported low alfalfa weevil activity at first cutting in the 2026 Rock Springs trials, where early harvest was the main control. Potato leafhoppers appeared after the first cutting and prompted treatment before the second.",
-      "journal": "Penn State Extension",
-      "stage": "Extension update",
-      "linkText": "Read the update",
-      "url": "https://extension.psu.edu/2026-forage-variety-trials-report"
-    },
-    {
       "title": "2026 corn pest surveillance in Poitou-Charentes",
       "date": "2026-12-15",
       "crops": [
@@ -1020,6 +1049,49 @@
       "url": "https://doi.org/10.1017/wet.2026.10171"
     },
     {
+      "title": "Soybean pest surveillance in western Bahia",
+      "date": "2026-12-14",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Stink bugs, caterpillars, and Asian soybean rust scouting",
+      "priority": true,
+      "summary": "Aiba’s December 14 bulletin reported localized soybean infestations of caterpillars, stink bugs, and, in some fields, whiteflies in western Bahia. The monitoring program had recorded no Asian soybean rust spores in the region by the report date.",
+      "journal": "Associação de Agricultores e Irrigantes da Bahia (Aiba)",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "url": "https://aiba.org.br/wp-content/uploads/2026/12/circular-07-2026-12-14.pdf"
+    },
+    {
+      "title": "ARVALIS field monitoring of winter blackgrass and ryegrass emergence",
+      "date": "2026-12-14",
+      "crops": [
+        "wheat",
+        "barley"
+      ],
+      "topic": "Blackgrass, ryegrass, and winter emergence",
+      "priority": false,
+      "summary": "ARVALIS field monitoring found that some blackgrass and ryegrass emerging in winter reached maturity before cereal harvest in France. The findings help explain weeds that appear after autumn control in winter wheat and barley. Seed viability from late-emerging plants remains unverified.",
+      "journal": "ARVALIS",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "url": "https://www.arvalis.fr/infos-techniques/ne-pas-sous-estimer-les-levees-hivernales-de-vulpinray-grass"
+    },
+    {
+      "title": "Winter grain mites confirmed in Oklahoma Panhandle wheat",
+      "date": "2026-12-14",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Winter grain mites and scouting",
+      "priority": false,
+      "summary": "Oklahoma State University Extension confirmed winter grain mites in wheat in the Oklahoma Panhandle. The alert explains how to distinguish them from brown wheat mites and recommends scouting in December and again in January.",
+      "journal": "Oklahoma State University Extension",
+      "stage": "Extension update",
+      "linkText": "Read the update",
+      "url": "https://extension.okstate.edu/e-pest-alerts/2026/winter-grain-mites-in-wheat"
+    },
+    {
       "title": "Postemergence weed control in Wisconsin corn",
       "date": "2026-12-14",
       "crops": [
@@ -1032,20 +1104,6 @@
       "stage": "Accepted manuscript",
       "linkText": "Read the article",
       "url": "https://www.cambridge.org/core/journals/weed-technology/article/evaluation-of-synergistic-postemergence-psii-and-hppdinhibitor-corn-herbicide-tank-mixes-for-broadspectrum-control-of-troublesome-broadleaf-and-grass-species-in-wisconsin-atrazineprohibited-areas/8AA74670C3E996B3DAC500D541015BF6"
-    },
-    {
-      "title": "Wheat stem sawfly expands in southwest Nebraska",
-      "date": "2026-12-14",
-      "crops": [
-        "wheat"
-      ],
-      "topic": "Wheat stem sawfly and scouting",
-      "priority": false,
-      "summary": "Nebraska Extension confirmed wheat stem sawfly in Chase and Dundy counties in 2026 and published scouting guidance with local observations on natural enemies.",
-      "journal": "Nebraska Extension CropWatch",
-      "stage": "Extension update",
-      "linkText": "Read the update",
-      "url": "https://cropwatch.unl.edu/wheat-stem-sawfly-continues-spread-southwest-nebraska/"
     },
     {
       "title": "Corn weed control and crop-associated fungi",
@@ -1062,18 +1120,18 @@
       "url": "https://doi.org/10.1038/s41598-026-67419-8"
     },
     {
-      "title": "Winter grain mites confirmed in Oklahoma Panhandle wheat",
+      "title": "Wheat stem sawfly expands in southwest Nebraska",
       "date": "2026-12-14",
       "crops": [
         "wheat"
       ],
-      "topic": "Winter grain mites and scouting",
+      "topic": "Wheat stem sawfly and scouting",
       "priority": false,
-      "summary": "Oklahoma State University Extension confirmed winter grain mites in wheat in the Oklahoma Panhandle. The alert explains how to distinguish them from brown wheat mites and recommends scouting in December and again in January.",
-      "journal": "Oklahoma State University Extension",
+      "summary": "Nebraska Extension confirmed wheat stem sawfly in Chase and Dundy counties in 2026 and published scouting guidance with local observations on natural enemies.",
+      "journal": "Nebraska Extension CropWatch",
       "stage": "Extension update",
       "linkText": "Read the update",
-      "url": "https://extension.okstate.edu/e-pest-alerts/2026/winter-grain-mites-in-wheat"
+      "url": "https://cropwatch.unl.edu/wheat-stem-sawfly-continues-spread-southwest-nebraska/"
     },
     {
       "title": "Early-season cotton disease surveillance in Australia",
@@ -1120,35 +1178,6 @@
       "url": "https://fieldcropnews.com/2026/12/cobourg-agribusiness-breakfast-meeting-tuesday-december-8-2026/"
     },
     {
-      "title": "ARVALIS field monitoring of winter blackgrass and ryegrass emergence",
-      "date": "2026-12-14",
-      "crops": [
-        "wheat",
-        "barley"
-      ],
-      "topic": "Blackgrass, ryegrass, and winter emergence",
-      "priority": false,
-      "summary": "ARVALIS field monitoring found that some blackgrass and ryegrass emerging in winter reached maturity before cereal harvest in France. The findings help explain weeds that appear after autumn control in winter wheat and barley. Seed viability from late-emerging plants remains unverified.",
-      "journal": "ARVALIS",
-      "stage": "Research network resource",
-      "linkText": "Read the update",
-      "url": "https://www.arvalis.fr/infos-techniques/ne-pas-sous-estimer-les-levees-hivernales-de-vulpinray-grass"
-    },
-    {
-      "title": "Soybean pest surveillance in western Bahia",
-      "date": "2026-12-14",
-      "crops": [
-        "soybean"
-      ],
-      "topic": "Stink bugs, caterpillars, and Asian soybean rust scouting",
-      "priority": true,
-      "summary": "Aiba’s December 14 bulletin reported localized soybean infestations of caterpillars, stink bugs, and, in some fields, whiteflies in western Bahia. The monitoring program had recorded no Asian soybean rust spores in the region by the report date.",
-      "journal": "Associação de Agricultores e Irrigantes da Bahia (Aiba)",
-      "stage": "Research network resource",
-      "linkText": "Read the update",
-      "url": "https://aiba.org.br/wp-content/uploads/2026/12/circular-07-2026-12-14.pdf"
-    },
-    {
       "title": "Common smut in Ethiopian grain and seed maize",
       "date": "2026-12-12",
       "crops": [
@@ -1190,6 +1219,34 @@
       "stage": "Accepted manuscript",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1186/s12870-026-10618-2"
+    },
+    {
+      "title": "Corn earworm insecticide susceptibility in Colorado and Florida",
+      "date": "2026-12-11",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Corn earworm and insecticide resistance",
+      "priority": true,
+      "summary": "Twaibu et al. found reduced susceptibility to bifenthrin and chlorantraniliprole in laboratory tests of corn earworms from Colorado and Florida sweet corn fields. The study also found evidence of migration into Colorado. Field control was outside the study’s scope.",
+      "journal": "Pest Management Science",
+      "stage": "Ahead of print",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1002/ps.71549"
+    },
+    {
+      "title": "Regional differences in soybean root rot in China",
+      "date": "2026-12-11",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Root rot and disease surveillance",
+      "priority": false,
+      "summary": "Gao et al. analyzed soybean root rot samples from three production regions in China. The mix of pathogens differed by region, and Phytophthora sojae was the strongest marker of disease in the Northeast samples. The findings support region-specific surveillance.",
+      "journal": "Science China Life Sciences",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1007/s11427-026-3646-7"
     },
     {
       "title": "Comparing two herbicide application methods in corn",
@@ -1234,20 +1291,6 @@
       "url": "https://site.extension.uga.edu/threerivers/2026/12/wheat-weed-control-2/"
     },
     {
-      "title": "Regional differences in soybean root rot in China",
-      "date": "2026-12-11",
-      "crops": [
-        "soybean"
-      ],
-      "topic": "Root rot and disease surveillance",
-      "priority": false,
-      "summary": "Gao et al. analyzed soybean root rot samples from three production regions in China. The mix of pathogens differed by region, and Phytophthora sojae was the strongest marker of disease in the Northeast samples. The findings support region-specific surveillance.",
-      "journal": "Science China Life Sciences",
-      "stage": "Published",
-      "linkText": "Read the article",
-      "url": "https://doi.org/10.1007/s11427-026-3646-7"
-    },
-    {
       "title": "Maize hybrid performance and charcoal rot resistance",
       "date": "2026-12-11",
       "crops": [
@@ -1260,20 +1303,6 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.3389/fpls.2026.1952370"
-    },
-    {
-      "title": "Corn earworm insecticide susceptibility in Colorado and Florida",
-      "date": "2026-12-11",
-      "crops": [
-        "corn"
-      ],
-      "topic": "Corn earworm and insecticide resistance",
-      "priority": true,
-      "summary": "Twaibu et al. found reduced susceptibility to bifenthrin and chlorantraniliprole in laboratory tests of corn earworms from Colorado and Florida sweet corn fields. The study also found evidence of migration into Colorado. Field control was outside the study’s scope.",
-      "journal": "Pest Management Science",
-      "stage": "Ahead of print",
-      "linkText": "Read the article",
-      "url": "https://doi.org/10.1002/ps.71549"
     },
     {
       "title": "Winter grain mite reported again in Washington wheat",
