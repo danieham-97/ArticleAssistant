@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 20, 2026, 11:55 p.m. CST",
-  "coverage": "The December 12–20 review found one new supplemental journal article on experimental fungicides for wheat take-all. No verified new core journal articles, institutional updates, publication-stage changes, or link corrections were found in the sources checked. First-online dates remain unverified for the 2026 Ohio Corn Performance Test and a Crop Protection study of cotton nematode management in Arkansas. Coverage was partial across 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley journal homepages and current issues, and indexed APS listings. Direct APS listings and RSS, the two core Wiley Early View and RSS routes, Oxford RSS, and Crossref journal queries were unavailable. Supplemental checks used Pest Management Science Early View and the current issue, the Crop Protection issue index and Volume 212, and indexed Phytopathology and Crop Protection results. Direct Phytopathology listings, Crop Protection Articles in Press and Volumes 213 and 214, and supplemental RSS were unavailable. Institutional checks used direct listings from Crop Protection Network, Iowa State, Nebraska, Minnesota’s December archive, and USDA ARS. Both Texas A&M AgriLife sources were checked through public search after direct access failed. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
+  "checked": "December 21, 2026, 8:56 a.m. CST",
+  "coverage": "The December 12–21 review added one research network field report from ARVALIS. It found no other verified new matches, publication-stage changes, or link corrections in the sources checked. Coverage was partial across 11 core journals, three supplemental journals, and six designated institutional publishers. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley journal homepages and current issues, and indexed APS listings. Direct APS listings and RSS, core Wiley Early View and RSS, Oxford RSS and the separate Journal of Insect Science advance listing, and exact-journal Crossref queries were unavailable. Supplemental checks used Pest Management Science Early View and its current issue, Crop Protection latest articles, and indexed Phytopathology and Crop Protection results. Direct Phytopathology listings, Crop Protection Articles in Press and full issue listings, and supplemental RSS were unavailable. Institutional checks used direct listings from Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension’s December archive, and USDA ARS. Texas A&M AgriLife Field Crop IPM and Row Crops were checked through public search after their direct listings were unavailable. Additional journals, Extension programs, research networks, and agencies were searched. Exact first-online dates remain unverified for the Dickinson Research Extension Center soybean seedling disease report, the Ohio Corn Performance Test, and two Crop Protection papers on cotton and soybean nematodes. Original institutional reports were unavailable for the maize aflatoxin trials covered in Bangladesh and the fall armyworm findings covered in Argentina.",
   "articles": [
     {
       "title": "Experimental fungicide candidates for wheat take-all",
@@ -1075,6 +1075,21 @@
       "stage": "Agency report",
       "linkText": "Read the update",
       "url": "https://fieldcropnews.com/2026/12/cobourg-agribusiness-breakfast-meeting-tuesday-december-8-2026/"
+    },
+    {
+      "title": "ARVALIS field monitoring of winter blackgrass and ryegrass emergence",
+      "date": "2026-12-14",
+      "crops": [
+        "wheat",
+        "barley"
+      ],
+      "topic": "Blackgrass, ryegrass, and winter emergence",
+      "priority": false,
+      "summary": "ARVALIS field monitoring found that some blackgrass and ryegrass emerging in winter reached maturity before cereal harvest in France. The findings help explain weeds that appear after autumn control in winter wheat and barley. Seed viability from late-emerging plants remains unverified.",
+      "journal": "ARVALIS",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "url": "https://www.arvalis.fr/infos-techniques/ne-pas-sous-estimer-les-levees-hivernales-de-vulpinray-grass"
     },
     {
       "title": "Common smut in Ethiopian grain and seed maize",
