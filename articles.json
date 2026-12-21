@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 21, 2026, 4:56 p.m. CST",
-  "coverage": "The December 12–21 review added three verified matches. These include two peer-reviewed papers on English grain aphid resistance in wheat and natural predation of soybean stink bugs, plus a research network update on Asian soybean rust monitoring in Paraná. The Environmental Entomology paper was picked up in a targeted check extending to December 9. No publication-stage upgrades or link corrections were verified. Coverage was partial across all 11 core journals, three supplemental journals, and six designated institutional publishers. Core coverage used Oxford advance or latest listings and regular issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley regular issues, and indexed APS early and regular listings plus PubMed. Direct APS listings and RSS, Wiley Early View and RSS, Oxford RSS and the separate Journal of Insect Science advance listing, and exact-journal Crossref queries were unavailable. Supplemental coverage used Pest Management Science Early View and its regular issue, the Crop Protection homepage and issue index plus indexed articles, and indexed Phytopathology listings and PubMed. Direct Phytopathology listings, Crop Protection Articles in Press and full issue tables of contents, and supplemental RSS were unavailable. Institutional coverage used direct listings from Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension, and USDA ARS. Texas A&M AgriLife Field Crop IPM and Texas Row Crops were checked through public search. Additional peer-reviewed, Extension, research network, and agency sources were searched. Exact first-online dates remain unverified for the Dickinson soybean seedling disease report, Ohio Corn Performance Test, Crop Protection cotton and soybean nematode studies, and Entre Ríos corn leafhopper scouting bulletin.",
+  "checked": "December 21, 2026, 5:56 p.m. CST",
+  "coverage": "The December 12–21 review added three verified matches. SDSU Extension released its 2027 pest management guides. Scientific Reports posted an accepted wheat leaf rust study, and Agrosystems, Geosciences & Environment listed a December 12 corn weed-monitoring study for which the entry is based on the title. No publication-stage upgrades or link corrections were verified. Coverage was partial across all 11 core journals, three supplemental journals, and six designated institutional publishers. Core checks used Oxford advance or latest listings and regular issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, Wiley journal homepages and regular issues, and indexed APS early and regular listings plus PubMed. Direct APS listings and RSS, core Wiley Early View and RSS, Oxford RSS and the separate Journal of Insect Science advance listing, and exact-journal Crossref queries were unavailable. Supplemental checks used Pest Management Science Early View and its regular issue, the Crop Protection homepage and Articles in Press plus indexed records, and indexed Phytopathology listings and PubMed. Direct Phytopathology listings, Crop Protection regular issue tables of contents, and supplemental RSS were unavailable. Institutional checks used direct listings from Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension, and USDA ARS. Texas A&M AgriLife Field Crop IPM and Texas Row Crops were checked through public search. Additional peer-reviewed, Extension, research network, and agency sources were searched. Exact first-online dates remain unverified for the Dickinson soybean seedling disease report, Ohio Corn Performance Test, Crop Protection cotton and soybean nematode studies, and Entre Ríos corn leafhopper scouting bulletin.",
   "articles": [
     {
       "title": "How common ragweed affects corn germination and early growth",
@@ -59,6 +59,37 @@
       "stage": "Research network resource",
       "linkText": "Read the update",
       "url": "https://www.sistemafaep.org.br/sistema-faep-alerta-para-aumento-da-ferrugem-asiatica-no-parana/"
+    },
+    {
+      "title": "2027 South Dakota field crop pest management guides",
+      "date": "2026-12-21",
+      "crops": [
+        "alfalfa",
+        "corn",
+        "soybean",
+        "wheat"
+      ],
+      "topic": "Weed, insect, and disease management guides",
+      "priority": true,
+      "summary": "SDSU Extension released its 2027 guides for alfalfa, corn, soybean, and wheat. They cover weeds, insects, and diseases, including alfalfa weevil, corn rootworm, soybean cyst nematode, and wheat stripe rust.",
+      "journal": "South Dakota State University Extension",
+      "stage": "Extension update",
+      "linkText": "Read the update",
+      "url": "https://extension.sdstate.edu/south-dakota-pest-management-guides"
+    },
+    {
+      "title": "Leaf rust symptoms in susceptible and resistant wheat",
+      "date": "2026-12-21",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Leaf rust and host resistance",
+      "priority": true,
+      "summary": "Mafa et al. compared leaf rust symptoms in susceptible Thatcher wheat and a related wheat line carrying the Lr9 resistance gene. Susceptible leaves developed visible rust pustules, while the resistant leaves looked similar to the uninfected controls during the experiment.",
+      "journal": "Scientific Reports",
+      "stage": "Accepted manuscript",
+      "linkText": "Read the article",
+      "url": "https://www.nature.com/articles/s41598-026-84806-3"
     },
     {
       "title": "Experimental fungicide candidates for wheat take-all",
@@ -1261,6 +1292,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1002/csc2.70417"
+    },
+    {
+      "title": "Modeling weed infestation in corn using leaf area index",
+      "date": "2026-12-12",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Weed monitoring and leaf area index",
+      "priority": false,
+      "summary": "Mkhize et al. studied whether leaf area index could be used to set thresholds for identifying weed infestation in corn fields. The journal listing confirms the topic and date. This entry is based on the title.",
+      "journal": "Agrosystems, Geosciences & Environment",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1002/agg2.70501"
     },
     {
       "title": "Corn earworm insecticide susceptibility in Colorado and Florida",
