@@ -1,8 +1,22 @@
 {
   "mode": "public",
-  "checked": "December 21, 2026, 9:56 a.m. CST",
-  "coverage": "The December 12–21 review added two original soybean scouting reports from Brazilian research and monitoring networks. It found no verified new journal matches, publication-stage changes, or link corrections in the sources checked. Coverage was partial across 11 core journals, three supplemental journals, and six designated institutional publishers. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley journal homepages and current issues, and indexed APS listings. Direct APS listings and RSS, core Wiley Early View and RSS, Oxford RSS and the separate Journal of Insect Science advance listing, and exact-journal Crossref queries were unavailable. Supplemental checks used Pest Management Science Early View and its current issue, the Crop Protection homepage and Volume 214 listing, and indexed Phytopathology and Crop Protection results. Direct Phytopathology listings, Crop Protection Articles in Press and the full issue index, and supplemental RSS were unavailable. Direct institutional checks covered Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension, and USDA ARS. Texas A&M AgriLife Field Crop IPM and Row Crops were checked through public search after direct listings were unavailable. Additional peer-reviewed, Extension, research network and public agency sources were searched. Exact first-online dates remain unverified for the Dickinson Research Extension Center soybean seedling disease report, the Ohio Corn Performance Test, and two Crop Protection papers on cotton and soybean nematodes. Original institutional reports were unavailable for the maize aflatoxin trials covered in Bangladesh and fall armyworm findings covered in Argentina.",
+  "checked": "December 21, 2026, 11:57 a.m. CST",
+  "coverage": "The December 12–21 review added one peer-reviewed article from Nature Communications on wheat Fusarium crown rot, verified on the publisher’s listing. The individual article page was unavailable for direct verification. No other new matches, publication-stage changes, or link corrections were verified in the sources checked. Coverage was partial across 11 core journals, three supplemental journals, and six designated institutional publishers. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley journal homepages and current issues, and indexed APS results. Direct APS listings and RSS, core Wiley Early View and RSS, Oxford RSS and the separate Journal of Insect Science advance listing, and exact-journal Crossref queries were unavailable. Supplemental checks used Pest Management Science Early View and its current issue, Crop Protection Articles in Press and Volume 214, and indexed Phytopathology and Crop Protection results. Direct Phytopathology listings, the full Crop Protection issue index, and supplemental RSS were unavailable. Institutional checks used direct listings from Crop Protection Network, Nebraska Extension, Minnesota Extension, and USDA ARS. Iowa State Extension and Texas A&M AgriLife Field Crop IPM and Row Crops were checked through public search after direct listings were unavailable. Additional journals, Extension programs, research networks and public agencies were searched. Exact first-online dates remain unverified for the Dickinson Research Extension Center soybean seedling disease report, the Ohio Corn Performance Test, two Crop Protection papers on cotton and soybean nematodes, and the Entre Ríos corn leafhopper scouting bulletin. Original institutional reports were unavailable for the maize aflatoxin trials covered in Bangladesh and the fall armyworm findings covered in Argentina.",
   "articles": [
+    {
+      "title": "Calcium-dependent resistance to Fusarium crown rot in wheat",
+      "date": "2026-12-21",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Fusarium crown rot and host resistance",
+      "priority": true,
+      "summary": "Bai et al. linked calcium signaling in wheat to stronger resistance to Fusarium crown rot. The publisher’s listing attributes the effect to changes in how the plant remodels lipids.",
+      "journal": "Nature Communications",
+      "stage": "Published",
+      "linkText": "Publisher listing",
+      "url": "https://www.nature.com/subjects/biological-sciences/ncomms#:~:text=Effective%20regulation"
+    },
     {
       "title": "Experimental fungicide candidates for wheat take-all",
       "date": "2026-12-20",
