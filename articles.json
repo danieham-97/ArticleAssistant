@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 20, 2026, 2:55 p.m. CST",
-  "coverage": "The December 12–20 review and targeted checks of earlier December publications added two entries with their original dates: one core journal article on cotton Verticillium wilt from December 11 and one Extension update on soybean red crown rot from December 7. No new supplemental journal matches, publication-stage changes, or link corrections were verified. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley journal homepages and current issues, and indexed APS listings. Direct APS listings and RSS, Wiley core Early View and RSS, and direct Crossref queries were unavailable. Supplemental checks used Pest Management Science Early View and the current issue, the Crop Protection Articles in Press listing, issue index and Volume 213, and indexed Phytopathology and Crop Protection results. Direct Phytopathology listings and RSS and Crop Protection Volume 214 and RSS were unavailable. Institutional checks used direct listings from Crop Protection Network, Iowa State, Nebraska, Minnesota, and USDA ARS. Both Texas A&M AgriLife listings were checked through public search after direct access failed. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
+  "checked": "December 20, 2026, 6:56 p.m. CST",
+  "coverage": "The December 12–20 review and a targeted check of earlier December reports added three institutional entries from Ontario: a December 19 soybean variety-trial report, December 14 regional crop observations, and a December 10 provincial corn season report. No verified new core or supplemental journal articles, publication-stage changes, or link corrections were found. First-online dates remain unverified for the 2026 Ohio Corn Performance Test report and a Crop Protection study of cotton nematode management in Arkansas. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley journal homepages and current issues, and indexed APS listings. Direct APS listings and RSS, Wiley core Early View and RSS, and direct Crossref queries were unavailable. Supplemental checks used Pest Management Science Early View and the current issue, the Crop Protection Articles in Press listing and Volumes 213 and 214, and indexed Phytopathology and Crop Protection results. Direct Phytopathology listings and RSS and the Crop Protection issue index and RSS were unavailable. Institutional checks used direct listings from Crop Protection Network, Iowa State, Nebraska, and USDA ARS. Minnesota and both Texas A&M AgriLife outlets were checked through public search after direct access failed. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
   "articles": [
     {
       "title": "Penn State tests fungicides for Gibberella ear rot in corn",
@@ -16,6 +16,20 @@
       "stage": "Extension update",
       "linkText": "Read the update",
       "url": "https://www.lancasterfarming.com/farming-news/field-crops/penn-state-tests-fungicides-for-gibberella-in-corn-results/article_85a8ae0c-a29c-51c1-b7cb-20be42f92bd5.html"
+    },
+    {
+      "title": "Phytophthora root rot ratings in the 2026 Ontario soybean variety trials",
+      "date": "2026-12-19",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Phytophthora root rot and variety tolerance",
+      "priority": false,
+      "summary": "Ontario’s 2026 soybean variety report includes multi-year estimates of plant loss from Phytophthora root rot for varieties with sufficient data. The disease ratings come from field tests at Woodslee and accompany the report’s agronomic performance tables.",
+      "journal": "Ontario Soybean and Canola Committee",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "url": "https://soybean.gocrops.ca/wp-content/uploads/sites/5/2026/12/OSVT_Report_2026.pdf"
     },
     {
       "title": "Estimating cotton leaf area under Verticillium wilt stress",
@@ -1034,6 +1048,21 @@
       "url": "https://prairiecropdisease.com/2026/12/14/western-committee-on-plant-disease-cereal-crop-disease-summary/"
     },
     {
+      "title": "Corn rootworm injury and soybean white mould reported in eastern Ontario",
+      "date": "2026-12-14",
+      "crops": [
+        "corn",
+        "soybean"
+      ],
+      "topic": "Corn rootworm, white mould, and field scouting",
+      "priority": true,
+      "summary": "In its Cobourg-area crop report, Ontario’s field crop team recorded corn rootworm injury, including in some fields planted with rootworm-protected hybrids. The team also reported local soybean white mould and early slug damage that led to some replants.",
+      "journal": "Ontario Ministry of Agriculture, Food and Agribusiness",
+      "stage": "Agency report",
+      "linkText": "Read the update",
+      "url": "https://fieldcropnews.com/2026/12/cobourg-agribusiness-breakfast-meeting-tuesday-december-8-2026/"
+    },
+    {
       "title": "Common smut in Ethiopian grain and seed maize",
       "date": "2026-12-12",
       "crops": [
@@ -1299,6 +1328,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.3390/nano16241634"
+    },
+    {
+      "title": "Tar spot and corn rootworm in Ontario’s 2026 corn season",
+      "date": "2026-12-10",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Tar spot and corn rootworm surveillance",
+      "priority": true,
+      "summary": "Ontario’s field crop team reported severe late-season tar spot in some fields, especially on susceptible hybrids and in areas with persistent canopy moisture. The team also reported rootworm injury on protected hybrids and more cases outside the counties where injury had been most common.",
+      "journal": "Ontario Ministry of Agriculture, Food and Agribusiness",
+      "stage": "Agency report",
+      "linkText": "Read the update",
+      "url": "https://fieldcropnews.com/2026/12/2026-corn-seasonal-summary/"
     },
     {
       "title": "Italian ryegrass herbicide susceptibility in North Carolina",
