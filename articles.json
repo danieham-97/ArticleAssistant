@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 21, 2026, 3:56 p.m. CST",
-  "coverage": "The December 12–21 review added one peer-reviewed study on an experimental botanical treatment for soybean anthracnose, first published December 14 in Revista de Ciencias Agrícolas. No new institutional items, publication-stage upgrades, or link corrections were verified in the coverage achieved. The review checked all 11 core journals, three supplemental journals, and six designated institutional publishers, with gaps. Core coverage used Oxford advance or latest listings and regular issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, Wiley’s two journal homepages and regular issues, and indexed APS First Look, Just Published and issue results plus PubMed. Direct APS listings and RSS, core Wiley Early View and RSS, Oxford RSS and the separate Journal of Insect Science advance listing, and the exact-journal Crossref API were unavailable. Supplemental coverage used Pest Management Science Early View and its regular issue, Crop Protection Articles in Press and public search, and indexed Phytopathology listings and PubMed. Direct Phytopathology listings, Crop Protection regular issue listings, and supplemental RSS were unavailable. Institutional coverage used the Crop Protection Network library, Nebraska Extension CropWatch, Minnesota Extension’s December archive, and USDA ARS publications and news. Iowa State Extension and Texas A&M AgriLife Field Crop IPM and Texas Row Crops were checked using public search after direct listings were unavailable. Additional peer-reviewed, Extension, research network, and agency sources were searched. Exact first-online dates remain unverified for the Dickinson soybean seedling disease report, Ohio Corn Performance Test, Crop Protection cotton and soybean nematode studies, and Entre Ríos corn leafhopper scouting bulletin.",
+  "checked": "December 21, 2026, 4:56 p.m. CST",
+  "coverage": "The December 12–21 review added three verified matches. These include two peer-reviewed papers on English grain aphid resistance in wheat and natural predation of soybean stink bugs, plus a research network update on Asian soybean rust monitoring in Paraná. The Environmental Entomology paper was picked up in a targeted check extending to December 9. No publication-stage upgrades or link corrections were verified. Coverage was partial across all 11 core journals, three supplemental journals, and six designated institutional publishers. Core coverage used Oxford advance or latest listings and regular issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley regular issues, and indexed APS early and regular listings plus PubMed. Direct APS listings and RSS, Wiley Early View and RSS, Oxford RSS and the separate Journal of Insect Science advance listing, and exact-journal Crossref queries were unavailable. Supplemental coverage used Pest Management Science Early View and its regular issue, the Crop Protection homepage and issue index plus indexed articles, and indexed Phytopathology listings and PubMed. Direct Phytopathology listings, Crop Protection Articles in Press and full issue tables of contents, and supplemental RSS were unavailable. Institutional coverage used direct listings from Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension, and USDA ARS. Texas A&M AgriLife Field Crop IPM and Texas Row Crops were checked through public search. Additional peer-reviewed, Extension, research network, and agency sources were searched. Exact first-online dates remain unverified for the Dickinson soybean seedling disease report, Ohio Corn Performance Test, Crop Protection cotton and soybean nematode studies, and Entre Ríos corn leafhopper scouting bulletin.",
   "articles": [
     {
       "title": "How common ragweed affects corn germination and early growth",
@@ -45,6 +45,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.nature.com/articles/s41467-026-80393-z"
+    },
+    {
+      "title": "Asian soybean rust spores detected across Paraná’s monitoring network",
+      "date": "2026-12-21",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Asian soybean rust and spore monitoring",
+      "priority": true,
+      "summary": "Sistema FAEP, a partner in IDR-Paraná’s rust monitoring program, reported that 115 of 188 spore collectors had detected Asian soybean rust across Paraná. The alert highlighted the need to keep scouting, especially in late-planted soybean fields.",
+      "journal": "Sistema FAEP and IDR-Paraná Alerta Ferrugem",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "url": "https://www.sistemafaep.org.br/sistema-faep-alerta-para-aumento-da-ferrugem-asiatica-no-parana/"
     },
     {
       "title": "Experimental fungicide candidates for wheat take-all",
@@ -1235,6 +1249,20 @@
       "url": "https://doi.org/10.1186/s12870-026-10618-2"
     },
     {
+      "title": "Field screening of Chinese wheat for English grain aphid resistance",
+      "date": "2026-12-12",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "English grain aphid and host resistance",
+      "priority": false,
+      "summary": "Hao et al. screened 493 Chinese wheat cultivars for responses to the English grain aphid over two growing seasons. Five cultivars performed well across three screening measures and lost less than 17% of thousand-grain weight under the test conditions.",
+      "journal": "Crop Science",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1002/csc2.70417"
+    },
+    {
       "title": "Corn earworm insecticide susceptibility in Colorado and Florida",
       "date": "2026-12-11",
       "crops": [
@@ -1557,6 +1585,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.3390/s26247774"
+    },
+    {
+      "title": "Spined soldier bug predation on stink bug pests of soybean",
+      "date": "2026-12-09",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Stink bugs and biological control",
+      "priority": true,
+      "summary": "Duwal and Davis sampled soybean fields in Louisiana, where the ratio of spined soldier bugs to pest stink bugs was highest at full pod. In laboratory tests, the predator fed on eggs and nymphs of all three pest species and preferred the southern green stink bug.",
+      "journal": "Environmental Entomology",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1093/ee/nvag133"
     },
     {
       "title": "First report of soybean red crown rot in Ohio",
