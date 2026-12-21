@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 21, 2026, 8:56 a.m. CST",
-  "coverage": "The December 12–21 review added one research network field report from ARVALIS. It found no other verified new matches, publication-stage changes, or link corrections in the sources checked. Coverage was partial across 11 core journals, three supplemental journals, and six designated institutional publishers. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley journal homepages and current issues, and indexed APS listings. Direct APS listings and RSS, core Wiley Early View and RSS, Oxford RSS and the separate Journal of Insect Science advance listing, and exact-journal Crossref queries were unavailable. Supplemental checks used Pest Management Science Early View and its current issue, Crop Protection latest articles, and indexed Phytopathology and Crop Protection results. Direct Phytopathology listings, Crop Protection Articles in Press and full issue listings, and supplemental RSS were unavailable. Institutional checks used direct listings from Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension’s December archive, and USDA ARS. Texas A&M AgriLife Field Crop IPM and Row Crops were checked through public search after their direct listings were unavailable. Additional journals, Extension programs, research networks, and agencies were searched. Exact first-online dates remain unverified for the Dickinson Research Extension Center soybean seedling disease report, the Ohio Corn Performance Test, and two Crop Protection papers on cotton and soybean nematodes. Original institutional reports were unavailable for the maize aflatoxin trials covered in Bangladesh and the fall armyworm findings covered in Argentina.",
+  "checked": "December 21, 2026, 9:56 a.m. CST",
+  "coverage": "The December 12–21 review added two original soybean scouting reports from Brazilian research and monitoring networks. It found no verified new journal matches, publication-stage changes, or link corrections in the sources checked. Coverage was partial across 11 core journals, three supplemental journals, and six designated institutional publishers. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley journal homepages and current issues, and indexed APS listings. Direct APS listings and RSS, core Wiley Early View and RSS, Oxford RSS and the separate Journal of Insect Science advance listing, and exact-journal Crossref queries were unavailable. Supplemental checks used Pest Management Science Early View and its current issue, the Crop Protection homepage and Volume 214 listing, and indexed Phytopathology and Crop Protection results. Direct Phytopathology listings, Crop Protection Articles in Press and the full issue index, and supplemental RSS were unavailable. Direct institutional checks covered Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension, and USDA ARS. Texas A&M AgriLife Field Crop IPM and Row Crops were checked through public search after direct listings were unavailable. Additional peer-reviewed, Extension, research network and public agency sources were searched. Exact first-online dates remain unverified for the Dickinson Research Extension Center soybean seedling disease report, the Ohio Corn Performance Test, and two Crop Protection papers on cotton and soybean nematodes. Original institutional reports were unavailable for the maize aflatoxin trials covered in Bangladesh and fall armyworm findings covered in Argentina.",
   "articles": [
     {
       "title": "Experimental fungicide candidates for wheat take-all",
@@ -774,6 +774,20 @@
       "url": "https://doi.org/10.3390/app162412452"
     },
     {
+      "title": "Brown stink bug and weed scouting in Mato Grosso do Sul soybeans",
+      "date": "2026-12-16",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Brown stink bug, weeds, and scouting",
+      "priority": true,
+      "summary": "The SIGA-MS field survey reported high brown stink bug incidence in southern and southern-border areas of Mato Grosso do Sul, moderate incidence in the southwest, and low or no reports in several other regions. Scouts also recorded goosegrass, fleabane, and pigweeds among the recurring weeds.",
+      "journal": "Aprosoja/MS (Projeto SIGA-MS)",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "url": "https://aprosojams.org.br/noticia?id=n13273"
+    },
+    {
       "title": "Pendimethalin effects on a cotton aphid parasitoid",
       "date": "2026-12-15",
       "crops": [
@@ -1090,6 +1104,20 @@
       "stage": "Research network resource",
       "linkText": "Read the update",
       "url": "https://www.arvalis.fr/infos-techniques/ne-pas-sous-estimer-les-levees-hivernales-de-vulpinray-grass"
+    },
+    {
+      "title": "Soybean pest surveillance in western Bahia",
+      "date": "2026-12-14",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Stink bugs, caterpillars, and Asian soybean rust scouting",
+      "priority": true,
+      "summary": "Aiba’s December 14 bulletin reported localized soybean infestations of caterpillars, stink bugs, and, in some fields, whiteflies in western Bahia. The monitoring program had recorded no Asian soybean rust spores in the region by the report date.",
+      "journal": "Associação de Agricultores e Irrigantes da Bahia (Aiba)",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "url": "https://aiba.org.br/wp-content/uploads/2026/12/circular-07-2026-12-14.pdf"
     },
     {
       "title": "Common smut in Ethiopian grain and seed maize",
