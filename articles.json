@@ -1,8 +1,22 @@
 {
   "mode": "public",
-  "checked": "December 20, 2026, 6:56 p.m. CST",
-  "coverage": "The December 12–20 review and a targeted check of earlier December reports added three institutional entries from Ontario: a December 19 soybean variety-trial report, December 14 regional crop observations, and a December 10 provincial corn season report. No verified new core or supplemental journal articles, publication-stage changes, or link corrections were found. First-online dates remain unverified for the 2026 Ohio Corn Performance Test report and a Crop Protection study of cotton nematode management in Arkansas. Coverage was partial across the 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley journal homepages and current issues, and indexed APS listings. Direct APS listings and RSS, Wiley core Early View and RSS, and direct Crossref queries were unavailable. Supplemental checks used Pest Management Science Early View and the current issue, the Crop Protection Articles in Press listing and Volumes 213 and 214, and indexed Phytopathology and Crop Protection results. Direct Phytopathology listings and RSS and the Crop Protection issue index and RSS were unavailable. Institutional checks used direct listings from Crop Protection Network, Iowa State, Nebraska, and USDA ARS. Minnesota and both Texas A&M AgriLife outlets were checked through public search after direct access failed. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
+  "checked": "December 20, 2026, 11:55 p.m. CST",
+  "coverage": "The December 12–20 review found one new supplemental journal article on experimental fungicides for wheat take-all. No verified new core journal articles, institutional updates, publication-stage changes, or link corrections were found in the sources checked. First-online dates remain unverified for the 2026 Ohio Corn Performance Test and a Crop Protection study of cotton nematode management in Arkansas. Coverage was partial across 11 core journals, three supplemental journals, and six designated institutional sources. Core checks used Oxford advance or latest listings and current issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley journal homepages and current issues, and indexed APS listings. Direct APS listings and RSS, the two core Wiley Early View and RSS routes, Oxford RSS, and Crossref journal queries were unavailable. Supplemental checks used Pest Management Science Early View and the current issue, the Crop Protection issue index and Volume 212, and indexed Phytopathology and Crop Protection results. Direct Phytopathology listings, Crop Protection Articles in Press and Volumes 213 and 214, and supplemental RSS were unavailable. Institutional checks used direct listings from Crop Protection Network, Iowa State, Nebraska, Minnesota’s December archive, and USDA ARS. Both Texas A&M AgriLife sources were checked through public search after direct access failed. Additional peer-reviewed, Extension, research network, and public agency sources were searched.",
   "articles": [
+    {
+      "title": "Experimental fungicide candidates for wheat take-all",
+      "date": "2026-12-20",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Take-all and experimental fungicides",
+      "priority": false,
+      "summary": "Wu et al. screened experimental compounds against the wheat take-all fungus in laboratory tests. The strongest candidate was more active than fluopyram and similar to silthiofam in those tests. Field efficacy remains unverified.",
+      "journal": "Pest Management Science",
+      "stage": "Early View",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1002/ps.71606"
+    },
     {
       "title": "Penn State tests fungicides for Gibberella ear rot in corn",
       "date": "2026-12-19",
