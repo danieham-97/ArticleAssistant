@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 22, 2026, 2:55 p.m. CST",
-  "coverage": "The December 13–22 review added one peer-reviewed journal article beyond the named sources. No institutional additions, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Direct coverage included Oxford current issues and available Advance Articles or Latest Articles, both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes, and both core Wiley current issues. The three core APS journals relied on indexed publisher listings and PubMed searches. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted public RSS feeds were unavailable. All three supplemental journals were checked. Crop Protection provided a direct issue index and a limited Articles in Press page, supplemented by indexed publisher results. Pest Management Science provided Early View and its current issue. Phytopathology relied on indexed publisher listings and PubMed searches. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS provided direct listings. Minnesota Crop News and the two Texas A&M AgriLife paths relied on indexed listings. Additional institutional sources included NDSU Agriculture, INTA, and AHDB. The Dickinson soybean field report gives a month without an exact release day. The cleavers study still uses the publisher’s ASAP listing while its article-level link remains unverified.",
+  "checked": "December 22, 2026, 4:55 p.m. CST",
+  "coverage": "The December 13–22 review added one peer-reviewed review article beyond the named journals. Wiley confirmed its first-online date. Its entry uses the publisher listing because the article-level link could not be verified. No institutional additions, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Direct coverage included Oxford current issues and available Advance Articles or Latest Articles, both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes, and both core Wiley current issues. The three core APS journals used indexed publisher listings and PubMed searches. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted public RSS paths were unavailable. All three supplemental journals were checked. Crop Protection’s journal page and first Articles in Press page were accessible. Indexed results supplemented the issue and early coverage. Pest Management Science provided Early View and its current issue. Phytopathology relied on indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS provided direct listings. Minnesota Crop News and both Texas A&M AgriLife paths used indexed results. Additional checks included ARVALIS, AHDB, and INTA. A primary barley head blight record and an article-level link for the cleavers study remain unverified.",
   "articles": [
     {
       "title": "Cell-wall damage signals and disease resistance in soybean and wheat",
@@ -310,6 +310,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.mdpi.com/1420-3049/31/24/4697"
+    },
+    {
+      "title": "Soybean resistance to Rhizoctonia aerial blight",
+      "date": "2026-12-20",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Rhizoctonia aerial blight and host resistance",
+      "priority": true,
+      "summary": "Agrawal et al. reviewed breeding for resistance to soybean aerial blight. The review found that researchers have identified resistant soybean material, but have mapped only a few of the regions linked to resistance.",
+      "journal": "Journal of Phytopathology",
+      "stage": "Published",
+      "linkText": "Publisher listing",
+      "url": "https://onlinelibrary.wiley.com/toc/14390434/current"
     },
     {
       "title": "Penn State tests fungicides for Gibberella ear rot in corn",
