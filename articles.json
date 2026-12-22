@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 22, 2026, 10:55 a.m. CST",
-  "coverage": "The December 13–22 review added one core-journal advance article on wheat stem sawfly in Kernza and winter wheat. No institutional additions, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Direct coverage included Oxford current issues and available advance or latest listings, both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes, and both core Wiley current issues. The three core APS journals relied on indexed early and regular publisher listings and PubMed. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted public RSS feeds were unavailable. All three supplemental journals were checked. Crop Protection relied on indexed Articles in Press and regular issue results. Pest Management Science provided Early View and its current issue. Phytopathology relied on indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, the Minnesota Crop News December archive, and USDA ARS provided direct listings. Texas A&M AgriLife Field Crop IPM and Texas Row Crops relied on indexed pages. The Consórcio Antiferrugem dashboard remained unavailable. Exact first-online dates remain unverified for several Crop Protection studies, the Dickinson soybean seedling disease report, the Ohio Corn Performance Test, and the Entre Ríos corn leafhopper bulletin.",
+  "checked": "December 22, 2026, 12:57 p.m. CST",
+  "coverage": "The December 13–22 review added one peer-reviewed journal article beyond the named sources. No institutional additions, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Direct listings covered Oxford current issues and available Advance Articles or Latest Articles, both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes, and both core Wiley current issues. The three core APS journals relied on indexed early and regular publisher listings and PubMed where available. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted public RSS feeds were unavailable. All three supplemental journals were checked. Crop Protection provided a direct issue index and an Articles in Press page with limited results. Indexed publisher results supplemented those listings. Pest Management Science provided Early View and its current issue. Phytopathology relied on indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS provided direct listings. Minnesota Crop News’ December archive and the two Texas A&M AgriLife paths relied on indexed results. Two Illinois Soybean Association postings repeated findings from its earlier research review. The original publication record for a possible barley head blight report and the exact release day for a Western Australian brome grass field report remain unverified.",
   "articles": [
     {
       "title": "Cell-wall damage signals and disease resistance in soybean and wheat",
@@ -87,6 +87,21 @@
       "stage": "Advance article",
       "linkText": "Read the article",
       "url": "https://academic.oup.com/jee/advance-article-abstract/doi/10.1093/jee/toag369/9272225"
+    },
+    {
+      "title": "Estimating flight duration in crop pest moths",
+      "date": "2026-12-22",
+      "crops": [
+        "corn",
+        "cotton"
+      ],
+      "topic": "Black cutworm, cotton bollworm, and moth monitoring",
+      "priority": false,
+      "summary": "Gu et al. tested whether body and wing measurements could predict laboratory flight duration in 67 moth species, including black cutworm and cotton bollworm. Predictions were less reliable across moth families. The model may help prioritize species for monitoring, but the study did not measure migration in the field.",
+      "journal": "Agronomy",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.mdpi.com/2073-4395/17/1/3"
     },
     {
       "title": "How common ragweed affects corn germination and early growth",
