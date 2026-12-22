@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 21, 2026, 9:56 p.m. CST",
-  "coverage": "The December 12–21 Central-time review added one peer-reviewed study on soybean and wheat disease resistance, already live with a December 22 publisher date, and one Brazilian public-agency update on crop-specific pesticide uses and residue limits. No publication-stage upgrades or link corrections were verified. All 11 core journals were checked, with partial direct coverage. Oxford advance or latest listings and regular issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, and both core Wiley homepages and current issues were available. The three APS journals relied on indexed First Look, Just Published and journal or issue results plus PubMed. Direct APS listings and RSS, core Wiley Early View and RSS, Oxford RSS, and a separate Journal of Insect Science advance listing were unavailable. All three supplemental journals were checked. Crop Protection Articles in Press and regular issue listings and Pest Management Science Early View and its current issue were available. Phytopathology relied on indexed listings and PubMed. Supplemental RSS and the exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Nebraska Extension, Minnesota Extension, and USDA ARS provided direct listings. Iowa State Extension and Texas A&M AgriLife Field Crop IPM and Texas Row Crops required public search or indexed listings. The primary Consórcio Antiferrugem dashboard was unavailable. Exact first-online dates remain unverified for several Crop Protection studies, the Dickinson soybean seedling disease report, the Ohio Corn Performance Test, and the Entre Ríos corn leafhopper bulletin.",
+  "checked": "December 21, 2026, 10:56 p.m. CST",
+  "coverage": "The December 12–21 Central-time review added one peer-reviewed study first published December 15 on tobacco cutworm feeding on soybean. No new institutional updates, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked, with partial direct coverage. Oxford provided advance or latest listings and regular issues, Cambridge provided Accepted Manuscripts, FirstView, and latest volumes, and both core Wiley journals provided homepages and current issues. The three core APS journals relied on indexed First Look, Just Published, and current-issue results and PubMed searches. Direct APS listings and RSS, core Wiley Early View and RSS, Oxford RSS, and a separate Journal of Insect Science advance listing were unavailable. All three supplemental journals were checked. Crop Protection provided Articles in Press and regular issue listings, Pest Management Science provided Early View and its current issue, and Phytopathology relied on indexed publisher listings and PubMed. Supplemental RSS and exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Nebraska Extension, Minnesota Extension, and USDA ARS provided direct listings. Iowa State Extension, Texas A&M AgriLife Field Crop IPM, and Texas Row Crops relied on indexed listings or public search. The primary Consórcio Antiferrugem dashboard remained unavailable. First-online dates remain unverified for several Crop Protection studies, the Dickinson soybean seedling disease report, the Ohio Corn Performance Test, and the Entre Ríos corn leafhopper bulletin.",
   "articles": [
     {
       "title": "Cell-wall damage signals and disease resistance in soybean and wheat",
@@ -1157,6 +1157,20 @@
       "stage": "Accepted manuscript",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1017/wet.2026.10171"
+    },
+    {
+      "title": "Tobacco cutworm host-seeking and feeding on soybean",
+      "date": "2026-12-15",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Tobacco cutworm and feeding behavior",
+      "priority": false,
+      "summary": "Liu et al. linked a gene involved in odor perception to tobacco cutworm larvae’s host-seeking behavior. In laboratory tests, larvae with reduced activity of that gene fed less on soybean leaves. The study did not evaluate field control.",
+      "journal": "Pest Management Science",
+      "stage": "Early View",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1002/ps.71557"
     },
     {
       "title": "Soybean pest surveillance in western Bahia",
