@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 21, 2026, 5:56 p.m. CST",
-  "coverage": "The December 12–21 review added three verified matches. SDSU Extension released its 2027 pest management guides. Scientific Reports posted an accepted wheat leaf rust study, and Agrosystems, Geosciences & Environment listed a December 12 corn weed-monitoring study for which the entry is based on the title. No publication-stage upgrades or link corrections were verified. Coverage was partial across all 11 core journals, three supplemental journals, and six designated institutional publishers. Core checks used Oxford advance or latest listings and regular issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, Wiley journal homepages and regular issues, and indexed APS early and regular listings plus PubMed. Direct APS listings and RSS, core Wiley Early View and RSS, Oxford RSS and the separate Journal of Insect Science advance listing, and exact-journal Crossref queries were unavailable. Supplemental checks used Pest Management Science Early View and its regular issue, the Crop Protection homepage and Articles in Press plus indexed records, and indexed Phytopathology listings and PubMed. Direct Phytopathology listings, Crop Protection regular issue tables of contents, and supplemental RSS were unavailable. Institutional checks used direct listings from Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension, and USDA ARS. Texas A&M AgriLife Field Crop IPM and Texas Row Crops were checked through public search. Additional peer-reviewed, Extension, research network, and agency sources were searched. Exact first-online dates remain unverified for the Dickinson soybean seedling disease report, Ohio Corn Performance Test, Crop Protection cotton and soybean nematode studies, and Entre Ríos corn leafhopper scouting bulletin.",
+  "checked": "December 21, 2026, 7:55 p.m. CST",
+  "coverage": "The December 12–21 review added one peer-reviewed study, a December 20 laboratory evaluation of an experimental fungicide against the wheat Fusarium head blight pathogen. No new institutional entries, publication-stage upgrades, or link corrections were verified. Coverage was partial across 11 core journals, three supplemental journals, and six designated institutional publishers. Core checks used Oxford advance or latest listings and regular issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley journal homepages and regular issues, and indexed APS First Look, Just Published and issue results plus PubMed. Direct APS listings and RSS, core Wiley Early View and RSS, Oxford RSS and the separate Journal of Insect Science advance listing, and exact-journal Crossref queries were unavailable. Supplemental checks used Pest Management Science Early View and its regular issue, indexed Crop Protection homepage and Articles in Press results, and indexed Phytopathology listings and PubMed. Direct Crop Protection and Phytopathology listings and supplemental RSS were unavailable. Institutional checks used direct listings from Crop Protection Network, Nebraska Extension, Minnesota Extension, and USDA ARS. Iowa State Extension and Texas A&M AgriLife Field Crop IPM and Texas Row Crops were checked by public search after direct listings were unavailable. The primary Consórcio Antiferrugem dashboard remained unavailable. Exact first-online dates are still unverified for the Crop Protection soybean nematode, cotton nematode and soybean looper studies, the Dickinson soybean seedling disease report, the Ohio Corn Performance Test, and the Entre Ríos corn leafhopper scouting bulletin.",
   "articles": [
     {
       "title": "How common ragweed affects corn germination and early growth",
@@ -104,6 +104,20 @@
       "stage": "Early View",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1002/ps.71606"
+    },
+    {
+      "title": "Experimental fungicide tested against the wheat Fusarium head blight pathogen",
+      "date": "2026-12-20",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Fusarium head blight and experimental fungicides",
+      "priority": true,
+      "summary": "Jing et al. tested an experimental fungicide against the fungus that causes Fusarium head blight. It reduced disease symptoms more than fluxapyroxad in wheat seedling assays under the study conditions. Field performance remains unverified.",
+      "journal": "Molecules",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.mdpi.com/1420-3049/31/24/4697"
     },
     {
       "title": "Penn State tests fungicides for Gibberella ear rot in corn",
