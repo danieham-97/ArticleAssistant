@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 22, 2026, 4:55 p.m. CST",
-  "coverage": "The December 13–22 review added one peer-reviewed review article beyond the named journals. Wiley confirmed its first-online date. Its entry uses the publisher listing because the article-level link could not be verified. No institutional additions, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Direct coverage included Oxford current issues and available Advance Articles or Latest Articles, both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes, and both core Wiley current issues. The three core APS journals used indexed publisher listings and PubMed searches. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted public RSS paths were unavailable. All three supplemental journals were checked. Crop Protection’s journal page and first Articles in Press page were accessible. Indexed results supplemented the issue and early coverage. Pest Management Science provided Early View and its current issue. Phytopathology relied on indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS provided direct listings. Minnesota Crop News and both Texas A&M AgriLife paths used indexed results. Additional checks included ARVALIS, AHDB, and INTA. A primary barley head blight record and an article-level link for the cleavers study remain unverified.",
+  "checked": "December 22, 2026, 5:57 p.m. CST",
+  "coverage": "The December 13–22 review added two journal entries after newer versions became available, one from a supplemental journal and one from outside the named list. Phytopathology was indexed as online ahead of print on December 17, and in silico Plants released its typeset article on December 22. Both entries retain their earlier first-online dates. No new institutional matches or changes to existing article links or stages were verified. All 11 core journals were checked. Oxford current issues and available Advance Articles or Latest Articles, both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes, and both core Wiley current issues were accessible. The three core APS journals used indexed publisher and PubMed results. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted RSS paths were unavailable. All three supplemental journals were checked. Pest Management Science provided Early View and its current issue. Crop Protection’s issue index and second Articles in Press page were accessible, with indexed results supplementing gaps in the first early page and journal landing page. Phytopathology used indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS provided direct listings. Minnesota Crop News and Texas A&M AgriLife used indexed results. Additional checks included the Illinois Soybean Association, IPPC, ARVALIS, AHDB, and INTA. The dated Illinois soybean report posts repeated results available in the earlier annual research review. The primary barley head blight record and article-level links for the cleavers and soybean Rhizoctonia studies remain unverified.",
   "articles": [
     {
       "title": "Cell-wall damage signals and disease resistance in soybean and wheat",
@@ -1822,6 +1822,21 @@
       "url": "https://fieldcropnews.com/2026/12/2026-corn-seasonal-summary/"
     },
     {
+      "title": "How cereal traits affect weed suppression in intercrops",
+      "date": "2026-12-10",
+      "crops": [
+        "wheat",
+        "barley"
+      ],
+      "topic": "Weed suppression and cereal–legume intercropping",
+      "priority": false,
+      "summary": "In four field experiments, Kottelenberg et al. found that barley produced more tillers in intercrops, while wheat showed no increase. Simulations suggested that intermediate tiller counts gave the strongest weed suppression and highest crop productivity. Oxford first posted the accepted manuscript on December 10 and released the typeset article on December 22.",
+      "journal": "in silico Plants",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1093/insilicoplants/diag033"
+    },
+    {
       "title": "Italian ryegrass herbicide susceptibility in North Carolina",
       "date": "2026-12-09",
       "crops": [
@@ -2004,6 +2019,20 @@
       "stage": "Extension update",
       "linkText": "Read the update",
       "url": "https://crops.extension.iastate.edu/post/statewide-evaluation-foliar-fungicides-soybeans-2026-iowa"
+    },
+    {
+      "title": "Thirty years of field trials inform a cotton seed treatment model",
+      "date": "2026-09-09",
+      "crops": [
+        "cotton"
+      ],
+      "topic": "Seedling disease and fungicide seed treatments",
+      "priority": false,
+      "summary": "Noel et al. analyzed 409 field trials. Treatments targeting both fungi and oomycetes improved modeled cotton emergence, with results varying by field conditions. The paper appeared in APS First Look on September 9, and PubMed records its ahead-of-print release on December 17.",
+      "journal": "Phytopathology",
+      "stage": "Online ahead of print",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1094/PHYTO-04-26-0137-R"
     }
   ],
   "sources": [
