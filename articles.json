@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 22, 2026, 9:56 a.m. CST",
-  "coverage": "The December 13–22 review added one peer-reviewed wheat weed-management study on cotton batting cudweed germination. Frontiers lists December 18 as the publication date. The earlier accepted listing did not show a posting date. No new institutional items, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Direct coverage included Oxford current issues and available Advance or Latest Articles, Cambridge Accepted Manuscripts, FirstView and latest volumes, and both core Wiley current issues. The three APS core journals relied on indexed early and regular publisher listings and PubMed. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing and attempted RSS feeds were unavailable. All three supplemental journals were checked. Crop Protection relied on indexed Articles in Press and regular issue results. Pest Management Science provided Early View and its current issue. Phytopathology relied on indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension and USDA ARS provided direct listings. Minnesota Crop News and Texas A&M AgriLife Field Crop IPM and Texas Row Crops relied on indexed pages. The Consórcio Antiferrugem dashboard remained unavailable. Exact first-online dates remain unverified for several Crop Protection studies, the Dickinson soybean seedling disease report, the Ohio Corn Performance Test, and the Entre Ríos corn leafhopper bulletin.",
+  "checked": "December 22, 2026, 10:55 a.m. CST",
+  "coverage": "The December 13–22 review added one core-journal advance article on wheat stem sawfly in Kernza and winter wheat. No institutional additions, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Direct coverage included Oxford current issues and available advance or latest listings, both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes, and both core Wiley current issues. The three core APS journals relied on indexed early and regular publisher listings and PubMed. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted public RSS feeds were unavailable. All three supplemental journals were checked. Crop Protection relied on indexed Articles in Press and regular issue results. Pest Management Science provided Early View and its current issue. Phytopathology relied on indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, the Minnesota Crop News December archive, and USDA ARS provided direct listings. Texas A&M AgriLife Field Crop IPM and Texas Row Crops relied on indexed pages. The Consórcio Antiferrugem dashboard remained unavailable. Exact first-online dates remain unverified for several Crop Protection studies, the Dickinson soybean seedling disease report, the Ohio Corn Performance Test, and the Entre Ríos corn leafhopper bulletin.",
   "articles": [
     {
       "title": "Cell-wall damage signals and disease resistance in soybean and wheat",
@@ -73,6 +73,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.2042408/abstract"
+    },
+    {
+      "title": "Wheat stem sawfly infestation in Kernza and winter wheat",
+      "date": "2026-12-22",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Wheat stem sawfly and conservation biological control",
+      "priority": false,
+      "summary": "In a three-year study, Rand et al. found that wheat stem sawfly infestation was 4 to 14 times as high in the winter wheat variety as in the two Kernza varieties. By the final year, rates of sawfly parasitism were similar in both crops.",
+      "journal": "Journal of Economic Entomology",
+      "stage": "Advance article",
+      "linkText": "Read the article",
+      "url": "https://academic.oup.com/jee/advance-article-abstract/doi/10.1093/jee/toag369/9272225"
     },
     {
       "title": "How common ragweed affects corn germination and early growth",
