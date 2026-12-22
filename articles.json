@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 22, 2026, 7:58 a.m. CST",
-  "coverage": "The December 13–22 review added one peer-reviewed wheat leaf-blight biocontrol study and one Arkansas Extension update on soybean variety tolerance to metribuzin. Frontiers lists December 22 as the publication date. The earlier accepted listing did not show its first posting date. No upgrades or link corrections to existing entries were verified. All 11 core journals were checked. Direct coverage included Oxford current issues and available Advance or Latest Articles, Cambridge Accepted Manuscripts, FirstView and latest volumes, and both core Wiley current issues. The APS core journals relied on indexed early and regular publisher listings and PubMed. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and the RSS paths attempted were unavailable. All three supplemental journals were checked. Crop Protection provided a direct regular issue and indexed Articles in Press coverage. Pest Management Science provided Early View and its current issue. Phytopathology relied on indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Nebraska Extension, Minnesota Crop News’s December archive, and USDA ARS provided direct listings. Iowa State Extension, Texas A&M AgriLife Field Crop IPM and Texas Row Crops relied on public search. The Consórcio Antiferrugem dashboard remained unavailable. Exact first-online dates remain unverified for several Crop Protection studies, the Dickinson soybean seedling disease report, the Ohio Corn Performance Test, and the Entre Ríos corn leafhopper bulletin.",
+  "checked": "December 22, 2026, 8:56 a.m. CST",
+  "coverage": "The December 13–22 review added one peer-reviewed soybean root rot study on biochar and biological control. The December 16 Plant Disease study on soybean cyst nematode and Fusarium was already listed, and PubMed still records it as online ahead of print. No new institutional items, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Direct coverage included Oxford current issues and available Advance or Latest Articles, Cambridge Accepted Manuscripts, FirstView and latest volumes, and both core Wiley current issues. The three APS core journals relied on indexed early and regular publisher listings and PubMed. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted RSS feeds were unavailable. All three supplemental journals were checked. Crop Protection provided its issue index, with indexed early and regular article listings as fallbacks. Pest Management Science provided Early View and its current issue. Phytopathology relied on indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Nebraska Extension, the Minnesota Crop News December archive, Texas A&M AgriLife Field Crop IPM, and USDA ARS provided direct pages. Iowa State Extension and Texas Row Crops relied on indexed pages. The Consórcio Antiferrugem dashboard remained unavailable. Exact first-online dates remain unverified for several Crop Protection studies, the Dickinson soybean seedling disease report, the Ohio Corn Performance Test, and the Entre Ríos corn leafhopper bulletin.",
   "articles": [
     {
       "title": "Cell-wall damage signals and disease resistance in soybean and wheat",
@@ -211,6 +211,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1093/amt/tsag125"
+    },
+    {
+      "title": "Biochar and a bacterial treatment for soybean Fusarium root rot",
+      "date": "2026-12-21",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Soybean root rot and biological control",
+      "priority": false,
+      "summary": "In pot experiments, Du et al. found that combining biochar with a beneficial bacterium lowered the soybean root rot disease index from about 64 to 24 compared with the diseased control. Field effectiveness remains unverified.",
+      "journal": "Plants",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.mdpi.com/2223-7747/15/24/4064"
     },
     {
       "title": "Experimental fungicide candidates for wheat take-all",
