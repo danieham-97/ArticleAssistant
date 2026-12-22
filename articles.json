@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 22, 2026, 5:57 a.m. CST",
-  "coverage": "The December 13–22 review added one peer-reviewed wheat mycotoxin study. No new institutional updates, publication-stage upgrades to existing entries, or link corrections were verified. The Illinois Soybean Association’s December stand-alone pages for soybean stem pests and cover crops and soybean cyst nematode repeated findings from its earlier research review. All 11 core journals were checked. Oxford regular issues and available Advance or Latest Articles listings, both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes, and both Wiley current issues were available directly. The three core APS journals relied on indexed publisher listings and PubMed. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and public RSS checks were unavailable. All three supplemental journals were checked. Crop Protection provided Articles in Press and available regular listings. Pest Management Science provided Early View and its current issue. Phytopathology relied on indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Nebraska Extension, Minnesota Extension and USDA ARS provided direct listings. Iowa State Extension and Texas A&M AgriLife Field Crop IPM and Texas Row Crops relied on public search. The Consórcio Antiferrugem dashboard remained unavailable. Exact first-online dates remain unverified for several Crop Protection studies, the Dickinson soybean seedling disease report, the Ohio Corn Performance Test, and the Entre Ríos corn leafhopper bulletin.",
+  "checked": "December 22, 2026, 6:56 a.m. CST",
+  "coverage": "The December 13–22 review added one peer-reviewed Missouri field trial on corn leafhopper control. Oxford’s indexed article record confirmed the December 21 publication date and DOI. Direct article retrieval was unavailable. No new institutional updates, publication-stage upgrades to existing entries, or link corrections were verified. All 11 core journals were checked. Direct coverage included Oxford current issues and available Advance or Latest Articles listings, both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes, and the two core Wiley current issues. The three APS core journals relied on indexed early and regular publisher listings and PubMed. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and the public RSS paths attempted were unavailable. All three supplemental journals were checked. Crop Protection provided a direct regular issue and indexed or limited Articles in Press results. Pest Management Science provided Early View and its current issue. Phytopathology relied on indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Nebraska Extension, the Minnesota Crop News December archive, the Texas Row Crops homepage, and USDA ARS provided direct pages. Iowa State Extension and Texas A&M AgriLife Field Crop IPM relied on indexed pages. The Consórcio Antiferrugem dashboard remained unavailable. Exact first-online dates remain unverified for several Crop Protection studies, the Dickinson soybean seedling disease report, the Ohio Corn Performance Test, and the Entre Ríos corn leafhopper bulletin.",
   "articles": [
     {
       "title": "Cell-wall damage signals and disease resistance in soybean and wheat",
@@ -183,6 +183,20 @@
       "stage": "Agency report",
       "linkText": "Read the update",
       "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=9431&cod_modulo=310&link=S&numeroAto=00000488&orgao=DC%2FANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2026"
+    },
+    {
+      "title": "Single versus sequential insecticide applications for corn leafhopper",
+      "date": "2026-12-21",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Corn leafhopper and insecticide timing",
+      "priority": false,
+      "summary": "In a field trial in Columbia, Missouri, Friedrich et al. found that two flupyradifurone applications reduced corn leafhopper counts more than a single application one week after the second spray. Counts did not differ significantly among treatments the following week.",
+      "journal": "Arthropod Management Tests",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1093/amt/tsag125"
     },
     {
       "title": "Experimental fungicide candidates for wheat take-all",
