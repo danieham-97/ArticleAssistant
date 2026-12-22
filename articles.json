@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 22, 2026, 6:56 a.m. CST",
-  "coverage": "The December 13–22 review added one peer-reviewed Missouri field trial on corn leafhopper control. Oxford’s indexed article record confirmed the December 21 publication date and DOI. Direct article retrieval was unavailable. No new institutional updates, publication-stage upgrades to existing entries, or link corrections were verified. All 11 core journals were checked. Direct coverage included Oxford current issues and available Advance or Latest Articles listings, both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes, and the two core Wiley current issues. The three APS core journals relied on indexed early and regular publisher listings and PubMed. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and the public RSS paths attempted were unavailable. All three supplemental journals were checked. Crop Protection provided a direct regular issue and indexed or limited Articles in Press results. Pest Management Science provided Early View and its current issue. Phytopathology relied on indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Nebraska Extension, the Minnesota Crop News December archive, the Texas Row Crops homepage, and USDA ARS provided direct pages. Iowa State Extension and Texas A&M AgriLife Field Crop IPM relied on indexed pages. The Consórcio Antiferrugem dashboard remained unavailable. Exact first-online dates remain unverified for several Crop Protection studies, the Dickinson soybean seedling disease report, the Ohio Corn Performance Test, and the Entre Ríos corn leafhopper bulletin.",
+  "checked": "December 22, 2026, 7:58 a.m. CST",
+  "coverage": "The December 13–22 review added one peer-reviewed wheat leaf-blight biocontrol study and one Arkansas Extension update on soybean variety tolerance to metribuzin. Frontiers lists December 22 as the publication date. The earlier accepted listing did not show its first posting date. No upgrades or link corrections to existing entries were verified. All 11 core journals were checked. Direct coverage included Oxford current issues and available Advance or Latest Articles, Cambridge Accepted Manuscripts, FirstView and latest volumes, and both core Wiley current issues. The APS core journals relied on indexed early and regular publisher listings and PubMed. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and the RSS paths attempted were unavailable. All three supplemental journals were checked. Crop Protection provided a direct regular issue and indexed Articles in Press coverage. Pest Management Science provided Early View and its current issue. Phytopathology relied on indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Nebraska Extension, Minnesota Crop News’s December archive, and USDA ARS provided direct listings. Iowa State Extension, Texas A&M AgriLife Field Crop IPM and Texas Row Crops relied on public search. The Consórcio Antiferrugem dashboard remained unavailable. Exact first-online dates remain unverified for several Crop Protection studies, the Dickinson soybean seedling disease report, the Ohio Corn Performance Test, and the Entre Ríos corn leafhopper bulletin.",
   "articles": [
     {
       "title": "Cell-wall damage signals and disease resistance in soybean and wheat",
@@ -59,6 +59,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.2039687/full"
+    },
+    {
+      "title": "A bacterial candidate for wheat leaf-blight control",
+      "date": "2026-12-22",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Wheat leaf blight and biological control",
+      "priority": true,
+      "summary": "Kumari et al. screened 65 bacterial isolates against the fungus that causes wheat leaf blight. The leading isolate reduced fungal growth by about 83% in a laboratory assay. The pot experiment measured wheat defense responses, and disease suppression in the field remains unverified.",
+      "journal": "Frontiers in Microbiology",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.2042408/abstract"
     },
     {
       "title": "How common ragweed affects corn germination and early growth",
@@ -352,6 +366,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1371/journal.pone.0364606"
+    },
+    {
+      "title": "2026 Arkansas soybean variety ratings for metribuzin injury",
+      "date": "2026-12-18",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Metribuzin and soybean variety tolerance",
+      "priority": false,
+      "summary": "Arkansas Extension screened soybean varieties from its 2026 performance trials in a greenhouse. The report lists varieties by slight, moderate, or severe injury from metribuzin under the test conditions.",
+      "journal": "University of Arkansas System Division of Agriculture Cooperative Extension Service",
+      "stage": "Extension update",
+      "linkText": "Read the update",
+      "url": "https://www.uaex.uada.edu/farm-ranch/crops-commercial-horticulture/soybean/Metribuzin-Tolerance-of-Soybean-Varieties.pdf"
     },
     {
       "title": "Cotton-associated microbes for disease suppression",
