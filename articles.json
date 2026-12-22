@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 22, 2026, 4:56 a.m. CST",
-  "coverage": "The December 13–22 review added one peer-reviewed field study on stripe rust, leaf rust and powdery mildew in winter wheat. December 22 is the verified full-text publication date. The earlier accepted listing did not display a posting date. No new institutional updates, publication-stage upgrades to existing entries, or link corrections were verified. All 11 core journals were checked. Direct coverage included Oxford regular issues and available advance or latest listings, Cambridge Accepted Manuscripts, FirstView and latest volumes, and both core Wiley homepages and current issues. The three core APS journals relied on indexed early and regular listings and PubMed. Direct APS listings and RSS, core Wiley Early View and RSS, Oxford RSS, and a separate Journal of Insect Science advance listing were unavailable. All three supplemental journals were checked. Crop Protection provided Articles in Press and regular issue listings. Pest Management Science provided Early View and its current issue. Phytopathology relied on indexed publisher listings and PubMed. Supplemental RSS and exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Nebraska Extension, Minnesota Extension and USDA ARS provided direct listings. Iowa State Extension, Texas A&M AgriLife Field Crop IPM and Texas Row Crops relied on public search or indexed listings. The primary Consórcio Antiferrugem dashboard remained unavailable. Exact first-online dates remain unverified for several Crop Protection studies, the Dickinson soybean seedling disease report, the Ohio Corn Performance Test, and the Entre Ríos corn leafhopper bulletin.",
+  "checked": "December 22, 2026, 5:57 a.m. CST",
+  "coverage": "The December 13–22 review added one peer-reviewed wheat mycotoxin study. No new institutional updates, publication-stage upgrades to existing entries, or link corrections were verified. The Illinois Soybean Association’s December stand-alone pages for soybean stem pests and cover crops and soybean cyst nematode repeated findings from its earlier research review. All 11 core journals were checked. Oxford regular issues and available Advance or Latest Articles listings, both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes, and both Wiley current issues were available directly. The three core APS journals relied on indexed publisher listings and PubMed. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and public RSS checks were unavailable. All three supplemental journals were checked. Crop Protection provided Articles in Press and available regular listings. Pest Management Science provided Early View and its current issue. Phytopathology relied on indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Nebraska Extension, Minnesota Extension and USDA ARS provided direct listings. Iowa State Extension and Texas A&M AgriLife Field Crop IPM and Texas Row Crops relied on public search. The Consórcio Antiferrugem dashboard remained unavailable. Exact first-online dates remain unverified for several Crop Protection studies, the Dickinson soybean seedling disease report, the Ohio Corn Performance Test, and the Entre Ríos corn leafhopper bulletin.",
   "articles": [
     {
       "title": "Cell-wall damage signals and disease resistance in soybean and wheat",
@@ -45,6 +45,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1951298/pdf#page=1"
+    },
+    {
+      "title": "Laboratory reduction of deoxynivalenol in simulated wheat storage",
+      "date": "2026-12-22",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Deoxynivalenol (DON) and mycotoxin mitigation",
+      "priority": true,
+      "summary": "A laboratory study in Frontiers in Microbiology reported a 65% reduction in deoxynivalenol (DON) in a simulated wheat-flour storage system. The study did not establish safety or efficacy in commercial grain storage.",
+      "journal": "Frontiers in Microbiology",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.2039687/full"
     },
     {
       "title": "How common ragweed affects corn germination and early growth",
