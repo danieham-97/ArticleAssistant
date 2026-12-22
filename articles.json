@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 22, 2026, 1:56 p.m. CST",
-  "coverage": "The December 13–22 review added one peer-reviewed journal article beyond the named sources. Its publisher lists it as an ASAP article. A direct article link or DOI could not be verified. No new institutional reports, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Direct coverage included Oxford current issues and available advance or latest article listings, both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes, and both core Wiley current issues. The three core APS journals relied on indexed publisher listings and PubMed searches. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted RSS feeds were unavailable. All three supplemental journals were checked. Crop Protection’s journal page provided regular issue results, with indexed coverage for Articles in Press. Pest Management Science provided Early View and its current issue. Phytopathology relied on indexed publisher listings and PubMed searches. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS provided direct listings. Minnesota Crop News and the Texas A&M AgriLife Field Crop IPM and Texas Row Crops paths relied on indexed results. Coverage also included institutional sources beyond the listed six. The possible barley head blight report and exact release day of a Western Australian brome grass report remain unverified.",
+  "checked": "December 22, 2026, 2:55 p.m. CST",
+  "coverage": "The December 13–22 review added one peer-reviewed journal article beyond the named sources. No institutional additions, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Direct coverage included Oxford current issues and available Advance Articles or Latest Articles, both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes, and both core Wiley current issues. The three core APS journals relied on indexed publisher listings and PubMed searches. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted public RSS feeds were unavailable. All three supplemental journals were checked. Crop Protection provided a direct issue index and a limited Articles in Press page, supplemented by indexed publisher results. Pest Management Science provided Early View and its current issue. Phytopathology relied on indexed publisher listings and PubMed searches. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS provided direct listings. Minnesota Crop News and the two Texas A&M AgriLife paths relied on indexed listings. Additional institutional sources included NDSU Agriculture, INTA, and AHDB. The Dickinson soybean field report gives a month without an exact release day. The cleavers study still uses the publisher’s ASAP listing while its article-level link remains unverified.",
   "articles": [
     {
       "title": "Cell-wall damage signals and disease resistance in soybean and wheat",
@@ -116,6 +116,20 @@
       "stage": "ASAP article",
       "linkText": "Publisher listing",
       "url": "https://pubs.acs.org/JAFC"
+    },
+    {
+      "title": "Field trials of nematode biocontrol for fall armyworm in corn",
+      "date": "2026-12-22",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Fall armyworm and biological control",
+      "priority": false,
+      "summary": "In two field experiments at one site in Ghana, Adomako et al. found that an insect-parasitic nematode reduced fall armyworm damage in corn. Grain yields were similar to those from the two commercial insecticide treatments tested.",
+      "journal": "Egyptian Journal of Biological Pest Control",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://link.springer.com/article/10.1186/s41938-026-00915-1"
     },
     {
       "title": "How common ragweed affects corn germination and early growth",
