@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 22, 2026, 3:55 a.m. CST",
-  "coverage": "The December 13–22 review added one peer-reviewed study on laboratory activity of a Bt protein against the Monolepta leaf beetle, a corn pest. No new institutional updates, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Direct coverage included Oxford regular issues and available advance or latest listings, Cambridge Accepted Manuscripts, FirstView and latest volumes, both core Wiley current issues, and the Crop, Forage & Turfgrass Management homepage. Agronomy Journal’s homepage and the three core APS journals required public index results. APS checks included indexed early and regular listings and PubMed. Direct APS listings and RSS, core Wiley Early View and RSS, Oxford RSS, and a separate Journal of Insect Science advance listing were unavailable. All three supplemental journals were checked. Pest Management Science provided Early View and its current issue. Crop Protection provided its homepage and regular issues, with partial Articles in Press coverage from an indexed listing and a directly readable pagination page. Phytopathology relied on indexed publisher listings and PubMed. Supplemental RSS and exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Nebraska Extension, Minnesota Extension, Texas A&M AgriLife Field Crop IPM and USDA ARS provided direct listings. Iowa State Extension and Texas Row Crops relied on public search or indexed listings. The primary Consórcio Antiferrugem dashboard was unavailable. Exact first-online dates remain unverified for several Crop Protection studies, the Dickinson soybean seedling disease report, the Ohio Corn Performance Test, and the Entre Ríos corn leafhopper bulletin.",
+  "checked": "December 22, 2026, 4:56 a.m. CST",
+  "coverage": "The December 13–22 review added one peer-reviewed field study on stripe rust, leaf rust and powdery mildew in winter wheat. December 22 is the verified full-text publication date. The earlier accepted listing did not display a posting date. No new institutional updates, publication-stage upgrades to existing entries, or link corrections were verified. All 11 core journals were checked. Direct coverage included Oxford regular issues and available advance or latest listings, Cambridge Accepted Manuscripts, FirstView and latest volumes, and both core Wiley homepages and current issues. The three core APS journals relied on indexed early and regular listings and PubMed. Direct APS listings and RSS, core Wiley Early View and RSS, Oxford RSS, and a separate Journal of Insect Science advance listing were unavailable. All three supplemental journals were checked. Crop Protection provided Articles in Press and regular issue listings. Pest Management Science provided Early View and its current issue. Phytopathology relied on indexed publisher listings and PubMed. Supplemental RSS and exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Nebraska Extension, Minnesota Extension and USDA ARS provided direct listings. Iowa State Extension, Texas A&M AgriLife Field Crop IPM and Texas Row Crops relied on public search or indexed listings. The primary Consórcio Antiferrugem dashboard remained unavailable. Exact first-online dates remain unverified for several Crop Protection studies, the Dickinson soybean seedling disease report, the Ohio Corn Performance Test, and the Entre Ríos corn leafhopper bulletin.",
   "articles": [
     {
       "title": "Cell-wall damage signals and disease resistance in soybean and wheat",
@@ -31,6 +31,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.nature.com/articles/s41467-026-81372-0"
+    },
+    {
+      "title": "Ten-season assessment of stripe rust, leaf rust, and powdery mildew in winter wheat",
+      "date": "2026-12-22",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Stripe rust, leaf rust, and powdery mildew",
+      "priority": true,
+      "summary": "Jevtić and Župunski tracked three foliar diseases in 395 winter wheat genotypes over ten growing seasons in Serbia. They identified five patterns of disease response, including a group that consistently showed low disease across all three.",
+      "journal": "Frontiers in Plant Science",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1951298/pdf#page=1"
     },
     {
       "title": "How common ragweed affects corn germination and early growth",
