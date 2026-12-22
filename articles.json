@@ -1,8 +1,23 @@
 {
   "mode": "public",
-  "checked": "December 21, 2026, 8:57 p.m. CST",
-  "coverage": "The December 12–21 review added one public-agency update on changes to pesticide residue limits and preharvest intervals in Brazil. No new peer-reviewed studies, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked, with partial direct coverage. Oxford provided advance or latest listings and regular issues. Cambridge provided Accepted Manuscripts, FirstView, and latest volumes. Both core Wiley journals provided journal homepages and current issues, with Early View and RSS unavailable. The three core APS journals required indexed First Look, Just Published, and regular listing results plus PubMed because direct listings and RSS were unavailable. Oxford RSS and the separate Journal of Insect Science advance listing were unavailable. All three supplemental journals were checked. Crop Protection provided Articles in Press and regular issues, Pest Management Science provided Early View and its current issue, and Phytopathology required indexed publisher results and PubMed. Supplemental RSS and the exact-journal Crossref queries were unavailable. All six designated institutional sources were checked using direct listings from Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension, the Texas Row Crops current-news index, and USDA ARS. Texas A&M AgriLife Field Crop IPM required public search. The Consórcio Antiferrugem dashboard remained unavailable. First-online dates remain unverified for several Crop Protection studies, the Dickinson soybean seedling disease report, the Ohio Corn Performance Test, and the Entre Ríos corn leafhopper bulletin.",
+  "checked": "December 21, 2026, 9:56 p.m. CST",
+  "coverage": "The December 12–21 Central-time review added one peer-reviewed study on soybean and wheat disease resistance, already live with a December 22 publisher date, and one Brazilian public-agency update on crop-specific pesticide uses and residue limits. No publication-stage upgrades or link corrections were verified. All 11 core journals were checked, with partial direct coverage. Oxford advance or latest listings and regular issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, and both core Wiley homepages and current issues were available. The three APS journals relied on indexed First Look, Just Published and journal or issue results plus PubMed. Direct APS listings and RSS, core Wiley Early View and RSS, Oxford RSS, and a separate Journal of Insect Science advance listing were unavailable. All three supplemental journals were checked. Crop Protection Articles in Press and regular issue listings and Pest Management Science Early View and its current issue were available. Phytopathology relied on indexed listings and PubMed. Supplemental RSS and the exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Nebraska Extension, Minnesota Extension, and USDA ARS provided direct listings. Iowa State Extension and Texas A&M AgriLife Field Crop IPM and Texas Row Crops required public search or indexed listings. The primary Consórcio Antiferrugem dashboard was unavailable. Exact first-online dates remain unverified for several Crop Protection studies, the Dickinson soybean seedling disease report, the Ohio Corn Performance Test, and the Entre Ríos corn leafhopper bulletin.",
   "articles": [
+    {
+      "title": "Cell-wall damage signals and disease resistance in soybean and wheat",
+      "date": "2026-12-22",
+      "crops": [
+        "soybean",
+        "wheat"
+      ],
+      "topic": "Plant immune signaling and disease resistance",
+      "priority": false,
+      "summary": "A Cell Research study found that related immune receptors in soybean and wheat help the plants respond to fragments released from damaged cell walls. The receptors contributed to resistance in tests with fungal and oomycete pathogens.",
+      "journal": "Cell Research",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.nature.com/articles/s41422-026-01325-6"
+    },
     {
       "title": "How common ragweed affects corn germination and early growth",
       "date": "2026-12-21",
@@ -108,6 +123,24 @@
       "stage": "Agency report",
       "linkText": "Read the update",
       "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=8542&cod_modulo=310&link=S&numeroAto=00000486&orgao=DC%2FANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2026"
+    },
+    {
+      "title": "Brazil’s Anvisa rule 488 revises crop-specific pesticide uses and residue limits",
+      "date": "2026-12-21",
+      "crops": [
+        "barley",
+        "corn",
+        "cotton",
+        "soybean",
+        "wheat"
+      ],
+      "topic": "Pesticide use and residue limits under Anvisa rule 488",
+      "priority": false,
+      "summary": "Brazil’s Anvisa published Normative Instruction 488, revising crop-specific pesticide listings. The rule changes some residue limits for corn, cotton, and soybean, and adds or revises authorized uses and preharvest intervals for selected products in barley and wheat.",
+      "journal": "Agência Nacional de Vigilância Sanitária (Anvisa)",
+      "stage": "Agency report",
+      "linkText": "Read the update",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=9431&cod_modulo=310&link=S&numeroAto=00000488&orgao=DC%2FANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2026"
     },
     {
       "title": "Experimental fungicide candidates for wheat take-all",
