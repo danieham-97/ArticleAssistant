@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 21, 2026, 7:55 p.m. CST",
-  "coverage": "The December 12–21 review added one peer-reviewed study, a December 20 laboratory evaluation of an experimental fungicide against the wheat Fusarium head blight pathogen. No new institutional entries, publication-stage upgrades, or link corrections were verified. Coverage was partial across 11 core journals, three supplemental journals, and six designated institutional publishers. Core checks used Oxford advance or latest listings and regular issues, Cambridge Accepted Manuscripts, FirstView and latest volumes, both Wiley journal homepages and regular issues, and indexed APS First Look, Just Published and issue results plus PubMed. Direct APS listings and RSS, core Wiley Early View and RSS, Oxford RSS and the separate Journal of Insect Science advance listing, and exact-journal Crossref queries were unavailable. Supplemental checks used Pest Management Science Early View and its regular issue, indexed Crop Protection homepage and Articles in Press results, and indexed Phytopathology listings and PubMed. Direct Crop Protection and Phytopathology listings and supplemental RSS were unavailable. Institutional checks used direct listings from Crop Protection Network, Nebraska Extension, Minnesota Extension, and USDA ARS. Iowa State Extension and Texas A&M AgriLife Field Crop IPM and Texas Row Crops were checked by public search after direct listings were unavailable. The primary Consórcio Antiferrugem dashboard remained unavailable. Exact first-online dates are still unverified for the Crop Protection soybean nematode, cotton nematode and soybean looper studies, the Dickinson soybean seedling disease report, the Ohio Corn Performance Test, and the Entre Ríos corn leafhopper scouting bulletin.",
+  "checked": "December 21, 2026, 8:57 p.m. CST",
+  "coverage": "The December 12–21 review added one public-agency update on changes to pesticide residue limits and preharvest intervals in Brazil. No new peer-reviewed studies, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked, with partial direct coverage. Oxford provided advance or latest listings and regular issues. Cambridge provided Accepted Manuscripts, FirstView, and latest volumes. Both core Wiley journals provided journal homepages and current issues, with Early View and RSS unavailable. The three core APS journals required indexed First Look, Just Published, and regular listing results plus PubMed because direct listings and RSS were unavailable. Oxford RSS and the separate Journal of Insect Science advance listing were unavailable. All three supplemental journals were checked. Crop Protection provided Articles in Press and regular issues, Pest Management Science provided Early View and its current issue, and Phytopathology required indexed publisher results and PubMed. Supplemental RSS and the exact-journal Crossref queries were unavailable. All six designated institutional sources were checked using direct listings from Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension, the Texas Row Crops current-news index, and USDA ARS. Texas A&M AgriLife Field Crop IPM required public search. The Consórcio Antiferrugem dashboard remained unavailable. First-online dates remain unverified for several Crop Protection studies, the Dickinson soybean seedling disease report, the Ohio Corn Performance Test, and the Entre Ríos corn leafhopper bulletin.",
   "articles": [
     {
       "title": "How common ragweed affects corn germination and early growth",
@@ -90,6 +90,24 @@
       "stage": "Accepted manuscript",
       "linkText": "Read the article",
       "url": "https://www.nature.com/articles/s41598-026-84806-3"
+    },
+    {
+      "title": "Brazil revises pesticide residue limits and preharvest intervals",
+      "date": "2026-12-21",
+      "crops": [
+        "barley",
+        "corn",
+        "cotton",
+        "soybean",
+        "wheat"
+      ],
+      "topic": "Pesticide residue limits and preharvest intervals",
+      "priority": false,
+      "summary": "Brazil’s Anvisa revised the official listings for 25 pesticide active ingredients. The rule changes preharvest intervals for certain uses in barley, corn, cotton, soybean, and wheat and revises selected residue limits in cotton, soybean, and wheat.",
+      "journal": "Agência Nacional de Vigilância Sanitária (Anvisa)",
+      "stage": "Agency report",
+      "linkText": "Read the update",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=8542&cod_modulo=310&link=S&numeroAto=00000486&orgao=DC%2FANVISA%2FMS&seqAto=000&tipo=INM&valorAno=2026"
     },
     {
       "title": "Experimental fungicide candidates for wheat take-all",
