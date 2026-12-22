@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 21, 2026, 10:56 p.m. CST",
-  "coverage": "The December 12–21 Central-time review added one peer-reviewed study first published December 15 on tobacco cutworm feeding on soybean. No new institutional updates, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked, with partial direct coverage. Oxford provided advance or latest listings and regular issues, Cambridge provided Accepted Manuscripts, FirstView, and latest volumes, and both core Wiley journals provided homepages and current issues. The three core APS journals relied on indexed First Look, Just Published, and current-issue results and PubMed searches. Direct APS listings and RSS, core Wiley Early View and RSS, Oxford RSS, and a separate Journal of Insect Science advance listing were unavailable. All three supplemental journals were checked. Crop Protection provided Articles in Press and regular issue listings, Pest Management Science provided Early View and its current issue, and Phytopathology relied on indexed publisher listings and PubMed. Supplemental RSS and exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Nebraska Extension, Minnesota Extension, and USDA ARS provided direct listings. Iowa State Extension, Texas A&M AgriLife Field Crop IPM, and Texas Row Crops relied on indexed listings or public search. The primary Consórcio Antiferrugem dashboard remained unavailable. First-online dates remain unverified for several Crop Protection studies, the Dickinson soybean seedling disease report, the Ohio Corn Performance Test, and the Entre Ríos corn leafhopper bulletin.",
+  "checked": "December 21, 2026, 11:56 p.m. CST",
+  "coverage": "The December 12–21 Central-time review added one December 17 Extension update with local corn leafhopper and stunt observations from Rio Grande do Sul, Brazil. No new journal articles, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked, with partial direct coverage. Oxford provided advance or latest listings and regular issues, Cambridge provided Accepted Manuscripts, FirstView and latest volumes, and both core Wiley journals provided homepages and current issues. The three core APS journals relied on indexed First Look, Just Published and issue listings plus PubMed searches. Direct APS listings and RSS, core Wiley Early View and RSS, Oxford RSS, and a separate Journal of Insect Science advance listing were unavailable. All three supplemental journals were checked. Crop Protection provided Articles in Press and an issue index and Pest Management Science provided Early View and its current issue. Phytopathology relied on indexed publisher listings and PubMed. Supplemental RSS and the exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Nebraska Extension, Minnesota Extension and USDA ARS provided direct listings. Iowa State Extension, Texas A&M AgriLife Field Crop IPM and Texas Row Crops relied on public search or indexed listings. The primary Consórcio Antiferrugem dashboard was unavailable. First-online dates remain unverified for several Crop Protection studies, the Dickinson soybean seedling disease report, the Ohio Corn Performance Test, and the Entre Ríos corn leafhopper bulletin.",
   "articles": [
     {
       "title": "Cell-wall damage signals and disease resistance in soybean and wheat",
@@ -756,6 +756,20 @@
       "stage": "Extension update",
       "linkText": "Read the update",
       "url": "https://arkansascrops.uada.edu/posts/disease/stem-canker-2026.aspx"
+    },
+    {
+      "title": "Corn leafhopper scouting in Ijuí, Rio Grande do Sul",
+      "date": "2026-12-17",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Corn leafhopper and stunt symptoms in Rio Grande do Sul",
+      "priority": false,
+      "summary": "Emater/RS-Ascar reported that corn leafhopper incidence had increased around Ijuí, Brazil. Symptoms of corn stunt and fine streak remained low in the fields covered by the regional update.",
+      "journal": "Emater/RS-Ascar via the Rio Grande do Sul Secretariat of Agriculture",
+      "stage": "Extension update",
+      "linkText": "Read the update",
+      "url": "https://www.agricultura.rs.gov.br/plantio-de-milho-no-rio-grande-do-sul-se"
     },
     {
       "title": "Brown stink bug and weed scouting in Mato Grosso do Sul soybeans",
