@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 23, 2026, 12:56 p.m. CST",
-  "coverage": "The December 13–23 review verified two weed management articles from a peer-reviewed journal outside the named list. No new articles from the designated journals, institutional updates, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and available Advance or Latest Articles. Cambridge supplied Accepted Manuscripts, FirstView and latest volumes for both journals. Both core Wiley journals supplied current issues. APS coverage used indexed First Look, Just Published and regular listings where available, with PubMed for individual records. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and an indexed regular issue listing. Crop Protection supplied Articles in Press, a regular volume and an indexed issue list. Phytopathology used indexed publisher listings and PubMed. Exact-journal Crossref requests were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension and USDA ARS supplied public listings. Minnesota Extension and Texas A&M AgriLife were checked through indexed pages. Broader checks included peer-reviewed journals, Extension and public research sources. Primary records for the barley head blight and wheat stripe mosaic candidates, and article-level links for the cleavers and maize–soybean weed control studies, remain unverified.",
+  "checked": "December 23, 2026, 1:56 p.m. CST",
+  "coverage": "The December 13–23 review added one newly indexed peer-reviewed data report from outside the named journal list. No new entries from the designated journals, institutional updates, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and available Advance or Latest Articles, with an indexed Advance Articles listing for the Journal of Economic Entomology. Cambridge supplied Accepted Manuscripts, FirstView and latest volumes for both journals. Crop, Forage & Turfgrass Management supplied its current issue and Agronomy Journal supplied an indexed current issue. APS coverage used indexed First Look, Just Published and regular listings, with PubMed where available. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and an indexed regular issue list. Crop Protection supplied Articles in Press, a regular volume and an indexed issue list. Phytopathology used indexed publisher listings and PubMed. Exact-journal Crossref requests were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension and USDA ARS supplied public listings. Minnesota Extension and Texas A&M AgriLife were checked through indexed pages. Broader checks covered peer-reviewed journals, Extension and public research sources. Publisher confirmation of the exact WeedServ posting date is pending. Primary records for the barley head blight and wheat stripe mosaic candidates, and article-level links for the cleavers and maize–soybean weed control studies, remain unverified.",
   "articles": [
     {
       "title": "Review of wheat resistance to Russian wheat aphid",
@@ -115,6 +115,22 @@
       "stage": "Accepted manuscript",
       "linkText": "Read the article",
       "url": "https://link.springer.com/article/10.1186/s13007-026-01609-3"
+    },
+    {
+      "title": "WeedServ database for evaluating weeds in wheat, barley, and soybean",
+      "date": "2026-12-23",
+      "crops": [
+        "wheat",
+        "barley",
+        "soybean"
+      ],
+      "topic": "Weed competition and effects on beneficial insects",
+      "priority": false,
+      "summary": "Petit et al. compiled estimates for 834 European arable weed species, including indicators of crop competition and resources for beneficial insects. Their examples include winter wheat field counts and simulated wheat, barley, and soybean surveys. December 23 is the indexed publication date.",
+      "journal": "Frontiers in Agronomy",
+      "stage": "Early version",
+      "linkText": "Read the article",
+      "url": "https://www.frontiersin.org/journals/agronomy/articles/10.3389/fagro.2026.2057685/abstract"
     },
     {
       "title": "Cell-wall damage signals and disease resistance in soybean and wheat",
