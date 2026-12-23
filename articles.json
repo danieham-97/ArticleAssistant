@@ -1,8 +1,22 @@
 {
   "mode": "public",
-  "checked": "December 22, 2026, 10:56 p.m. CST",
-  "coverage": "The December 13–22 review added one research network update from INIA Uruguay on corn leafhopper trap catches and scouting. No new journal articles, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Direct coverage included Oxford current issues and available Advance Articles or Latest Articles, both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes, and both core Wiley current issues. The three core APS journals used indexed publisher listings and PubMed searches. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted RSS feeds were unavailable. All three supplemental journals were checked. Pest Management Science provided Early View and its current issue. Crop Protection provided its journal page and the first Articles in Press page, with indexed results for regular issues and the unavailable second early page. Phytopathology used indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS provided direct listings. Minnesota Crop News and Texas A&M AgriLife used indexed results. Additional checks included INIA Uruguay, Oklahoma State Extension, Polleniz, CottonInfo, and the Foundation for Arable Research. The primary barley head blight record and article-level links for the cleavers and soybean Rhizoctonia entries remain unverified.",
+  "checked": "December 22, 2026, 11:55 p.m. CST",
+  "coverage": "The review overlapped December 13–22 Central time and added one newly available peer-reviewed article from Scientific Reports. The publisher lists December 23 as the first online date. No new institutional updates, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Publisher coverage included Oxford current issues and available Advance Articles or Latest Articles, both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes, and both core Wiley current issues. The three core APS journals used indexed publisher listings and PubMed searches. Direct APS checks, core Wiley Early View, the separate Journal of Insect Science advance listing, and attempted Oxford and Wiley RSS feeds were unavailable. All three supplemental journals were checked. Pest Management Science provided Early View and its current issue. Crop Protection provided its regular issue index and indexed Articles in Press results. Phytopathology used indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS provided publisher listings. Minnesota Crop News and Texas A&M AgriLife used indexed results. Broader searches covered peer-reviewed journals and public Extension and research sources. The primary barley head blight record and article-level links for the cleavers and soybean Rhizoctonia entries remain unverified.",
   "articles": [
+    {
+      "title": "Goldenrod extract deterred feeding by two stored-grain beetles",
+      "date": "2026-12-23",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Stored-grain beetles and botanical feeding deterrents",
+      "priority": false,
+      "summary": "In laboratory choice tests, granary weevils and confused flour beetles consumed less of the wheat wafers treated with Canada goldenrod leaf extract. The findings concern feeding behavior under laboratory conditions.",
+      "journal": "Scientific Reports",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.nature.com/articles/s41598-026-85384-0"
+    },
     {
       "title": "Cell-wall damage signals and disease resistance in soybean and wheat",
       "date": "2026-12-22",
