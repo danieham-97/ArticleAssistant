@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 23, 2026, 7:56 a.m. CST",
-  "coverage": "The December 13–23 review added one peer-reviewed review from Insects on wheat resistance to Russian wheat aphid. No new matches from the designated journals or institutional sources, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and available Advance Articles or Latest Articles. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Agronomy Journal supplied its current issue. Crop, Forage & Turfgrass Management used indexed regular coverage, and the three core APS journals used indexed early and current listings and PubMed where available. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied an Articles in Press listing and indexed regular coverage. Phytopathology used indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension, and USDA ARS supplied public listings. Texas A&M AgriLife used indexed results. The primary barley head blight record remains unverified. Article-level links for the cleavers study and a candidate study on maize–soybean weed control could not be confirmed.",
+  "checked": "December 23, 2026, 9:57 a.m. CST",
+  "coverage": "One newly verified article from a peer-reviewed journal outside the named list in the December 13–23 review. No new institutional updates, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and available Advance or Latest Articles, with the Journal of Economic Entomology advance listing reviewed through the search index. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Both core Wiley journals supplied current issues. The three core APS journals used indexed early or Just Published and regular holdings, with PubMed where available. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied a regular issue index and a search-indexed Articles in Press listing. Phytopathology used indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension and USDA ARS supplied public listings. Minnesota Extension and Texas A&M AgriLife were checked through indexed pages. Broader checks included peer-reviewed journals and public crop research and Extension sources. The primary barley head blight record and article-level links for the cleavers and maize–soybean weed control studies remain unverified.",
   "articles": [
     {
       "title": "Review of wheat resistance to Russian wheat aphid",
@@ -480,6 +480,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://onlinelibrary.wiley.com/doi/10.1111/jph.70450"
+    },
+    {
+      "title": "Native rhizobacteria tested against Fusarium wilt in corn",
+      "date": "2026-12-20",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Fusarium wilt and biological control",
+      "priority": false,
+      "summary": "Bastidas-Tirado et al. found that ten native bacterial isolates inhibited the corn wilt fungus in laboratory tests in Sinaloa, Mexico. The study did not test disease control in the field.",
+      "journal": "Mexican Journal of Phytopathology",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.rmf.smf.org.mx/RevistaMexicana/articulo.php?clave=RMF2608-1&lang=en&volumen=45%281%292027"
     },
     {
       "title": "Penn State tests fungicides for Gibberella ear rot in corn",
