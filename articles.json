@@ -1,8 +1,22 @@
 {
   "mode": "public",
-  "checked": "December 23, 2026, 5:56 a.m. CST",
-  "coverage": "The December 13–23 review added two peer-reviewed studies outside the designated journals, first published December 15 and 16. Both evaluated image-based detection on public benchmarks that include pests or diseases of the tracked crops. No new articles from the designated journals, institutional updates, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Oxford current issues and available Advance Articles or Latest Articles, both core Wiley current issues, and both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes supplied publisher coverage. The three core APS journals used indexed early and current listings and PubMed where available. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted RSS routes were unavailable. All three designated supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection used a publisher Articles in Press page and indexed regular and early listings. Phytopathology used indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, USDA ARS, and Texas A&M AgriLife District 12 supplied public pages or archives. Minnesota Extension and the Texas Row Crops Newsletter used indexed results. The primary barley head blight record and article-level cleavers link remain unverified.",
+  "checked": "December 23, 2026, 7:56 a.m. CST",
+  "coverage": "The December 13–23 review added one peer-reviewed review from Insects on wheat resistance to Russian wheat aphid. No new matches from the designated journals or institutional sources, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and available Advance Articles or Latest Articles. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Agronomy Journal supplied its current issue. Crop, Forage & Turfgrass Management used indexed regular coverage, and the three core APS journals used indexed early and current listings and PubMed where available. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied an Articles in Press listing and indexed regular coverage. Phytopathology used indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension, and USDA ARS supplied public listings. Texas A&M AgriLife used indexed results. The primary barley head blight record remains unverified. Article-level links for the cleavers study and a candidate study on maize–soybean weed control could not be confirmed.",
   "articles": [
+    {
+      "title": "Review of wheat resistance to Russian wheat aphid",
+      "date": "2026-12-23",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Russian wheat aphid and host resistance",
+      "priority": false,
+      "summary": "The review found that resistance can vary with the wheat variety and aphid population. The authors recommend testing candidate wheat lines against regional aphid populations before using resistance in breeding programs.",
+      "journal": "Insects",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.mdpi.com/2075-4450/18/1/5"
+    },
     {
       "title": "Wheat variety and fungicide field trials for stripe rust in Ethiopia",
       "date": "2026-12-23",
