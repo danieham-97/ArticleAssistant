@@ -1,8 +1,36 @@
 {
   "mode": "public",
-  "checked": "December 23, 2026, 3:55 a.m. CST",
-  "coverage": "The December 13–23 review added one peer-reviewed study on weed seed identification from Frontiers in Plant Science, outside the designated journals. No new core journal articles, designated supplemental journal articles, institutional updates, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Publisher coverage included Oxford current issues and available Advance Articles or Latest Articles, both core Wiley current issues, and both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes. The three core APS journals used indexed early and current listings and PubMed where available. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted RSS routes were unavailable. All three designated supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied its issue index and a recent volume, with indexed Articles in Press coverage. Phytopathology used indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS supplied public listings. Minnesota Extension and Texas A&M AgriLife used indexed results. The primary barley head blight record and article-level cleavers link remain unverified.",
+  "checked": "December 23, 2026, 4:55 a.m. CST",
+  "coverage": "The December 13–23 review added two peer-reviewed accepted manuscripts outside the designated journals, covering wheat stripe rust and weed control in rainfed corn. No new matches from the designated journals or institutional sources, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Publisher coverage included Oxford current issues and available Advance Articles or Latest Articles, both core Wiley current issues, and both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes. The three core APS journals used indexed early and current listings and PubMed where available. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted RSS routes were unavailable. All three designated supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied its regular issue index, with indexed Articles in Press coverage. Phytopathology used indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS supplied public listings. Minnesota Extension and Texas A&M AgriLife used indexed results. The primary barley head blight record and article-level cleavers link remain unverified.",
   "articles": [
+    {
+      "title": "Wheat variety and fungicide field trials for stripe rust in Ethiopia",
+      "date": "2026-12-23",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Stripe rust and fungicide field trials",
+      "priority": true,
+      "summary": "In 2024–25 trials in two Ethiopian districts, stripe rust control and grain yield varied by site, wheat variety, and fungicide. Kingbird treated with tebuconazole had the highest reported yield.",
+      "journal": "Discover Sustainability",
+      "stage": "Accepted manuscript",
+      "linkText": "Read the article",
+      "url": "https://link.springer.com/article/10.1007/s43621-026-05706-0"
+    },
+    {
+      "title": "Cover crops and weed control in rainfed corn in Serbia",
+      "date": "2026-12-23",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Cover crops and nonchemical weed management",
+      "priority": false,
+      "summary": "In two field seasons in Serbia, pairing rye or oat cover crops with nonchemical weed control limited weed biomass in rainfed corn. Severe drought left too little grain yield data for a reliable comparison.",
+      "journal": "Scientific Reports",
+      "stage": "Accepted manuscript",
+      "linkText": "Read the article",
+      "url": "https://www.nature.com/articles/s41598-026-85094-7"
+    },
     {
       "title": "DNA barcoding test for waterhemp and related weed seeds",
       "date": "2026-12-23",
