@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 23, 2026, 10:56 a.m. CST",
-  "coverage": "The December 13–23 review added one peer-reviewed winter wheat study from outside the named journal list. No new institutional updates, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and available Advance or Latest Articles. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Both core Wiley journals supplied current issues. Indexed listings and PubMed were used where available for the three core APS journals. Direct APS listings, a verified early listing for PhytoFrontiers, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied Articles in Press and a regular issue index. Phytopathology was checked through indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension and USDA ARS supplied public listings. Minnesota Extension and Texas A&M AgriLife were checked through indexed pages. Broader checks covered peer-reviewed journals and public crop research and Extension sources. The primary barley head blight record and article-level links for the cleavers and maize–soybean weed control studies remain unverified.",
+  "checked": "December 23, 2026, 11:56 a.m. CST",
+  "coverage": "The December 13–23 review added two articles from peer-reviewed journals outside the named list. No verified new articles from the designated journals, institutional updates, publication-stage upgrades, or link corrections were found. All 11 core journals were checked. Oxford supplied current issues and available Advance or Latest Articles. Cambridge supplied Accepted Manuscripts, FirstView and latest volumes for both journals. Both core Wiley journals supplied current issues. APS coverage used indexed First Look, Just Published and regular listings where available, with PubMed records for individual papers. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied Articles in Press and an indexed regular issue list. Phytopathology used indexed publisher listings and PubMed. Exact-journal Crossref requests were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension and USDA ARS supplied public listings. Minnesota Extension and Texas A&M AgriLife were checked through indexed pages. Broader checks included peer-reviewed journals, Extension and public research sources. Primary records for the barley head blight and wheat stripe mosaic candidates, and article-level links for the cleavers and maize–soybean weed control studies, remain unverified.",
   "articles": [
     {
       "title": "Review of wheat resistance to Russian wheat aphid",
@@ -101,6 +101,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.mdpi.com/2073-4395/17/1/16"
+    },
+    {
+      "title": "Image-based counting of soybean cyst nematode",
+      "date": "2026-12-23",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Soybean cyst nematode and image-based diagnostics",
+      "priority": true,
+      "summary": "Zhang et al. evaluated a method for counting soybean cyst nematode cysts from images without microscopy. It outperformed the other counting methods on the authors’ dataset, with an average absolute error of about 25 cysts per image.",
+      "journal": "Plant Methods",
+      "stage": "Accepted manuscript",
+      "linkText": "Read the article",
+      "url": "https://link.springer.com/article/10.1186/s13007-026-01609-3"
     },
     {
       "title": "Cell-wall damage signals and disease resistance in soybean and wheat",
@@ -663,6 +677,21 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.frontiersin.org/journals/agronomy/articles/10.3389/fagro.2026.2038576/full"
+    },
+    {
+      "title": "Review of leaf hairs and biological control in soybean and cotton",
+      "date": "2026-12-18",
+      "crops": [
+        "soybean",
+        "cotton"
+      ],
+      "topic": "Leaf hairs, host resistance, and biological control",
+      "priority": false,
+      "summary": "Van Leemput et al. reviewed how leaf hairs can deter some pests and hinder their natural enemies. Using soybean and cotton among their examples, they argue that breeding for pest resistance should account for effects on biological control.",
+      "journal": "Frontiers in Plant Science",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.2026587/full"
     },
     {
       "title": "Cotton-associated microbes for disease suppression",
