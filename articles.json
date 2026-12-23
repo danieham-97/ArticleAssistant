@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 22, 2026, 5:57 p.m. CST",
-  "coverage": "The December 13–22 review added two journal entries after newer versions became available, one from a supplemental journal and one from outside the named list. Phytopathology was indexed as online ahead of print on December 17, and in silico Plants released its typeset article on December 22. Both entries retain their earlier first-online dates. No new institutional matches or changes to existing article links or stages were verified. All 11 core journals were checked. Oxford current issues and available Advance Articles or Latest Articles, both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes, and both core Wiley current issues were accessible. The three core APS journals used indexed publisher and PubMed results. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted RSS paths were unavailable. All three supplemental journals were checked. Pest Management Science provided Early View and its current issue. Crop Protection’s issue index and second Articles in Press page were accessible, with indexed results supplementing gaps in the first early page and journal landing page. Phytopathology used indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS provided direct listings. Minnesota Crop News and Texas A&M AgriLife used indexed results. Additional checks included the Illinois Soybean Association, IPPC, ARVALIS, AHDB, and INTA. The dated Illinois soybean report posts repeated results available in the earlier annual research review. The primary barley head blight record and article-level links for the cleavers and soybean Rhizoctonia studies remain unverified.",
+  "checked": "December 22, 2026, 6:56 p.m. CST",
+  "coverage": "The December 13–22 review added one peer-reviewed article from outside the named journals and two research network resources. No publication-stage upgrades or link corrections were verified. All 11 core journals were checked. Direct coverage included Oxford current issues, available Advance Articles and Latest Articles, both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes, and both core Wiley current issues. Indexed publisher and PubMed results provided coverage for the three core APS journals. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and the attempted RSS paths were unavailable. All three supplemental journals were checked. Pest Management Science provided Early View and its current issue. Crop Protection’s issue index was accessible, and indexed article results supplemented unavailable Articles in Press listings. Phytopathology used indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS provided direct listings. Minnesota Crop News and Texas A&M AgriLife used indexed results. Additional sources included CottonInfo, the Cotton Research and Development Corporation, Cornell, AHDB, ARVALIS, and INTA. The primary barley head blight record and article links for the cleavers and soybean Rhizoctonia entries remain unverified.",
   "articles": [
     {
       "title": "Cell-wall damage signals and disease resistance in soybean and wheat",
@@ -130,6 +130,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://link.springer.com/article/10.1186/s41938-026-00915-1"
+    },
+    {
+      "title": "Australian cotton foliar disease management strategy",
+      "date": "2026-12-22",
+      "crops": [
+        "cotton"
+      ],
+      "topic": "Foliar disease and fungicide stewardship",
+      "priority": true,
+      "summary": "CottonInfo issued national guidance that combines disease monitoring, integrated management, and fungicide resistance stewardship. It advises that foliar sprays are generally unnecessary in Australian cotton and identifies circumstances where they may help.",
+      "journal": "CottonInfo",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "url": "https://www.cottoninfo.com.au/news-and-publications/publications-and-resources/australian-cotton-foliar-disease-management"
     },
     {
       "title": "How common ragweed affects corn germination and early growth",
@@ -282,6 +296,21 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.mdpi.com/2223-7747/15/24/4064"
+    },
+    {
+      "title": "Image-based detection of small weeds in corn and soybean",
+      "date": "2026-12-21",
+      "crops": [
+        "corn",
+        "soybean"
+      ],
+      "topic": "Weed detection in row crops",
+      "priority": false,
+      "summary": "Wang et al. tested an image model on a curated dataset containing corn, soybean, and weeds. It missed fewer small weeds than the baseline and produced more false detections. The study did not validate the model on an independent dataset or in a field deployment.",
+      "journal": "Sensors",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.mdpi.com/1424-8220/26/24/8071"
     },
     {
       "title": "Experimental fungicide candidates for wheat take-all",
@@ -1368,6 +1397,20 @@
       "stage": "Early View",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1002/ps.71557"
+    },
+    {
+      "title": "Australian on-farm cotton trials on wilt, irrigation, and cover crops",
+      "date": "2026-12-15",
+      "crops": [
+        "cotton"
+      ],
+      "topic": "Verticillium wilt, black root rot, and cultural control",
+      "priority": false,
+      "summary": "The Cotton Research and Development Corporation reported that Verticillium wilt remained mild and did not differ significantly among irrigation treatments in two on-farm experiments at North Star. In separate cover crop trials near Narromine, canola showed preliminary promise for black root rot management. Effects on disease and yield in the following cotton crop were still pending.",
+      "journal": "Cotton Research and Development Corporation",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "url": "https://www.cottoninfo.com.au/news-and-publications/publications-and-resources/spotlight-magazine-summer-2026-27"
     },
     {
       "title": "Soybean pest surveillance in western Bahia",
