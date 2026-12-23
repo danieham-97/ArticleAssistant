@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 22, 2026, 8:56 p.m. CST",
-  "coverage": "The December 13–22 review added one research network alert from Fundação Chapadão. The entry links to the foundation’s credited release hosted by Jovem Sul. No new journal articles, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Direct coverage included Oxford current issues and available Advance Articles or Latest Articles, both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes, and both core Wiley current issues. Indexed publisher results and PubMed searches provided fallback coverage for the three core APS journals. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted RSS feeds were unavailable. All three supplemental journals were checked. Pest Management Science provided Early View and its current issue. Crop Protection provided the issue index and the second Articles in Press page, with indexed article results supplementing the unavailable first page. Phytopathology used indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS provided direct listings. Minnesota Crop News and Texas A&M AgriLife used indexed results. Additional checks included CottonInfo, ARVALIS, INTA, the Foundation for Arable Research, INMET, and the Brazilian rust monitoring network. The primary barley head blight record and article-level links for the cleavers and soybean Rhizoctonia entries remain unverified.",
+  "checked": "December 22, 2026, 10:56 p.m. CST",
+  "coverage": "The December 13–22 review added one research network update from INIA Uruguay on corn leafhopper trap catches and scouting. No new journal articles, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Direct coverage included Oxford current issues and available Advance Articles or Latest Articles, both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes, and both core Wiley current issues. The three core APS journals used indexed publisher listings and PubMed searches. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted RSS feeds were unavailable. All three supplemental journals were checked. Pest Management Science provided Early View and its current issue. Crop Protection provided its journal page and the first Articles in Press page, with indexed results for regular issues and the unavailable second early page. Phytopathology used indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS provided direct listings. Minnesota Crop News and Texas A&M AgriLife used indexed results. Additional checks included INIA Uruguay, Oklahoma State Extension, Polleniz, CottonInfo, and the Foundation for Arable Research. The primary barley head blight record and article-level links for the cleavers and soybean Rhizoctonia entries remain unverified.",
   "articles": [
     {
       "title": "Cell-wall damage signals and disease resistance in soybean and wheat",
@@ -996,6 +996,20 @@
       "stage": "Extension update",
       "linkText": "Read the update",
       "url": "https://www.agricultura.rs.gov.br/plantio-de-milho-no-rio-grande-do-sul-se"
+    },
+    {
+      "title": "December corn leafhopper monitoring in Uruguay",
+      "date": "2026-12-17",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Corn leafhopper and scouting",
+      "priority": false,
+      "summary": "Uruguay’s corn leafhopper monitoring network reported below-average trap catches at La Estanzuela and Salto Grande. Its December outlook projected a seasonal increase into January, with uncertainty rising later in the summer. INIA advised growers to use local trap counts and field observations when making control decisions.",
+      "journal": "INIA Uruguay",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "url": "https://www.inia.uy/noticias/chicharrita-del-maiz-como-estamos-y-que-se-espera-para-esta-zafra"
     },
     {
       "title": "Brown stink bug and weed scouting in Mato Grosso do Sul soybeans",
