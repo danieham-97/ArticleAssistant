@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 23, 2026, 3:56 p.m. CST",
-  "coverage": "The December 13–23 review added one peer-reviewed article from outside the designated journals. No new core or supplemental journal matches, original institutional updates, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles. Cambridge supplied Accepted Manuscripts, FirstView and the latest volumes for both journals. Both core Wiley journals supplied current issues. APS coverage used indexed First Look, Just Published and journal listings plus PubMed where available. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied Articles in Press and its journal issue index. Phytopathology used indexed publisher listings and PubMed. Exact-journal Crossref requests were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension and USDA ARS supplied public listings. Texas A&M AgriLife was checked through indexed material. Broader checks covered peer-reviewed journals, Extension and public crop research. The WeedServ publisher date, primary records for the barley head blight and wheat stripe mosaic candidates, and article-level links for the cleavers and maize–soybean weed control studies remain unverified.",
+  "checked": "December 23, 2026, 4:55 p.m. CST",
+  "coverage": "The December 13–23 review added one core journal article with an online-ahead-of-print release in the review window and an earlier First Look date. No supplemental journal additions, original institutional updates, stage changes to existing entries, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles. Cambridge supplied Accepted Manuscripts, FirstView and the latest volumes. Agronomy Journal supplied its current issue. Crop, Forage & Turfgrass Management coverage used the indexed current issue. APS coverage used indexed First Look, Just Published and regular issues, with PubMed where available. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, attempted RSS routes and exact-journal Crossref requests were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied Articles in Press, its issue index and a readable regular volume. Phytopathology used indexed publisher listings and PubMed. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension and USDA ARS supplied public listings. Texas A&M AgriLife was checked through indexed material. Broader checks covered peer-reviewed journals, Extension and public crop research. The WeedServ publisher date, primary records for the barley head blight and wheat stripe mosaic candidates, and article-level links for the cleavers and maize–soybean weed control studies remain unverified.",
   "articles": [
     {
       "title": "Review of wheat resistance to Russian wheat aphid",
@@ -2394,6 +2394,20 @@
       "stage": "Online ahead of print",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1094/PHYTO-04-26-0137-R"
+    },
+    {
+      "title": "Wheat field screening for Septoria tritici blotch resistance in Ethiopia",
+      "date": "2026-07-30",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Septoria tritici blotch and foliar disease resistance",
+      "priority": true,
+      "summary": "Field trials screened 160 bread wheat genotypes at two sites in northwestern Ethiopia over two seasons. About 18% showed resistance. APS first posted the study on July 30, and PubMed records the online-ahead-of-print release on December 15.",
+      "journal": "Plant Disease",
+      "stage": "Online ahead of print",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1094/PDIS-06-26-1147-RE"
     }
   ],
   "sources": [
