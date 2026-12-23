@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 23, 2026, 4:55 a.m. CST",
-  "coverage": "The December 13–23 review added two peer-reviewed accepted manuscripts outside the designated journals, covering wheat stripe rust and weed control in rainfed corn. No new matches from the designated journals or institutional sources, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Publisher coverage included Oxford current issues and available Advance Articles or Latest Articles, both core Wiley current issues, and both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes. The three core APS journals used indexed early and current listings and PubMed where available. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted RSS routes were unavailable. All three designated supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied its regular issue index, with indexed Articles in Press coverage. Phytopathology used indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS supplied public listings. Minnesota Extension and Texas A&M AgriLife used indexed results. The primary barley head blight record and article-level cleavers link remain unverified.",
+  "checked": "December 23, 2026, 5:56 a.m. CST",
+  "coverage": "The December 13–23 review added two peer-reviewed studies outside the designated journals, first published December 15 and 16. Both evaluated image-based detection on public benchmarks that include pests or diseases of the tracked crops. No new articles from the designated journals, institutional updates, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Oxford current issues and available Advance Articles or Latest Articles, both core Wiley current issues, and both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes supplied publisher coverage. The three core APS journals used indexed early and current listings and PubMed where available. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted RSS routes were unavailable. All three designated supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection used a publisher Articles in Press page and indexed regular and early listings. Phytopathology used indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, USDA ARS, and Texas A&M AgriLife District 12 supplied public pages or archives. Minnesota Extension and the Texas Row Crops Newsletter used indexed results. The primary barley head blight record and article-level cleavers link remain unverified.",
   "articles": [
     {
       "title": "Wheat variety and fungicide field trials for stripe rust in Ethiopia",
@@ -1309,6 +1309,21 @@
       "url": "https://doi.org/10.3390/app162412452"
     },
     {
+      "title": "Image detector benchmark for rarely represented crop insect pests",
+      "date": "2026-12-16",
+      "crops": [
+        "corn",
+        "wheat"
+      ],
+      "topic": "Insect pest identification from images",
+      "priority": false,
+      "summary": "A detector improved recognition of less frequently represented insect classes in the IP102 image benchmark, which includes corn and wheat pests. The reported gains were pooled across pest classes.",
+      "journal": "Agriculture",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.mdpi.com/2077-0472/16/24/2778"
+    },
+    {
       "title": "Pendimethalin effects on a cotton aphid parasitoid",
       "date": "2026-12-15",
       "crops": [
@@ -1538,6 +1553,21 @@
       "stage": "Research network resource",
       "linkText": "Read the update",
       "url": "https://www.cottoninfo.com.au/news-and-publications/publications-and-resources/spotlight-magazine-summer-2026-27"
+    },
+    {
+      "title": "Image-based detection of crop diseases and insect pests",
+      "date": "2026-12-15",
+      "crops": [
+        "corn",
+        "wheat"
+      ],
+      "topic": "Foliar disease and insect pest detection from images",
+      "priority": true,
+      "summary": "An image detector improved average precision over its baseline on PlantDoc and IP102. The benchmarks include corn leaf disease and corn and wheat insect pests, and the reported gains were pooled across classes.",
+      "journal": "Electronics",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.mdpi.com/2079-9292/15/24/5891"
     },
     {
       "title": "Soybean pest surveillance in western Bahia",
