@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 23, 2026, 12:56 a.m. CST",
-  "coverage": "The December 13–23 review added one supplemental peer-reviewed article from Scientific Reports and one Extension update on Ohio soybean red crown rot field research. The Serbian wheat foliar disease study now links to the full publisher article. No publication-stage upgrades were verified. All 11 core journals were checked. Oxford current issue listings and available Advance Articles or Latest Articles, both Wiley current issues, and both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes supplied publisher coverage. The three core APS journals used indexed publisher listings and PubMed where available. Direct APS listings, Wiley core Early View, a separate Journal of Insect Science advance listing, and attempted RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied its regular issue index and recent volumes, with indexed Articles in Press coverage. Phytopathology used indexed sources including PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension, and USDA ARS supplied publisher listings or archives. Texas A&M AgriLife used indexed listings. Broader checks included Ohio State Extension, Kansas State Extension, INIA Uruguay, and peer-reviewed journals outside the list. The primary barley head blight record and article-level links for cleavers and soybean Rhizoctonia remain unverified.",
+  "checked": "December 23, 2026, 1:56 a.m. CST",
+  "coverage": "The December 13–23 review added one supplemental journal article on wheat mites. The soybean aerial blight review now links to its article page. No new institutional updates or publication-stage upgrades were verified. All 11 core journals were checked. Publisher coverage included Oxford issue indexes and available Advance Articles or Latest Articles, both core Wiley current issues, and both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes. The three core APS journals used indexed publisher listings and PubMed where available. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied its issue index and a recent volume, with indexed Articles in Press coverage. Phytopathology used indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension, and USDA ARS supplied public archives or listings. Texas A&M AgriLife used indexed listings. Broader checks covered land-grant Extension, public research networks, and additional peer-reviewed journals. The primary barley head blight record and article-level cleavers link remain unverified.",
   "articles": [
     {
       "title": "Goldenrod extract deterred feeding by two stored-grain beetles",
@@ -200,6 +200,20 @@
       "stage": "Extension update",
       "linkText": "Read the update",
       "url": "https://ocj.com/2026/12/red-crown-rot-in-ohio-yield-impact-diagnosis-and-management-for-2027/"
+    },
+    {
+      "title": "Plant residue reduced wheat mite counts in field trials",
+      "date": "2026-12-22",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Wheat mites and residue management",
+      "priority": false,
+      "summary": "In wheat field trials in 2024 and 2025, plots amended with Cnidium monnieri straw had fewer wheat mites and more ladybird beetles. The study leaves open how much of the mite suppression came from predation.",
+      "journal": "Pest Management Science",
+      "stage": "Early View",
+      "linkText": "Read the article",
+      "url": "https://scijournals.onlinelibrary.wiley.com/doi/10.1002/ps.71604"
     },
     {
       "title": "How common ragweed affects corn germination and early growth",
@@ -407,8 +421,8 @@
       "summary": "Agrawal et al. reviewed breeding for resistance to soybean aerial blight. The review found that researchers have identified resistant soybean material, but have mapped only a few of the regions linked to resistance.",
       "journal": "Journal of Phytopathology",
       "stage": "Published",
-      "linkText": "Publisher listing",
-      "url": "https://onlinelibrary.wiley.com/toc/14390434/current"
+      "linkText": "Read the article",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/jph.70450"
     },
     {
       "title": "Penn State tests fungicides for Gibberella ear rot in corn",
