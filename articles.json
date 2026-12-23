@@ -1,8 +1,23 @@
 {
   "mode": "public",
-  "checked": "December 23, 2026, 1:56 a.m. CST",
-  "coverage": "The December 13–23 review added one supplemental journal article on wheat mites. The soybean aerial blight review now links to its article page. No new institutional updates or publication-stage upgrades were verified. All 11 core journals were checked. Publisher coverage included Oxford issue indexes and available Advance Articles or Latest Articles, both core Wiley current issues, and both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes. The three core APS journals used indexed publisher listings and PubMed where available. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied its issue index and a recent volume, with indexed Articles in Press coverage. Phytopathology used indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension, and USDA ARS supplied public archives or listings. Texas A&M AgriLife used indexed listings. Broader checks covered land-grant Extension, public research networks, and additional peer-reviewed journals. The primary barley head blight record and article-level cleavers link remain unverified.",
+  "checked": "December 23, 2026, 3:55 a.m. CST",
+  "coverage": "The December 13–23 review added one peer-reviewed study on weed seed identification from Frontiers in Plant Science, outside the designated journals. No new core journal articles, designated supplemental journal articles, institutional updates, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Publisher coverage included Oxford current issues and available Advance Articles or Latest Articles, both core Wiley current issues, and both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes. The three core APS journals used indexed early and current listings and PubMed where available. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted RSS routes were unavailable. All three designated supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied its issue index and a recent volume, with indexed Articles in Press coverage. Phytopathology used indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS supplied public listings. Minnesota Extension and Texas A&M AgriLife used indexed results. The primary barley head blight record and article-level cleavers link remain unverified.",
   "articles": [
+    {
+      "title": "DNA barcoding test for waterhemp and related weed seeds",
+      "date": "2026-12-23",
+      "crops": [
+        "corn",
+        "soybean"
+      ],
+      "topic": "Waterhemp, Palmer amaranth, and weed seed identification",
+      "priority": false,
+      "summary": "A DNA barcode distinguished 11 of 13 Amaranthus species in the study, including waterhemp, a weed in corn and soybean. The test grouped Palmer amaranth with its close relative Amaranthus watsonii.",
+      "journal": "Frontiers in Plant Science",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1961792/full"
+    },
     {
       "title": "Goldenrod extract deterred feeding by two stored-grain beetles",
       "date": "2026-12-23",
