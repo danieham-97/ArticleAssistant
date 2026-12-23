@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 22, 2026, 7:56 p.m. CST",
-  "coverage": "The December 13–22 review found no verified new article or institutional matches. One Discover Plants entry was updated in place to Published. Springer dated the version of record December 19, and the entry retains December 17 as the first-online date. No link corrections were verified. All 11 core journals were checked. Direct coverage included Oxford current issues and available Advance Articles and Latest Articles, both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes, and both core Wiley current issues. The three core APS journals used indexed publisher results and PubMed searches. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted RSS paths were unavailable. All three supplemental journals were checked. Pest Management Science provided Early View and its current issue. Crop Protection provided its journal page and Articles in Press, with indexed publisher results for regular issues. Phytopathology used indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS provided direct listings. Minnesota Crop News and Texas A&M AgriLife used indexed results. Additional checks included the Prairie Crop Disease Monitoring Network, Kentucky Extension, CottonInfo, AHDB, ARVALIS, and INTA. The barley head blight journal record and article-level links for the cleavers and soybean Rhizoctonia entries remain unverified.",
+  "checked": "December 22, 2026, 8:56 p.m. CST",
+  "coverage": "The December 13–22 review added one research network alert from Fundação Chapadão. The entry links to the foundation’s credited release hosted by Jovem Sul. No new journal articles, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Direct coverage included Oxford current issues and available Advance Articles or Latest Articles, both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes, and both core Wiley current issues. Indexed publisher results and PubMed searches provided fallback coverage for the three core APS journals. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted RSS feeds were unavailable. All three supplemental journals were checked. Pest Management Science provided Early View and its current issue. Crop Protection provided the issue index and the second Articles in Press page, with indexed article results supplementing the unavailable first page. Phytopathology used indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS provided direct listings. Minnesota Crop News and Texas A&M AgriLife used indexed results. Additional checks included CottonInfo, ARVALIS, INTA, the Foundation for Arable Research, INMET, and the Brazilian rust monitoring network. The primary barley head blight record and article-level links for the cleavers and soybean Rhizoctonia entries remain unverified.",
   "articles": [
     {
       "title": "Cell-wall damage signals and disease resistance in soybean and wheat",
@@ -144,6 +144,20 @@
       "stage": "Research network resource",
       "linkText": "Read the update",
       "url": "https://www.cottoninfo.com.au/news-and-publications/publications-and-resources/australian-cotton-foliar-disease-management"
+    },
+    {
+      "title": "Asian soybean rust detected in Chapadão do Sul research plots",
+      "date": "2026-12-22",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Asian soybean rust and scouting",
+      "priority": true,
+      "summary": "Fundação Chapadão reported Asian soybean rust in untreated soybean research plots in Chapadão do Sul, Mato Grosso do Sul. The alert calls for local scouting. The finding is specific to the research site.",
+      "journal": "Fundação Chapadão",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "url": "https://jovemsulnews.com.br/?noticias=fundacao-chapadao-detecta-foco-da-ferrugem-asiatica-em-parcela-de-pesquisa"
     },
     {
       "title": "How common ragweed affects corn germination and early growth",
