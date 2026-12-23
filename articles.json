@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 23, 2026, 9:57 a.m. CST",
-  "coverage": "One newly verified article from a peer-reviewed journal outside the named list in the December 13–23 review. No new institutional updates, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and available Advance or Latest Articles, with the Journal of Economic Entomology advance listing reviewed through the search index. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Both core Wiley journals supplied current issues. The three core APS journals used indexed early or Just Published and regular holdings, with PubMed where available. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied a regular issue index and a search-indexed Articles in Press listing. Phytopathology used indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension and USDA ARS supplied public listings. Minnesota Extension and Texas A&M AgriLife were checked through indexed pages. Broader checks included peer-reviewed journals and public crop research and Extension sources. The primary barley head blight record and article-level links for the cleavers and maize–soybean weed control studies remain unverified.",
+  "checked": "December 23, 2026, 10:56 a.m. CST",
+  "coverage": "The December 13–23 review added one peer-reviewed winter wheat study from outside the named journal list. No new institutional updates, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and available Advance or Latest Articles. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Both core Wiley journals supplied current issues. Indexed listings and PubMed were used where available for the three core APS journals. Direct APS listings, a verified early listing for PhytoFrontiers, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied Articles in Press and a regular issue index. Phytopathology was checked through indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension and USDA ARS supplied public listings. Minnesota Extension and Texas A&M AgriLife were checked through indexed pages. Broader checks covered peer-reviewed journals and public crop research and Extension sources. The primary barley head blight record and article-level links for the cleavers and maize–soybean weed control studies remain unverified.",
   "articles": [
     {
       "title": "Review of wheat resistance to Russian wheat aphid",
@@ -87,6 +87,20 @@
       "stage": "Accepted manuscript",
       "linkText": "Read the article",
       "url": "https://www.nature.com/articles/s41598-026-85089-4"
+    },
+    {
+      "title": "Grain markers of fungal pressure in winter wheat",
+      "date": "2026-12-23",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Grain fungal pressure and fungicide field trials",
+      "priority": false,
+      "summary": "Across three seasons, researchers measured grain ergosterol as an indicator of fungal biomass in four winter wheat cultivars. Average yield was 8.1 tonnes per hectare in fungicide-treated plots and 7.2 in untreated plots.",
+      "journal": "Agronomy",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.mdpi.com/2073-4395/17/1/16"
     },
     {
       "title": "Cell-wall damage signals and disease resistance in soybean and wheat",
