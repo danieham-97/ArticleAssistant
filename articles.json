@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 23, 2026, 11:56 a.m. CST",
-  "coverage": "The December 13–23 review added two articles from peer-reviewed journals outside the named list. No verified new articles from the designated journals, institutional updates, publication-stage upgrades, or link corrections were found. All 11 core journals were checked. Oxford supplied current issues and available Advance or Latest Articles. Cambridge supplied Accepted Manuscripts, FirstView and latest volumes for both journals. Both core Wiley journals supplied current issues. APS coverage used indexed First Look, Just Published and regular listings where available, with PubMed records for individual papers. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied Articles in Press and an indexed regular issue list. Phytopathology used indexed publisher listings and PubMed. Exact-journal Crossref requests were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension and USDA ARS supplied public listings. Minnesota Extension and Texas A&M AgriLife were checked through indexed pages. Broader checks included peer-reviewed journals, Extension and public research sources. Primary records for the barley head blight and wheat stripe mosaic candidates, and article-level links for the cleavers and maize–soybean weed control studies, remain unverified.",
+  "checked": "December 23, 2026, 12:56 p.m. CST",
+  "coverage": "The December 13–23 review verified two weed management articles from a peer-reviewed journal outside the named list. No new articles from the designated journals, institutional updates, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and available Advance or Latest Articles. Cambridge supplied Accepted Manuscripts, FirstView and latest volumes for both journals. Both core Wiley journals supplied current issues. APS coverage used indexed First Look, Just Published and regular listings where available, with PubMed for individual records. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, and attempted RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and an indexed regular issue listing. Crop Protection supplied Articles in Press, a regular volume and an indexed issue list. Phytopathology used indexed publisher listings and PubMed. Exact-journal Crossref requests were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension and USDA ARS supplied public listings. Minnesota Extension and Texas A&M AgriLife were checked through indexed pages. Broader checks included peer-reviewed journals, Extension and public research sources. Primary records for the barley head blight and wheat stripe mosaic candidates, and article-level links for the cleavers and maize–soybean weed control studies, remain unverified.",
   "articles": [
     {
       "title": "Review of wheat resistance to Russian wheat aphid",
@@ -466,6 +466,21 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.mdpi.com/1424-8220/26/24/8071"
+    },
+    {
+      "title": "Weed surveys in corn and cotton fields in Jhang, Pakistan",
+      "date": "2026-12-21",
+      "crops": [
+        "corn",
+        "cotton"
+      ],
+      "topic": "Weed distribution and field scouting",
+      "priority": false,
+      "summary": "Batool et al. recorded 43 weed species in cotton fields and 34 in corn fields in a survey in Jhang District, Pakistan. The dominant weeds differed among crops, and soil conditions and farming practices were associated with weed occurrence.",
+      "journal": "Pakistan Journal of Weed Science Research",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://researcherslinks.com/articles/distribution-of-weeds-in-the-selected-kharif-crops-under-the-influence-of-ecological-variables"
     },
     {
       "title": "Experimental fungicide candidates for wheat take-all",
@@ -1393,6 +1408,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.mdpi.com/2077-0472/16/24/2778"
+    },
+    {
+      "title": "Bermuda grass mulch and herbicides for weed control in wheat",
+      "date": "2026-12-16",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Weed control with mulch and herbicides",
+      "priority": false,
+      "summary": "In a one-season wheat trial in Multan, Pakistan, Fareed et al. found that Bermuda grass mulch alone reduced weed density by 70% compared with untreated plots. Some mulch–herbicide combinations reduced weed density further but lowered grain yield below the untreated control.",
+      "journal": "Pakistan Journal of Weed Science Research",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://researcherslinks.com/articles/integrated-weed-management-in-wheat-via-pre-emergence-herbicide-application-and-bermuda-grass-mulching"
     },
     {
       "title": "Pendimethalin effects on a cotton aphid parasitoid",
