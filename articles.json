@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 22, 2026, 11:55 p.m. CST",
-  "coverage": "The review overlapped December 13–22 Central time and added one newly available peer-reviewed article from Scientific Reports. The publisher lists December 23 as the first online date. No new institutional updates, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Publisher coverage included Oxford current issues and available Advance Articles or Latest Articles, both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes, and both core Wiley current issues. The three core APS journals used indexed publisher listings and PubMed searches. Direct APS checks, core Wiley Early View, the separate Journal of Insect Science advance listing, and attempted Oxford and Wiley RSS feeds were unavailable. All three supplemental journals were checked. Pest Management Science provided Early View and its current issue. Crop Protection provided its regular issue index and indexed Articles in Press results. Phytopathology used indexed publisher listings and PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS provided publisher listings. Minnesota Crop News and Texas A&M AgriLife used indexed results. Broader searches covered peer-reviewed journals and public Extension and research sources. The primary barley head blight record and article-level links for the cleavers and soybean Rhizoctonia entries remain unverified.",
+  "checked": "December 23, 2026, 12:56 a.m. CST",
+  "coverage": "The December 13–23 review added one supplemental peer-reviewed article from Scientific Reports and one Extension update on Ohio soybean red crown rot field research. The Serbian wheat foliar disease study now links to the full publisher article. No publication-stage upgrades were verified. All 11 core journals were checked. Oxford current issue listings and available Advance Articles or Latest Articles, both Wiley current issues, and both Cambridge journals’ Accepted Manuscripts, FirstView and latest volumes supplied publisher coverage. The three core APS journals used indexed publisher listings and PubMed where available. Direct APS listings, Wiley core Early View, a separate Journal of Insect Science advance listing, and attempted RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied its regular issue index and recent volumes, with indexed Articles in Press coverage. Phytopathology used indexed sources including PubMed. Exact-journal Crossref queries were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension, and USDA ARS supplied publisher listings or archives. Texas A&M AgriLife used indexed listings. Broader checks included Ohio State Extension, Kansas State Extension, INIA Uruguay, and peer-reviewed journals outside the list. The primary barley head blight record and article-level links for cleavers and soybean Rhizoctonia remain unverified.",
   "articles": [
     {
       "title": "Goldenrod extract deterred feeding by two stored-grain beetles",
@@ -16,6 +16,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.nature.com/articles/s41598-026-85384-0"
+    },
+    {
+      "title": "Image classifier tested on datasets that include corn leaf diseases",
+      "date": "2026-12-23",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Foliar disease and image-based diagnostics",
+      "priority": true,
+      "summary": "Researchers tested an image classifier on three public plant-disease datasets, including PlantVillage, which contains corn leaf disease images. Reported accuracy was pooled across crops within each dataset.",
+      "journal": "Scientific Reports",
+      "stage": "Accepted manuscript",
+      "linkText": "Read the article",
+      "url": "https://www.nature.com/articles/s41598-026-85089-4"
     },
     {
       "title": "Cell-wall damage signals and disease resistance in soybean and wheat",
@@ -58,7 +72,7 @@
       "journal": "Frontiers in Plant Science",
       "stage": "Published",
       "linkText": "Read the article",
-      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1951298/pdf#page=1"
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1951298/full"
     },
     {
       "title": "Laboratory reduction of deoxynivalenol in simulated wheat storage",
@@ -172,6 +186,20 @@
       "stage": "Research network resource",
       "linkText": "Read the update",
       "url": "https://jovemsulnews.com.br/?noticias=fundacao-chapadao-detecta-foco-da-ferrugem-asiatica-em-parcela-de-pesquisa"
+    },
+    {
+      "title": "Ohio red crown rot seed-treatment field trial",
+      "date": "2026-12-22",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Red crown rot and seed-treatment field trials",
+      "priority": true,
+      "summary": "In one 2026 Delaware County trial under red crown rot pressure, two seed-treatment programs increased soybean yield over the base treatment. The Ohio State Extension team was still evaluating disease severity.",
+      "journal": "Ohio State University Extension via Ohio’s Country Journal",
+      "stage": "Extension update",
+      "linkText": "Read the update",
+      "url": "https://ocj.com/2026/12/red-crown-rot-in-ohio-yield-impact-diagnosis-and-management-for-2027/"
     },
     {
       "title": "How common ragweed affects corn germination and early growth",
