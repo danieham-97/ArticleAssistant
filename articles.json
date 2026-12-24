@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 23, 2026, 5:55 p.m. CST",
-  "coverage": "The December 13–23 review added one peer-reviewed field study from outside the designated journals. No new core or supplemental journal matches, original institutional updates, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles. Both Cambridge journals supplied Accepted Manuscripts, FirstView and current volumes. Both core Wiley journals supplied current issues. APS coverage used indexed First Look, Just Published and regular issues, with PubMed where available. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science advance listing, attempted RSS routes and exact-journal Crossref requests were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied Articles in Press and indexed regular issue listings. Phytopathology used indexed publisher listings and PubMed. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension and USDA ARS supplied public listings. Texas A&M AgriLife was checked through indexed material. Broader checks covered peer-reviewed journals, Extension and public crop research. The WeedServ publisher date, primary records for the barley head blight and wheat stripe mosaic candidates, and article-level links for the earlier cleavers and maize–soybean weed control candidates remain unverified.",
+  "checked": "December 23, 2026, 6:56 p.m. CST",
+  "coverage": "The December 13–23 review added one peer-reviewed journal article from outside the designated journals and replaced the cleavers entry’s journal listing with its article DOI. The new corn–soybean study’s online date and DOI were confirmed in bibliographic indexes. Its finer ACS publication stage could not be confirmed. No new core or supplemental journal matches, original institutional updates, or publication-stage upgrades were verified. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Both core Wiley journals supplied current issues. APS coverage used indexed First Look, Just Published and regular issues, with PubMed where available. Direct APS listings, core Wiley Early View, the separate Journal of Insect Science advance page, attempted RSS routes and exact-journal Crossref requests were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection used indexed Articles in Press and regular issue listings. Phytopathology used indexed publisher listings and PubMed. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension and USDA ARS supplied public listings. Minnesota Extension and Texas A&M AgriLife used indexed listings. Broader checks covered peer-reviewed journals, Extension and public crop research. The WeedServ publisher date and primary records for the barley head blight and wheat stripe mosaic candidates remain unverified.",
   "articles": [
     {
       "title": "Review of wheat resistance to Russian wheat aphid",
@@ -257,8 +257,8 @@
       "summary": "Lu et al. screened 24 cleavers collections from China’s Huang-Huai-Hai wheat region. In the populations compared, resistant plants broke down florasulam faster than susceptible plants. The researchers found no known mutation at the herbicide’s target site in the resistant population.",
       "journal": "Journal of Agricultural and Food Chemistry",
       "stage": "ASAP article",
-      "linkText": "Publisher listing",
-      "url": "https://pubs.acs.org/JAFC"
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1021/acs.jafc.6c09725"
     },
     {
       "title": "Field trials of nematode biocontrol for fall armyworm in corn",
@@ -329,6 +329,21 @@
       "stage": "Early View",
       "linkText": "Read the article",
       "url": "https://scijournals.onlinelibrary.wiley.com/doi/10.1002/ps.71604"
+    },
+    {
+      "title": "Thifensulfuron-methyl formulation for weed control in corn–soybean strips",
+      "date": "2026-12-22",
+      "crops": [
+        "corn",
+        "soybean"
+      ],
+      "topic": "Redroot pigweed and weed control in corn–soybean strips",
+      "priority": false,
+      "summary": "Liu et al. tested a biopolymer formulation of thifensulfuron-methyl in corn–soybean strip intercropping. The field trial reported about 94% weed control, although soybean still showed signs of physiological stress.",
+      "journal": "Journal of Agricultural and Food Chemistry",
+      "stage": "Published online",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1021/acs.jafc.6c12429"
     },
     {
       "title": "How common ragweed affects corn germination and early growth",
