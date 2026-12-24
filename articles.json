@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 24, 2026, 6:56 a.m. CST",
-  "coverage": "The December 13–24 review found one additional peer-reviewed journal article, first published December 11 and found in a follow-up search. No institutional additions, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles. Cambridge supplied Accepted Manuscripts, FirstView and latest volumes for both journals. Wiley supplied current issues for both core journals, with Recently Published listings available through search. APS coverage relied on journal-specific searches of First Look, Just Published and regular issues, supplemented by PubMed. Direct APS listings, core Wiley Early View, the separate Journal of Insect Science Advance page, attempted RSS routes, and exact-journal Crossref requests were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Phytopathology and Crop Protection relied on indexed publisher listings and article search, with incomplete coverage of Crop Protection Articles in Press. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension and USDA ARS supplied public listings. Texas A&M AgriLife relied on search fallback. Broader checks included peer-reviewed journals, Extension programs, research networks and public agencies.",
+  "checked": "December 24, 2026, 7:56 a.m. CST",
+  "coverage": "The December 13–24 review and follow-up searches found two peer-reviewed journal articles first dated December 10, one from a supplemental journal and one from a journal outside the source list. The cotton paper’s first online date is available from an index. No institutional additions, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles. Cambridge supplied Accepted Manuscripts, FirstView and latest volumes for both journals. Wiley supplied current issues and Recently Published listings for both journals. APS coverage used journal-specific searches of First Look, Just Published and regular issues, supplemented by PubMed searches. Direct APS listings, core Wiley Early View, the separate Journal of Insect Science Advance page, attempted RSS routes and exact-journal Crossref requests were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied volume 214, with indexed coverage of its issue list and partial Articles in Press coverage. Phytopathology relied on indexed publisher listings and journal-specific searches. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension and USDA ARS supplied public listings. Texas A&M AgriLife’s IPM page was readable and its Row Crops Newsletter relied on search. Broader checks covered peer-reviewed journals, Extension programs, research networks and public agencies. The first online date for a supplemental soybean looper paper could not be verified.",
   "articles": [
     {
       "title": "Bacillus-derived protein preparations and barley seedling disease",
@@ -2338,6 +2338,34 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1093/insilicoplants/diag033"
+    },
+    {
+      "title": "Nematode-resistant cotton and nematicides in Arkansas fields",
+      "date": "2026-12-10",
+      "crops": [
+        "cotton"
+      ],
+      "topic": "Root-knot and reniform nematodes and cultivar resistance",
+      "priority": false,
+      "summary": "Across five Arkansas field seasons, Sturdivant et al. found that the resistant cotton cultivar consistently reduced galling in southern root-knot nematode trials. Benefits were less consistent against reniform nematode, and nematicides rarely improved yield. December 10 is the indexed publication date.",
+      "journal": "Crop Protection",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1016/j.cropro.2026.108002"
+    },
+    {
+      "title": "Einkorn-derived root-lesion nematode resistance in bread wheat",
+      "date": "2026-12-10",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Root-lesion nematode and host resistance",
+      "priority": false,
+      "summary": "Sheedy et al. transferred resistance to the root-lesion nematode Pratylenchus thornei from two einkorn accessions into bread wheat breeding lines. The work identified resistant material for breeding, with the locations of the resistance factors still to be mapped.",
+      "journal": "Plant Pathology",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1111/ppa.70339"
     },
     {
       "title": "Italian ryegrass herbicide susceptibility in North Carolina",
