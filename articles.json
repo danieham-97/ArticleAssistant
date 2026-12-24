@@ -1,8 +1,22 @@
 {
   "mode": "public",
-  "checked": "December 24, 2026, 11:55 a.m. CST",
-  "coverage": "The December 13–24 review found one additional peer-reviewed article outside the designated journal list, a December 24 study on Fusarium and grain aphids in barley. No institutional additions, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles, including a public alternate Advance listing for Journal of Economic Entomology. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Both core Wiley journals supplied current issues and Recently Published listings. APS coverage used journal-specific searches of early and issue listings, supplemented by PubMed searches. Direct APS listings, both core Wiley Early View pages, the separate Journal of Insect Science Advance page, attempted RSS routes and exact-journal Crossref queries were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied volumes 213 and 214, with partial indexed coverage of Articles in Press. Phytopathology relied on indexed publisher listings and journal-specific searches. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, the Minnesota Extension December archive and USDA ARS supplied public listings. Texas A&M AgriLife relied on search fallback. Broader checks included peer-reviewed journals, Extension programs, research networks and public agencies. The supplemental soybean looper paper’s first online date remains unverified.",
+  "checked": "December 24, 2026, 1:56 p.m. CST",
+  "coverage": "The December 13–24 review added one peer-reviewed journal article from outside the designated list. No verified institutional additions, publication-stage upgrades, or link corrections were found. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Agronomy Journal supplied its current issue and Recently Published listing. Crop, Forage & Turfgrass Management supplied Recently Published and indexed issue coverage. APS coverage used journal-specific searches of early and issue listings and PubMed. Direct APS listings, direct core Wiley Early View, the separate Journal of Insect Science Advance listing, attempted RSS routes and exact-journal Crossref queries were unavailable. All three supplemental journals were checked. Pest Management Science supplied its current issue and indexed Early View coverage. Crop Protection supplied its issue index and search coverage of Articles in Press and recent volumes, with direct article and volume listings incomplete. Phytopathology was checked via indexed publisher listings and journal-specific searches. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, University of Minnesota Extension and USDA ARS supplied public listings or archives. Texas A&M AgriLife relied on search fallback. Broader checks covered peer-reviewed journals, Extension programs, research networks and public agencies. The original Rio Grande do Sul soybean scouting bulletin and the first online date of the Crop Protection soybean looper paper could not be verified.",
   "articles": [
+    {
+      "title": "Drone imagery for wheat streak mosaic virus detection in sweet corn",
+      "date": "2026-12-24",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Wheat streak mosaic virus diagnostics",
+      "priority": true,
+      "summary": "In sweet corn field trials, drone image models performed substantially worse when assessed against laboratory-confirmed infections. The study shows why diagnostic confirmation matters when evaluating imagery for scouting.",
+      "journal": "Smart Agricultural Technology",
+      "stage": "Journal Pre-proof",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1016/j.atech.2026.102854"
+    },
     {
       "title": "Bacillus-derived protein preparations and barley seedling disease",
       "date": "2026-12-24",
