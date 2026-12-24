@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 24, 2026, 8:56 a.m. CST",
-  "coverage": "The December 13–24 review found one additional peer-reviewed article from outside the designated journal list, a December 17 cotton aphid field study. No institutional additions, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Both core Wiley journals supplied current issues and Recently Published listings. APS coverage used journal-specific searches of First Look, Just Published and issue listings, plus PubMed searches. Direct APS listings, core Wiley Early View, the separate Journal of Insect Science Advance page, attempted RSS routes and exact-journal Crossref requests were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied volume 214 directly, with partial indexed coverage of issue lists and Articles in Press. Phytopathology relied on indexed publisher listings and article searches. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension and USDA ARS supplied public listings. Minnesota Extension and Texas A&M AgriLife relied on search fallback. Broader checks covered peer-reviewed journals, Extension programs, research networks and public agencies. The first online date for a supplemental soybean looper paper remains unverified.",
+  "checked": "December 24, 2026, 9:55 a.m. CST",
+  "coverage": "The December 13–24 review found one additional peer-reviewed journal article outside the designated list, first published December 15, on resistance to multiple corn diseases. No institutional additions, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Agronomy Journal supplied its current issue. The two core Wiley journals also had indexed recent and issue listings, although direct Crop, Forage & Turfgrass Management listings and both core Early View pages were unavailable. APS coverage used journal-specific searches of First Look, Just Published and issue listings, plus PubMed searches. Direct APS listings, the separate Journal of Insect Science Advance page, attempted RSS routes and exact-journal Crossref queries were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its Recently Published listing, with the current issue unavailable directly. Crop Protection supplied volumes 213 and 214, with partial coverage of Articles in Press through search. Phytopathology relied on indexed publisher listings and article searches. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension and USDA ARS supplied public listings. Minnesota Extension and Texas A&M AgriLife relied on search fallback. Broader checks included peer-reviewed journals, Extension programs, research networks and public agencies. The supplemental soybean looper paper’s first online date remains unverified.",
   "articles": [
     {
       "title": "Bacillus-derived protein preparations and barley seedling disease",
@@ -1857,6 +1857,20 @@
       "stage": "Extension update",
       "linkText": "Read the update",
       "url": "https://solutions.tennessee.edu/publication/W1448/"
+    },
+    {
+      "title": "A maize gene linked to resistance to leaf blights and fungal rots",
+      "date": "2026-12-15",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Foliar disease, stalk rot, ear rot, and host resistance",
+      "priority": true,
+      "summary": "Zhang et al. found that experimental maize lines with changes to the ZmFNSI-1 gene showed greater resistance to northern and southern leaf blight, stalk rot, and ear rot. The results identify a candidate for breeding maize with resistance to several diseases.",
+      "journal": "The Plant Journal",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1111/tpj.71294"
     },
     {
       "title": "Soybean pest surveillance in western Bahia",
