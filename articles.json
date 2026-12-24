@@ -1,8 +1,22 @@
 {
   "mode": "public",
-  "checked": "December 23, 2026, 11:55 p.m. CST",
-  "coverage": "The December 13–23 review found one new article from a peer-reviewed journal outside the named lists. No new core journal, supplemental journal, or institutional matches, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Both core Wiley journals supplied current issues. APS coverage used indexed First Look, Just Published and regular issues, with PubMed where available. Direct APS listings, core Wiley Early View, the separate Journal of Insect Science Advance page, attempted RSS routes and exact-journal Crossref requests were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied Articles in Press and volume 214, with the issue index checked through search. Phytopathology used indexed publisher listings and PubMed search. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension and USDA ARS supplied public listings. Minnesota Extension and Texas A&M AgriLife used indexed listings. Broader checks covered peer-reviewed journals, Extension programs, and public research agencies. The WeedServ first posting date remains index-only. The primary record for the barley head blight candidate and the exact ACS stage of the corn–soybean weed-control study remain unverified.",
+  "checked": "December 24, 2026, 12:55 a.m. CST",
+  "coverage": "The December 13–24 review found two new matches outside the named source lists, one peer-reviewed journal article and one Extension update. No new core or supplemental journal matches, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Both core Wiley journals supplied current issues. APS coverage used indexed First Look, Just Published and regular listings, with PubMed search. Direct APS listings, core Wiley Early View, the separate Journal of Insect Science Advance page, attempted RSS routes and exact-journal Crossref requests were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied the issue index and volume 214, with partial Articles in Press coverage through indexed listings. Phytopathology used indexed publisher listings and PubMed search. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension, Texas A&M AgriLife’s district IPM page and USDA ARS supplied public listings. The Texas Row Crops Newsletter and Minnesota December archive were checked through search. Broader checks covered peer-reviewed journals, Extension programs and public research agencies. The WeedServ first posting date remains index-only. The primary record for the barley head blight candidate and the exact ACS stage of the corn–soybean weed-control study remain unverified.",
   "articles": [
+    {
+      "title": "Bacillus-derived protein preparations and barley seedling disease",
+      "date": "2026-12-24",
+      "crops": [
+        "barley"
+      ],
+      "topic": "Seedling disease and biological control",
+      "priority": false,
+      "summary": "Barley seedlings treated with protein-rich preparations from a Bacillus subtilis biocontrol strain had lower disease incidence and greater biomass than untreated seedlings. The study did not establish field efficacy.",
+      "journal": "Microorganisms",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.mdpi.com/2076-2607/15/1/28"
+    },
     {
       "title": "Review of wheat resistance to Russian wheat aphid",
       "date": "2026-12-23",
@@ -1801,6 +1815,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.mdpi.com/2079-9292/15/24/5891"
+    },
+    {
+      "title": "Disease ratings from Tennessee’s 2026 soybean variety trials",
+      "date": "2026-12-15",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Soybean cyst nematode and foliar disease variety trials",
+      "priority": true,
+      "summary": "Tennessee’s 2026 soybean variety report includes foliar disease and yield data from three trial sites, with ratings for frogeye leaf spot, brown spot, and target spot. It also lists variety ratings for soybean cyst nematode HG Type 1.2.5.7.",
+      "journal": "University of Tennessee Institute of Agriculture",
+      "stage": "Extension update",
+      "linkText": "Read the update",
+      "url": "https://solutions.tennessee.edu/publication/W1448/"
     },
     {
       "title": "Soybean pest surveillance in western Bahia",
