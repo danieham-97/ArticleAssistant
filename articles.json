@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 24, 2026, 12:55 a.m. CST",
-  "coverage": "The December 13–24 review found two new matches outside the named source lists, one peer-reviewed journal article and one Extension update. No new core or supplemental journal matches, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Both core Wiley journals supplied current issues. APS coverage used indexed First Look, Just Published and regular listings, with PubMed search. Direct APS listings, core Wiley Early View, the separate Journal of Insect Science Advance page, attempted RSS routes and exact-journal Crossref requests were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied the issue index and volume 214, with partial Articles in Press coverage through indexed listings. Phytopathology used indexed publisher listings and PubMed search. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension, Texas A&M AgriLife’s district IPM page and USDA ARS supplied public listings. The Texas Row Crops Newsletter and Minnesota December archive were checked through search. Broader checks covered peer-reviewed journals, Extension programs and public research agencies. The WeedServ first posting date remains index-only. The primary record for the barley head blight candidate and the exact ACS stage of the corn–soybean weed-control study remain unverified.",
+  "checked": "December 24, 2026, 2:56 a.m. CST",
+  "coverage": "The December 13–24 review found one new match from a peer-reviewed journal outside the named lists. No new core journal, supplemental journal, or institutional matches, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Both core Wiley journals supplied current issues and Recently Published listings. APS coverage used indexed First Look, Just Published and regular listings, with PubMed search. Direct APS listings, core Wiley Early View, the separate Journal of Insect Science Advance page, attempted RSS routes and exact-journal Crossref requests were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied its issue index and volume 213, with partial coverage of Articles in Press and volume 214 through indexed listings. Phytopathology used indexed publisher listings and PubMed search. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, the Minnesota Extension December archive and USDA ARS supplied public listings. The Texas A&M AgriLife sources and Minnesota Extension homepage were checked through search. Broader checks included peer-reviewed journals, Extension programs and public research agencies. The linked CIMMYT maize disease trial data and the dated primary surveillance figures for the December 23 report on soybean rust in Paraná were unavailable. WeedServ’s first posting date remains index-only. The primary record for the barley head blight candidate and the exact ACS stage of the corn–soybean weed-control study remain unverified.",
   "articles": [
     {
       "title": "Bacillus-derived protein preparations and barley seedling disease",
@@ -1972,6 +1972,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://revistas.udenar.edu.co/index.php/rfacia/article/view/10122"
+    },
+    {
+      "title": "Wheat stripe rust resistance varies across pathogen isolates",
+      "date": "2026-12-14",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Stripe rust and host resistance",
+      "priority": true,
+      "summary": "Baig et al. found that wheat carrying the Yr7 resistance gene responded differently to different stripe rust isolates. The findings help explain why a wheat variety’s resistance can depend on the local rust population.",
+      "journal": "Nature Plants",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1038/s41477-026-02481-8"
     },
     {
       "title": "Common smut in Ethiopian grain and seed maize",
