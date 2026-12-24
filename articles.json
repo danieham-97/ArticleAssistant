@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 23, 2026, 7:56 p.m. CST",
-  "coverage": "The December 13–23 review added one peer-reviewed journal pre-proof from outside the designated journals. The publisher confirmed December 22 as its first online date. No new core or supplemental journal matches, original institutional updates, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Both core Wiley journals supplied current issues. APS coverage used indexed First Look, Just Published and regular issues, with PubMed where available. Direct APS listings, core Wiley Early View, the separate Journal of Insect Science advance page, attempted RSS routes and exact-journal Crossref requests were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied Articles in Press and a regular volume, with the issue index checked through search. Phytopathology used indexed publisher listings and PubMed. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension and USDA ARS supplied public listings. Minnesota Extension and Texas A&M AgriLife used indexed listings. Broader checks covered peer-reviewed journals, Extension and public crop research. The WeedServ first posting date remains index-only. The primary record for the barley head blight candidate and the exact ACS stage of the corn–soybean weed-control study remain unverified.",
+  "checked": "December 23, 2026, 8:55 p.m. CST",
+  "coverage": "The December 13–23 review added one core journal article released online ahead of print in the review window. Its first public posting was earlier. No new supplemental journal matches, original institutional updates, stage changes to existing entries, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Both core Wiley journals supplied current issues. APS coverage used indexed First Look, Just Published and regular issues, with PubMed where available. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science Advance page, attempted RSS routes and exact-journal Crossref requests were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied a readable regular volume, with its issue index and early listings checked through search. Phytopathology used indexed publisher listings and PubMed. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension and USDA ARS supplied public listings. Minnesota Extension and Texas A&M AgriLife used indexed listings. Broader checks included peer-reviewed journals, Extension networks and the International Plant Protection Convention’s December bulletin. The WeedServ first posting date remains index-only. The primary record for the barley head blight candidate and the exact ACS stage of the corn–soybean weed-control study remain unverified.",
   "articles": [
     {
       "title": "Review of wheat resistance to Russian wheat aphid",
@@ -2438,6 +2438,20 @@
       "stage": "Online ahead of print",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1094/PHYTO-04-26-0137-R"
+    },
+    {
+      "title": "Wheat stripe rust surveillance across five regions of Tibet",
+      "date": "2026-08-18",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Stripe rust and regional pathogen surveillance",
+      "priority": true,
+      "summary": "Geng et al. examined 312 wheat stripe rust isolates collected in 2025 across five wheat-growing regions of Tibet. Race composition and genetic diversity varied by region. APS first posted the study on August 18 and released it online ahead of print on December 14.",
+      "journal": "Plant Disease",
+      "stage": "Online ahead of print",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1094/PDIS-06-26-1186-RE"
     },
     {
       "title": "Wheat field screening for Septoria tritici blotch resistance in Ethiopia",
