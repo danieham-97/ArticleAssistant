@@ -1,8 +1,22 @@
 {
   "mode": "public",
-  "checked": "December 24, 2026, 1:56 p.m. CST",
-  "coverage": "The December 13–24 review added one peer-reviewed journal article from outside the designated list. No verified institutional additions, publication-stage upgrades, or link corrections were found. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Agronomy Journal supplied its current issue and Recently Published listing. Crop, Forage & Turfgrass Management supplied Recently Published and indexed issue coverage. APS coverage used journal-specific searches of early and issue listings and PubMed. Direct APS listings, direct core Wiley Early View, the separate Journal of Insect Science Advance listing, attempted RSS routes and exact-journal Crossref queries were unavailable. All three supplemental journals were checked. Pest Management Science supplied its current issue and indexed Early View coverage. Crop Protection supplied its issue index and search coverage of Articles in Press and recent volumes, with direct article and volume listings incomplete. Phytopathology was checked via indexed publisher listings and journal-specific searches. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, University of Minnesota Extension and USDA ARS supplied public listings or archives. Texas A&M AgriLife relied on search fallback. Broader checks covered peer-reviewed journals, Extension programs, research networks and public agencies. The original Rio Grande do Sul soybean scouting bulletin and the first online date of the Crop Protection soybean looper paper could not be verified.",
+  "checked": "December 24, 2026, 3:56 p.m. CST",
+  "coverage": "The December 13–24 review added one peer-reviewed journal review from outside the designated list. No verified institutional additions, publication-stage upgrades, or link corrections were found. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Both core Wiley journals supplied current issues and Recently Published listings. APS coverage used journal-specific searches of early and issue listings and PubMed. Direct APS listings, core Wiley Early View, the separate Journal of Integrated Pest Management Advance path and attempted exact-journal Crossref queries were unavailable. Publisher feeds supplied no additional verifiable coverage. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied Articles in Press, the issue index, and volumes 213 and 214. Phytopathology coverage used indexed publisher listings and PubMed. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, University of Minnesota Extension and USDA ARS supplied public listings or archives. Texas A&M AgriLife used search fallback. Broader checks included peer-reviewed journals, Extension programs, research networks and public agencies. The original Rio Grande do Sul soybean scouting bulletin remained unavailable. The soybean looper paper could be read on the Crop Protection site, but its first online date remained unverified.",
   "articles": [
+    {
+      "title": "Digital weed and pest management tools for cotton",
+      "date": "2026-12-24",
+      "crops": [
+        "cotton"
+      ],
+      "topic": "Digital weed control and pest scouting",
+      "priority": false,
+      "summary": "This review synthesizes cotton studies on weed detection, targeted spraying, and pest and disease monitoring. It identifies field testing across environments and comparisons with conventional spraying and scouting as priorities for judging practical value.",
+      "journal": "Smart Agricultural Technology",
+      "stage": "Journal Pre-proof",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1016/j.atech.2026.102871"
+    },
     {
       "title": "Drone imagery for wheat streak mosaic virus detection in sweet corn",
       "date": "2026-12-24",
