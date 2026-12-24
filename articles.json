@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 23, 2026, 8:55 p.m. CST",
-  "coverage": "The December 13–23 review added one core journal article released online ahead of print in the review window. Its first public posting was earlier. No new supplemental journal matches, original institutional updates, stage changes to existing entries, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Both core Wiley journals supplied current issues. APS coverage used indexed First Look, Just Published and regular issues, with PubMed where available. Direct APS listings, core Wiley Early View, a separate Journal of Insect Science Advance page, attempted RSS routes and exact-journal Crossref requests were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied a readable regular volume, with its issue index and early listings checked through search. Phytopathology used indexed publisher listings and PubMed. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension and USDA ARS supplied public listings. Minnesota Extension and Texas A&M AgriLife used indexed listings. Broader checks included peer-reviewed journals, Extension networks and the International Plant Protection Convention’s December bulletin. The WeedServ first posting date remains index-only. The primary record for the barley head blight candidate and the exact ACS stage of the corn–soybean weed-control study remain unverified.",
+  "checked": "December 23, 2026, 10:56 p.m. CST",
+  "coverage": "The December 13–23 review found one new match from a supplemental peer-reviewed journal and no verified publication-stage upgrades or link corrections. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Both core Wiley journals supplied current issues. APS coverage used indexed First Look, Just Published and regular issues, with PubMed where available. Direct APS listings, core Wiley Early View, the separate Journal of Insect Science Advance page, attempted RSS routes and exact-journal Crossref requests were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied volume 214 directly and had partial Articles in Press coverage through search and a secondary listing page. Phytopathology used indexed publisher listings and PubMed search. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension and USDA ARS supplied public listings. Minnesota Extension and Texas A&M AgriLife used indexed listings. Broader checks covered peer-reviewed journals, Extension programs and public research agencies. The WeedServ first posting date remains index-only. The primary record for the barley head blight candidate and the exact ACS stage of the corn–soybean weed-control study remain unverified.",
   "articles": [
     {
       "title": "Review of wheat resistance to Russian wheat aphid",
@@ -1527,6 +1527,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://researcherslinks.com/articles/integrated-weed-management-in-wheat-via-pre-emergence-herbicide-application-and-bermuda-grass-mulching"
+    },
+    {
+      "title": "Wild pig damage in corn fields in Argentina",
+      "date": "2026-12-16",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Wild pig damage and field assessment",
+      "priority": false,
+      "summary": "In a two-season study in San Luis, Argentina, Pinardi et al. estimated that wild pigs caused corn losses of 3.5% and 2.1% of production. Flattened plants accounted for most losses. December 16 is the indexed publication date.",
+      "journal": "Crop Protection",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1016/j.cropro.2026.108011"
     },
     {
       "title": "Pendimethalin effects on a cotton aphid parasitoid",
