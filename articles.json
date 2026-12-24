@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 23, 2026, 6:56 p.m. CST",
-  "coverage": "The December 13–23 review added one peer-reviewed journal article from outside the designated journals and replaced the cleavers entry’s journal listing with its article DOI. The new corn–soybean study’s online date and DOI were confirmed in bibliographic indexes. Its finer ACS publication stage could not be confirmed. No new core or supplemental journal matches, original institutional updates, or publication-stage upgrades were verified. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Both core Wiley journals supplied current issues. APS coverage used indexed First Look, Just Published and regular issues, with PubMed where available. Direct APS listings, core Wiley Early View, the separate Journal of Insect Science advance page, attempted RSS routes and exact-journal Crossref requests were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection used indexed Articles in Press and regular issue listings. Phytopathology used indexed publisher listings and PubMed. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension and USDA ARS supplied public listings. Minnesota Extension and Texas A&M AgriLife used indexed listings. Broader checks covered peer-reviewed journals, Extension and public crop research. The WeedServ publisher date and primary records for the barley head blight and wheat stripe mosaic candidates remain unverified.",
+  "checked": "December 23, 2026, 7:56 p.m. CST",
+  "coverage": "The December 13–23 review added one peer-reviewed journal pre-proof from outside the designated journals. The publisher confirmed December 22 as its first online date. No new core or supplemental journal matches, original institutional updates, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Both core Wiley journals supplied current issues. APS coverage used indexed First Look, Just Published and regular issues, with PubMed where available. Direct APS listings, core Wiley Early View, the separate Journal of Insect Science advance page, attempted RSS routes and exact-journal Crossref requests were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied Articles in Press and a regular volume, with the issue index checked through search. Phytopathology used indexed publisher listings and PubMed. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension and USDA ARS supplied public listings. Minnesota Extension and Texas A&M AgriLife used indexed listings. Broader checks covered peer-reviewed journals, Extension and public crop research. The WeedServ first posting date remains index-only. The primary record for the barley head blight candidate and the exact ACS stage of the corn–soybean weed-control study remain unverified.",
   "articles": [
     {
       "title": "Review of wheat resistance to Russian wheat aphid",
@@ -344,6 +344,20 @@
       "stage": "Published online",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1021/acs.jafc.6c12429"
+    },
+    {
+      "title": "Field comparison of wheat stripe mosaic resistance in southern Brazil",
+      "date": "2026-12-22",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Wheat stripe mosaic virus and cultivar resistance",
+      "priority": false,
+      "summary": "Nascimento et al. compared two wheat cultivars under natural disease pressure in one field season at Passo Fundo, Brazil. Embrapa 16 had milder symptoms and much less virus than BRS Guamirim. Grain weight did not differ significantly.",
+      "journal": "Physiological and Molecular Plant Pathology",
+      "stage": "In Press, Journal Pre-proof",
+      "linkText": "Read the article",
+      "url": "https://www.sciencedirect.com/science/article/pii/S088557652600620X"
     },
     {
       "title": "How common ragweed affects corn germination and early growth",
