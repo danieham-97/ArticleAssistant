@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 24, 2026, 2:56 a.m. CST",
-  "coverage": "The December 13–24 review found one new match from a peer-reviewed journal outside the named lists. No new core journal, supplemental journal, or institutional matches, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Both core Wiley journals supplied current issues and Recently Published listings. APS coverage used indexed First Look, Just Published and regular listings, with PubMed search. Direct APS listings, core Wiley Early View, the separate Journal of Insect Science Advance page, attempted RSS routes and exact-journal Crossref requests were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied its issue index and volume 213, with partial coverage of Articles in Press and volume 214 through indexed listings. Phytopathology used indexed publisher listings and PubMed search. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, the Minnesota Extension December archive and USDA ARS supplied public listings. The Texas A&M AgriLife sources and Minnesota Extension homepage were checked through search. Broader checks included peer-reviewed journals, Extension programs and public research agencies. The linked CIMMYT maize disease trial data and the dated primary surveillance figures for the December 23 report on soybean rust in Paraná were unavailable. WeedServ’s first posting date remains index-only. The primary record for the barley head blight candidate and the exact ACS stage of the corn–soybean weed-control study remain unverified.",
+  "checked": "December 24, 2026, 3:55 a.m. CST",
+  "coverage": "The December 13–24 review found one new priority article from a peer-reviewed journal outside the named lists. No new core journal, supplemental journal, or institutional matches, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Both core Wiley journals supplied current issues and Recently Published listings. APS coverage used indexed First Look, Just Published and regular listings, with PubMed search. Direct APS listings, core Wiley Early View, the separate Journal of Insect Science Advance page, attempted RSS routes and exact-journal Crossref requests were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied Articles in Press and volume 213 directly. Its issue index and volume 214 were checked through search. Phytopathology used indexed publisher listings and PubMed search. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension and USDA ARS supplied public listings. The Texas A&M AgriLife sources and Minnesota December archive were checked through search. Broader checks included peer-reviewed journals, Extension programs and public research agencies. The linked CIMMYT maize disease trial data and dated primary figures for the December 23 soybean rust report in Paraná were unavailable. WeedServ’s first posting date remains index-only. The primary record for the barley head blight candidate and the exact ACS stage of the corn–soybean weed-control study remain unverified.",
   "articles": [
     {
       "title": "Bacillus-derived protein preparations and barley seedling disease",
@@ -16,6 +16,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.mdpi.com/2076-2607/15/1/28"
+    },
+    {
+      "title": "Field trials for European corn borer control and mycotoxin reduction",
+      "date": "2026-12-24",
+      "crops": [
+        "corn"
+      ],
+      "topic": "European corn borer and mycotoxins",
+      "priority": true,
+      "summary": "In 2023–25 field trials, Dunđerski et al. found that both drone and ground insecticide applications reduced corn borer stalk damage and lowered fumonisins in the years they were detected. Biological control reduced ear damage, with results varying across years.",
+      "journal": "Agriculture",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.mdpi.com/2077-0472/17/1/20"
     },
     {
       "title": "Review of wheat resistance to Russian wheat aphid",
