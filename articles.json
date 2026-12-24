@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 23, 2026, 10:56 p.m. CST",
-  "coverage": "The December 13–23 review found one new match from a supplemental peer-reviewed journal and no verified publication-stage upgrades or link corrections. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Both core Wiley journals supplied current issues. APS coverage used indexed First Look, Just Published and regular issues, with PubMed where available. Direct APS listings, core Wiley Early View, the separate Journal of Insect Science Advance page, attempted RSS routes and exact-journal Crossref requests were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied volume 214 directly and had partial Articles in Press coverage through search and a secondary listing page. Phytopathology used indexed publisher listings and PubMed search. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension and USDA ARS supplied public listings. Minnesota Extension and Texas A&M AgriLife used indexed listings. Broader checks covered peer-reviewed journals, Extension programs and public research agencies. The WeedServ first posting date remains index-only. The primary record for the barley head blight candidate and the exact ACS stage of the corn–soybean weed-control study remain unverified.",
+  "checked": "December 23, 2026, 11:55 p.m. CST",
+  "coverage": "The December 13–23 review found one new article from a peer-reviewed journal outside the named lists. No new core journal, supplemental journal, or institutional matches, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Both core Wiley journals supplied current issues. APS coverage used indexed First Look, Just Published and regular issues, with PubMed where available. Direct APS listings, core Wiley Early View, the separate Journal of Insect Science Advance page, attempted RSS routes and exact-journal Crossref requests were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied Articles in Press and volume 214, with the issue index checked through search. Phytopathology used indexed publisher listings and PubMed search. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension and USDA ARS supplied public listings. Minnesota Extension and Texas A&M AgriLife used indexed listings. Broader checks covered peer-reviewed journals, Extension programs, and public research agencies. The WeedServ first posting date remains index-only. The primary record for the barley head blight candidate and the exact ACS stage of the corn–soybean weed-control study remain unverified.",
   "articles": [
     {
       "title": "Review of wheat resistance to Russian wheat aphid",
@@ -571,6 +571,20 @@
       "stage": "Agency report",
       "linkText": "Read the update",
       "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra/acompanhamento-das-lavouras-14-12-a-20-12-26/monitoramento-das-condicoes-das-lavouras"
+    },
+    {
+      "title": "Fungicide tolerance in the fungus that causes cotton Verticillium wilt",
+      "date": "2026-12-21",
+      "crops": [
+        "cotton"
+      ],
+      "topic": "Verticillium wilt and fungicide tolerance",
+      "priority": false,
+      "summary": "Liu et al. found that a fungal enzyme contributed to tebuconazole tolerance in Verticillium dahliae. A treatment aimed at reducing that tolerance improved fungicide performance and reduced wilt symptoms in cotton seedlings. Field efficacy remains unverified.",
+      "journal": "Nature Microbiology",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1038/s41564-026-02556-4"
     },
     {
       "title": "Experimental fungicide candidates for wheat take-all",
