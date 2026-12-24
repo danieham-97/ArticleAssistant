@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 24, 2026, 10:55 a.m. CST",
-  "coverage": "The December 13–24 review found two peer-reviewed wheat studies outside the designated journal list, both published December 24. No institutional additions, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles, with a public alternate Advance listing for Journal of Economic Entomology. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Both core Wiley journals supplied current issues. Agronomy Journal supplied Recently Published directly, and Crop, Forage & Turfgrass Management supplied it through search. APS coverage used journal-specific searches of early and issue listings, supplemented by PubMed searches. Direct APS listings, both core Wiley Early View pages, the separate Journal of Insect Science Advance page, attempted RSS routes and exact-journal Crossref requests were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and Recently Published, with its current issue unavailable directly. Crop Protection supplied its journal homepage, with partial indexed issue and Articles in Press coverage. Phytopathology relied on journal-specific searches and indexed publisher listings. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension and USDA ARS supplied public listings. Texas A&M AgriLife relied on search fallback. Broader checks included peer-reviewed journals, Extension programs, research networks and public agencies. The supplemental soybean looper paper’s first online date remains unverified.",
+  "checked": "December 24, 2026, 11:55 a.m. CST",
+  "coverage": "The December 13–24 review found one additional peer-reviewed article outside the designated journal list, a December 24 study on Fusarium and grain aphids in barley. No institutional additions, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles, including a public alternate Advance listing for Journal of Economic Entomology. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Both core Wiley journals supplied current issues and Recently Published listings. APS coverage used journal-specific searches of early and issue listings, supplemented by PubMed searches. Direct APS listings, both core Wiley Early View pages, the separate Journal of Insect Science Advance page, attempted RSS routes and exact-journal Crossref queries were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied volumes 213 and 214, with partial indexed coverage of Articles in Press. Phytopathology relied on indexed publisher listings and journal-specific searches. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, the Minnesota Extension December archive and USDA ARS supplied public listings. Texas A&M AgriLife relied on search fallback. Broader checks included peer-reviewed journals, Extension programs, research networks and public agencies. The supplemental soybean looper paper’s first online date remains unverified.",
   "articles": [
     {
       "title": "Bacillus-derived protein preparations and barley seedling disease",
@@ -58,6 +58,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.mdpi.com/2073-4395/17/1/26"
+    },
+    {
+      "title": "Bacillus and sweet flag oil against Fusarium and grain aphids",
+      "date": "2026-12-24",
+      "crops": [
+        "barley"
+      ],
+      "topic": "Fusarium, grain aphids, and biological control",
+      "priority": false,
+      "summary": "In laboratory tests, a Bacillus velezensis preparation combined with sweet flag oil suppressed growth of three Fusarium species, and sweet flag oil repelled grain aphids. The bacterial preparation alone gave the greatest fresh barley biomass in greenhouse tests. Field efficacy remains unverified.",
+      "journal": "Molecules",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.mdpi.com/1420-3049/32/1/45"
     },
     {
       "title": "Review of wheat resistance to Russian wheat aphid",
