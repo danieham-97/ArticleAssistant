@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 25, 2026, 3:56 p.m. CST",
-  "coverage": "The December 13–25 review added one supplemental peer-reviewed journal article from Pest Management Science. PubMed confirms the December 14 online-ahead-of-print date. The individual Wiley article page was unavailable. No new institutional items, publication-stage changes to existing entries, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues or latest articles for all four and direct Advance Articles for three. The separate Journal of Insect Science Advance listing was unavailable. Cambridge supplied Accepted Manuscripts, FirstView and the latest issues for both journals. Crop, Forage & Turfgrass Management supplied a current issue, and Agronomy Journal regular coverage used indexed publisher results. Both core Wiley Early View listings were unavailable directly. The three core APS journals used journal-specific publisher search and PubMed where available because direct early and regular listings were unavailable. Sampled RSS and exact-journal Crossref queries did not return usable results. All three supplemental journals were checked. Pest Management Science supplied current and Early View listings. Crop Protection supplied a secondary Articles in Press listing and indexed publisher results for regular coverage. Phytopathology used indexed early and regular listings and PubMed. All six designated institutional publishers were checked. Crop Protection Network, Iowa State Extension and Nebraska Extension supplied public listings. Minnesota Extension supplied its crop hub and indexed Crop News results. Texas A&M AgriLife supplied the South Texas IPM archive and indexed Texas Row Crops results. USDA ARS used its public research and news hubs plus indexed publications and research pages because its latest and archive listings were unavailable. Broader checks included journals, land-grant Extension, research networks and agencies. The first-online dates of the Crop Protection soybean looper and French precision herbicide trials and the original December 23 Rio Grande do Sul soybean bulletin remain unverified.",
+  "checked": "December 25, 2026, 4:56 p.m. CST",
+  "coverage": "The December 13–25 review added two peer-reviewed wheat studies, one from supplemental journal Pest Management Science and one from Journal of Plant Registrations. Wiley confirmed the December 17 publication date and issue assignment for the Hessian fly paper. PubMed confirmed the December 15 online-ahead-of-print date for the crown rot paper. No new institutional items, publication-stage changes to existing entries, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues or latest articles for all four and direct Advance Articles for Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology. Journal of Insect Science used the latest issue and publisher search because the separate early listing was unavailable. Cambridge supplied Accepted Manuscripts, FirstView and the latest volumes for both journals. Core Wiley used indexed publisher issue and article results because direct early and current routes were unavailable. The three APS core journals used journal-specific publisher search, supplemented by PubMed where applicable, because direct early and regular listings were unavailable. Sampled RSS routes and exact-journal Crossref fallbacks were unavailable. All three supplemental journals were checked. Pest Management Science supplied direct Early View and the current issue. Crop Protection supplied direct Articles in Press and its latest volume listing. Phytopathology used indexed early and regular listings and PubMed. All six designated institutional publishers were checked. Crop Protection Network, Iowa State Extension and Nebraska Extension supplied public listings. Minnesota Extension used its crop hub and indexed Crop News results after its monthly archive was unavailable. Texas A&M AgriLife used the South Texas IPM archive and indexed Field Crop IPM and Texas Row Crops results. USDA ARS used its publication finder and indexed research pages because its latest and news archive listings were unavailable. Broader checks included journals, land-grant Extension, research networks and public agencies. The first-online dates of the Crop Protection soybean looper and French precision herbicide trials and the original December 23 Rio Grande do Sul soybean bulletin remain unverified.",
   "articles": [
     {
       "title": "Bacterial blend suppresses barley root rot in controlled tests",
@@ -1499,6 +1499,20 @@
       "url": "https://doi.org/10.19159/tutad.1997304"
     },
     {
+      "title": "Bread wheat lines resistant to a Texas Hessian fly population",
+      "date": "2026-12-17",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Hessian fly and host resistance",
+      "priority": false,
+      "summary": "A screen of 94 bread wheat accessions identified 32 with at least moderate resistance to a Hessian fly population from Milam County, Texas. Eleven were rated highly resistant. The results identify candidates for breeding and apply to the tested fly population.",
+      "journal": "Journal of Plant Registrations",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1002/plr2.70088"
+    },
+    {
       "title": "Review assesses RNA interference for fungal disease control in field crops",
       "date": "2026-12-16",
       "crops": [
@@ -2058,6 +2072,20 @@
       "stage": "Early View",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1002/ps.71584"
+    },
+    {
+      "title": "Fungicide cross-resistance in the wheat crown rot pathogen",
+      "date": "2026-12-15",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Fusarium crown rot and fungicide sensitivity",
+      "priority": true,
+      "summary": "In laboratory tests, reduced sensitivity to one fungicide coincided with reduced sensitivity to others in the same class in the fungus that causes wheat crown rot. The findings can inform resistance monitoring. Field control was outside the study’s scope.",
+      "journal": "Pest Management Science",
+      "stage": "Online ahead of print",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1002/ps.71582"
     },
     {
       "title": "Soybean pest surveillance in western Bahia",
