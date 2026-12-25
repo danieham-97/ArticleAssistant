@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 25, 2026, 9:56 a.m. CST",
-  "coverage": "The December 13–25 review added one peer-reviewed wheat aphid study from Pest Management Science and confirmed the publisher’s Just Published designation for the existing Plant Disease wheat Septoria entry. No institutional additions or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues or latest listings and Advance Articles for three journals. The separate Journal of Insect Science Advance listing was unavailable. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. The two core Wiley journals supplied current issues and Recently Published coverage, including indexed results for Agronomy Journal. Direct core Wiley Early View listings were unavailable. Plant Disease and Plant Health Progress used indexed publisher first-look and published listings. PhytoFrontiers used journal-specific public search. PubMed was checked for APS records where indexed. Direct APS early and regular listings, sampled RSS feeds and the exact-journal Crossref queries were unavailable. All three supplemental journals were checked. Pest Management Science supplied its current issue, indexed Early View and a direct article record. Crop Protection supplied a current volume and indexed publisher search, with direct Articles in Press unavailable. Phytopathology used journal-specific web and PubMed search with direct listings unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension and USDA ARS supplied public listings or archives. Minnesota Extension supplied its crop-production hub and indexed Crop News entries. Texas A&M AgriLife supplied its South Texas IPM audio archive and indexed Texas Row Crops results. Broader checks covered peer-reviewed journals, Extension programs, research networks and public agencies. First online dates for the Crop Protection soybean looper and French precision herbicide trials, and the source release for the December 23 Rio Grande do Sul soybean bulletin, remain unverified.",
+  "checked": "December 25, 2026, 10:56 a.m. CST",
+  "coverage": "The December 13–25 review added one original agency guidance update from the Rio Grande do Sul Secretariat of Agriculture. No new journal articles, publication-stage changes or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues or latest listings and Advance Articles for three journals. The separate Journal of Insect Science Advance listing was unavailable. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. The two core Wiley journals supplied regular content through current issues or Recently Published, including indexed material. Direct Early View and sampled RSS paths were unavailable. Direct APS listings were unavailable. Plant Disease and Plant Health Progress used indexed publisher listings, and PhytoFrontiers used journal-specific search and indexed article records. PubMed supplemented APS searches where indexed. Exact-journal Crossref queries were unavailable. All three supplemental journals were checked. Pest Management Science supplied its current issue and indexed Early View. Crop Protection supplied its issue index and indexed article records, with direct Articles in Press unavailable. Phytopathology used indexed publisher and PubMed results. All six designated institutional publishers were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension and USDA ARS supplied public listings or archives. Minnesota Extension supplied its crop-production hub and indexed Crop News results. Texas A&M AgriLife used the South Texas IPM audio archive and indexed Texas Row Crops results. Broader checks included peer-reviewed journals, Extension programs, research networks and public agencies. The first online dates of the Crop Protection soybean looper and French precision herbicide trials and the original December 23 Rio Grande do Sul soybean bulletin remain unverified.",
   "articles": [
     {
       "title": "Field survey detects barley yellow dwarf and wheat dwarf viruses in Konya wheat",
@@ -1482,6 +1482,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.19159/tutad.1997304"
+    },
+    {
+      "title": "Rio Grande do Sul issues summer scouting guidance for corn leafhoppers and stink bugs",
+      "date": "2026-12-16",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Corn leafhoppers, stink bugs, and summer scouting",
+      "priority": true,
+      "summary": "Rio Grande do Sul’s December agrometeorological bulletin identifies stink bugs and leafhoppers as priorities for summer corn scouting. With above-average rainfall forecast, it also advises regular disease checks in spring and summer crops, including attention to soilborne disease risk in wet fields.",
+      "journal": "Rio Grande do Sul Secretariat of Agriculture (COPAAERGS)",
+      "stage": "Agency report",
+      "linkText": "Read the update",
+      "url": "https://www.agricultura.rs.gov.br/el-nino-muito-forte-deve-marcar-safra-de-verao-no-rs"
     },
     {
       "title": "Brown stink bug and weed scouting in Mato Grosso do Sul soybeans",
