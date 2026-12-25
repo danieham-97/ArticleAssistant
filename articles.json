@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 25, 2026, 8:56 a.m. CST",
-  "coverage": "The December 13–25 review added three peer-reviewed studies from Selcuk Journal of Agriculture and Food Sciences, outside the standing list. No institutional additions, publication-stage changes or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues or latest listings and Advance Articles for three journals. The separate Journal of Insect Science Advance listing was unavailable. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. The two core Wiley journals supplied current issues, with indexed Recently Published coverage when needed. Direct Early View listings were unavailable for both. The three core APS journals used journal-specific web search and PubMed after direct early and regular listings were unavailable. Attempted RSS routes and exact-journal Crossref queries were unavailable. All three supplemental journals were checked. Pest Management Science supplied its current issue with indexed Early View coverage. Crop Protection supplied volume and issue listings with indexed Articles in Press coverage. Phytopathology used indexed publisher and PubMed results. All six designated institutional publishers were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension and USDA ARS supplied public listings or archives. Minnesota Extension used source-specific web search. Texas A&M AgriLife used its South Texas IPM audio archive and source-specific Texas Row Crops searches. Broader checks covered other peer-reviewed journals, Extension programs, research networks and public agencies. First online dates for the Crop Protection soybean looper and French precision herbicide trials, and the original December 23 Rio Grande do Sul soybean bulletin, remain unverified.",
+  "checked": "December 25, 2026, 9:56 a.m. CST",
+  "coverage": "The December 13–25 review added one peer-reviewed wheat aphid study from Pest Management Science and confirmed the publisher’s Just Published designation for the existing Plant Disease wheat Septoria entry. No institutional additions or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues or latest listings and Advance Articles for three journals. The separate Journal of Insect Science Advance listing was unavailable. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. The two core Wiley journals supplied current issues and Recently Published coverage, including indexed results for Agronomy Journal. Direct core Wiley Early View listings were unavailable. Plant Disease and Plant Health Progress used indexed publisher first-look and published listings. PhytoFrontiers used journal-specific public search. PubMed was checked for APS records where indexed. Direct APS early and regular listings, sampled RSS feeds and the exact-journal Crossref queries were unavailable. All three supplemental journals were checked. Pest Management Science supplied its current issue, indexed Early View and a direct article record. Crop Protection supplied a current volume and indexed publisher search, with direct Articles in Press unavailable. Phytopathology used journal-specific web and PubMed search with direct listings unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension and USDA ARS supplied public listings or archives. Minnesota Extension supplied its crop-production hub and indexed Crop News entries. Texas A&M AgriLife supplied its South Texas IPM audio archive and indexed Texas Row Crops results. Broader checks covered peer-reviewed journals, Extension programs, research networks and public agencies. First online dates for the Crop Protection soybean looper and French precision herbicide trials, and the source release for the December 23 Rio Grande do Sul soybean bulletin, remain unverified.",
   "articles": [
     {
       "title": "Field survey detects barley yellow dwarf and wheat dwarf viruses in Konya wheat",
@@ -1999,6 +1999,20 @@
       "url": "https://doi.org/10.1111/tpj.71294"
     },
     {
+      "title": "Laboratory study finds reduced wheat aphid survival and reproduction",
+      "date": "2026-12-15",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Wheat aphid and experimental control",
+      "priority": false,
+      "summary": "In laboratory tests on the wheat aphid Sitobion miscanthi, disrupting an aphid metabolic process reduced survival and reproduction. The study did not test control on wheat plants or in the field.",
+      "journal": "Pest Management Science",
+      "stage": "Early View",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1002/ps.71584"
+    },
+    {
       "title": "Soybean pest surveillance in western Bahia",
       "date": "2026-12-14",
       "crops": [
@@ -2743,7 +2757,7 @@
       "priority": true,
       "summary": "Field trials screened 160 bread wheat genotypes at two sites in northwestern Ethiopia over two seasons. About 18% showed resistance. APS first posted the study on July 30, and PubMed records the online-ahead-of-print release on December 15.",
       "journal": "Plant Disease",
-      "stage": "Online ahead of print",
+      "stage": "Just Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1094/PDIS-06-26-1147-RE"
     }
