@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 25, 2026, 12:56 p.m. CST",
-  "coverage": "The December 13–25 review added one University of Kentucky Extension update first published December 11 and picked up in its December 15 republication. The entry links to the original field observations. No new journal articles, publication-stage changes or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues or latest listings and direct Advance Articles for Journal of Integrated Pest Management and Environmental Entomology. Journal of Economic Entomology used indexed Advance Articles. The separate Journal of Insect Science Advance listing was unavailable. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. The two core Wiley journals used indexed regular listings with direct current issues and Early View unavailable. APS used indexed early and regular publisher material with direct listings unavailable. PubMed supplemented the searches. Sampled RSS routes and exact-journal Crossref queries were unavailable. All three supplemental journals were checked. Pest Management Science used indexed Early View and regular material. Crop Protection supplied its issue index and indexed Articles in Press and article results. Phytopathology used indexed First Look, regular publisher listings and PubMed. Direct early listings were unavailable for all three. All six designated institutional publishers were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension and Minnesota Extension supplied direct public listings. Texas A&M AgriLife used its South Texas IPM audio archive and indexed Texas Row Crops results. USDA ARS used indexed publications and Scientific Discoveries results because its central listings were unavailable. Broader checks included peer-reviewed journals, Extension programs, research networks and public agencies. The first online dates of the Crop Protection soybean looper and French precision herbicide trials and the original December 23 Rio Grande do Sul soybean bulletin remain unverified.",
+  "checked": "December 25, 2026, 1:55 p.m. CST",
+  "coverage": "The December 13–25 review added one peer-reviewed barley field trial found in the December 21 issue of ACS Agricultural Science & Technology. The entry retains the publisher’s December 4 first-online date. No institutional additions, publication-stage changes to existing entries or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues or latest articles for all four journals and direct Advance Articles for Journal of Integrated Pest Management, Journal of Economic Entomology and Environmental Entomology. The separate Journal of Insect Science Advance listing was unavailable. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. The Wiley journals used regular publisher listings or indexed issues, with direct Early View unavailable. The three core APS journals used indexed publisher material and PubMed where available because direct early and regular listings were unavailable. Sampled RSS routes and exact-journal Crossref queries were unavailable. All three supplemental journals were checked. Crop Protection supplied its issue index and main Articles in Press page. Pest Management Science supplied its current issue and indexed Early View. Phytopathology used indexed publisher and PubMed results because direct listings were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension and USDA ARS supplied public listings or archives. Texas A&M AgriLife used its South Texas IPM audio archive and indexed Texas Row Crops during gaps in direct access. Broader checks included peer-reviewed journals, Extension programs, research networks and public agencies. The first online dates of the Crop Protection soybean looper and French precision herbicide trials and the original December 23 Rio Grande do Sul soybean bulletin remain unverified.",
   "articles": [
     {
       "title": "Field survey detects barley yellow dwarf and wheat dwarf viruses in Konya wheat",
@@ -2750,6 +2750,20 @@
       "stage": "First Look",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1094/PDIS-04-26-0793-RE"
+    },
+    {
+      "title": "Barley field trial compares silicon and fungicide for Fusarium head blight",
+      "date": "2026-12-04",
+      "crops": [
+        "barley"
+      ],
+      "topic": "Fusarium head blight, foliar disease, and mycotoxins",
+      "priority": true,
+      "summary": "In a Brazilian barley field trial, both silicon amendment and fungicide reduced Fusarium head blight severity. Grain deoxynivalenol was highest in plots that received neither treatment. The researchers pooled grain samples by treatment, so the mycotoxin differences are descriptive.",
+      "journal": "ACS Agricultural Science & Technology",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1021/acsagscitech.6c00362"
     },
     {
       "title": "Iowa’s 2026 soybean foliar fungicide trials",
