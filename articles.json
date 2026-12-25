@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 25, 2026, 2:55 p.m. CST",
-  "coverage": "The December 13–25 review added one peer-reviewed Microorganisms study on barley root rot and biological control in cereals. No institutional additions, publication-stage changes to existing entries or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues or latest articles for all four and direct Advance Articles for three. The separate Journal of Insect Science Advance listing was unavailable. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Crop, Forage & Turfgrass Management supplied a current issue and Agronomy Journal supplied regular content from its home page and indexed current issue. Direct core Wiley Early View was unavailable. The three core APS journals used journal-specific publisher search results and PubMed where applicable because direct early and regular listings were unavailable. Sampled publisher RSS routes and exact-journal Crossref queries were unavailable. All three supplemental journals were checked. Pest Management Science supplied its current issue and direct Early View. Crop Protection and Phytopathology used indexed publisher early and regular listings, with PubMed also checked for Phytopathology. Direct listing access was unavailable for those two. All six designated institutional publishers were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension and USDA ARS supplied public listings or archives. Texas A&M AgriLife used the South Texas IPM audio archive and indexed Texas Row Crops results. Broader checks included peer-reviewed journals, Extension programs, research networks and public agencies. The first online dates of the Crop Protection soybean looper and French precision herbicide trials and the original December 23 Rio Grande do Sul soybean bulletin remain unverified.",
+  "checked": "December 25, 2026, 3:56 p.m. CST",
+  "coverage": "The December 13–25 review added one supplemental peer-reviewed journal article from Pest Management Science. PubMed confirms the December 14 online-ahead-of-print date. The individual Wiley article page was unavailable. No new institutional items, publication-stage changes to existing entries, or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues or latest articles for all four and direct Advance Articles for three. The separate Journal of Insect Science Advance listing was unavailable. Cambridge supplied Accepted Manuscripts, FirstView and the latest issues for both journals. Crop, Forage & Turfgrass Management supplied a current issue, and Agronomy Journal regular coverage used indexed publisher results. Both core Wiley Early View listings were unavailable directly. The three core APS journals used journal-specific publisher search and PubMed where available because direct early and regular listings were unavailable. Sampled RSS and exact-journal Crossref queries did not return usable results. All three supplemental journals were checked. Pest Management Science supplied current and Early View listings. Crop Protection supplied a secondary Articles in Press listing and indexed publisher results for regular coverage. Phytopathology used indexed early and regular listings and PubMed. All six designated institutional publishers were checked. Crop Protection Network, Iowa State Extension and Nebraska Extension supplied public listings. Minnesota Extension supplied its crop hub and indexed Crop News results. Texas A&M AgriLife supplied the South Texas IPM archive and indexed Texas Row Crops results. USDA ARS used its public research and news hubs plus indexed publications and research pages because its latest and archive listings were unavailable. Broader checks included journals, land-grant Extension, research networks and agencies. The first-online dates of the Crop Protection soybean looper and French precision herbicide trials and the original December 23 Rio Grande do Sul soybean bulletin remain unverified.",
   "articles": [
     {
       "title": "Bacterial blend suppresses barley root rot in controlled tests",
@@ -2215,6 +2215,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1038/s41477-026-02481-8"
+    },
+    {
+      "title": "Asian corn borer saliva weakens corn chemical defenses",
+      "date": "2026-12-14",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Asian corn borer and host defenses",
+      "priority": false,
+      "summary": "In laboratory tests, Su et al. found that Asian corn borer saliva triggered early defense signals in corn but reduced accumulation of a protective compound. The findings may inform resistance breeding. Field performance remains untested.",
+      "journal": "Pest Management Science",
+      "stage": "Online ahead of print",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1002/ps.71588"
     },
     {
       "title": "Common smut in Ethiopian grain and seed maize",
