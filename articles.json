@@ -1,8 +1,22 @@
 {
   "mode": "public",
-  "checked": "December 24, 2026, 3:56 p.m. CST",
-  "coverage": "The December 13–24 review added one peer-reviewed journal review from outside the designated list. No verified institutional additions, publication-stage upgrades, or link corrections were found. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Both core Wiley journals supplied current issues and Recently Published listings. APS coverage used journal-specific searches of early and issue listings and PubMed. Direct APS listings, core Wiley Early View, the separate Journal of Integrated Pest Management Advance path and attempted exact-journal Crossref queries were unavailable. Publisher feeds supplied no additional verifiable coverage. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied Articles in Press, the issue index, and volumes 213 and 214. Phytopathology coverage used indexed publisher listings and PubMed. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, University of Minnesota Extension and USDA ARS supplied public listings or archives. Texas A&M AgriLife used search fallback. Broader checks included peer-reviewed journals, Extension programs, research networks and public agencies. The original Rio Grande do Sul soybean scouting bulletin remained unavailable. The soybean looper paper could be read on the Crop Protection site, but its first online date remained unverified.",
+  "checked": "December 25, 2026, 12:55 a.m. CST",
+  "coverage": "The December 13–25 review verified one new peer-reviewed paper, on biological control of cotton leafworm. No publication-stage upgrades or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues and Advance or Latest Articles. The separate Journal of Insect Science Advance listing was unavailable. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Both core Wiley journals supplied current issues and recently published content. Their separate Early View listings were unavailable. The three core APS journals used journal-specific web search and PubMed because direct early and issue listings were unavailable. Attempted publisher RSS and exact-journal Crossref routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied public regular listings, with search fallback for Articles in Press and a direct article check. Phytopathology used indexed publisher and PubMed results. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension and USDA ARS supplied public listings or archives. Minnesota Extension and Texas A&M AgriLife used source-specific searches. Broader checks included peer-reviewed journals, Extension programs, research networks and public agencies. The Crop Protection soybean looper paper’s first online date, publisher date and stage for the indexed wheat stripe mosaic virus paper, and the original December 23 Rio Grande do Sul soybean bulletin remain unverified.",
   "articles": [
+    {
+      "title": "Nematode biocontrol against cotton leafworm",
+      "date": "2026-12-25",
+      "crops": [
+        "cotton"
+      ],
+      "topic": "Cotton leafworm and biological control",
+      "priority": false,
+      "summary": "In detached-leaf tests against cotton leafworm, nematodes applied in water caused higher larval mortality than any of the bead formulations. The yeast-containing beads performed best among the formulations. Efficacy on cotton plants and in fields remains untested.",
+      "journal": "Insects",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.mdpi.com/2075-4450/18/1/11"
+    },
     {
       "title": "Digital weed and pest management tools for cotton",
       "date": "2026-12-24",
