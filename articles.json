@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 25, 2026, 11:56 a.m. CST",
-  "coverage": "The December 13–25 review added one peer-reviewed review from Frontiers in Plant Science, outside the standing list. No new institutional updates, publication-stage changes or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues or latest listings and direct Advance Articles for Journal of Integrated Pest Management and Environmental Entomology. Journal of Economic Entomology used an indexed Advance Articles listing. The separate Journal of Insect Science Advance listing was unavailable. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. Both core Wiley journals supplied current issues. Direct core Wiley Early View and sampled RSS paths were unavailable. All three core APS journals used indexed publisher early and regular material because the direct listings were unavailable. PubMed supplemented the searches. Exact-journal Crossref queries were unavailable. All three supplemental journals were checked. Pest Management Science supplied its current issue and indexed Early View. Crop Protection supplied its issue index and indexed Articles in Press and article material. Phytopathology used indexed publisher First Look and regular listings plus PubMed. All six designated institutional publishers were checked. Crop Protection Network, Iowa State Extension and Nebraska Extension supplied public listings. Minnesota Extension used its crop-production hub and indexed Crop News. Texas A&M AgriLife used its South Texas IPM audio archive and indexed Texas Row Crops. USDA ARS used indexed publication and Scientific Discoveries results because direct central listings were unavailable. Broader checks included peer-reviewed journals, Extension programs, research networks and public agencies. First online dates for the Crop Protection soybean looper and French precision herbicide trials and the original December 23 Rio Grande do Sul soybean bulletin remain unverified.",
+  "checked": "December 25, 2026, 12:56 p.m. CST",
+  "coverage": "The December 13–25 review added one University of Kentucky Extension update first published December 11 and picked up in its December 15 republication. The entry links to the original field observations. No new journal articles, publication-stage changes or link corrections were verified. All 11 core journals were checked. Oxford supplied current issues or latest listings and direct Advance Articles for Journal of Integrated Pest Management and Environmental Entomology. Journal of Economic Entomology used indexed Advance Articles. The separate Journal of Insect Science Advance listing was unavailable. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest volumes. The two core Wiley journals used indexed regular listings with direct current issues and Early View unavailable. APS used indexed early and regular publisher material with direct listings unavailable. PubMed supplemented the searches. Sampled RSS routes and exact-journal Crossref queries were unavailable. All three supplemental journals were checked. Pest Management Science used indexed Early View and regular material. Crop Protection supplied its issue index and indexed Articles in Press and article results. Phytopathology used indexed First Look, regular publisher listings and PubMed. Direct early listings were unavailable for all three. All six designated institutional publishers were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension and Minnesota Extension supplied direct public listings. Texas A&M AgriLife used its South Texas IPM audio archive and indexed Texas Row Crops results. USDA ARS used indexed publications and Scientific Discoveries results because its central listings were unavailable. Broader checks included peer-reviewed journals, Extension programs, research networks and public agencies. The first online dates of the Crop Protection soybean looper and French precision herbicide trials and the original December 23 Rio Grande do Sul soybean bulletin remain unverified.",
   "articles": [
     {
       "title": "Field survey detects barley yellow dwarf and wheat dwarf viruses in Konya wheat",
@@ -2271,6 +2271,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1002/agg2.70501"
+    },
+    {
+      "title": "Kentucky field plots document corn earworm injury on a Bt hybrid",
+      "date": "2026-12-11",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Corn earworm and Bt trait selection",
+      "priority": true,
+      "summary": "University of Kentucky researchers found corn earworm in more than 90% of ears evaluated in 2026 research plots of one Bt hybrid at Princeton, Kentucky. Their update explains how to use the 2027 Bt trait table to check target pests, documented resistance and refuge requirements when choosing seed.",
+      "journal": "University of Kentucky Cooperative Extension",
+      "stage": "Extension update",
+      "linkText": "Read the update",
+      "url": "https://graincrops.mgcafe.uky.edu/articles/understanding-bt-corn-traits-guide-seed-selection-2027"
     },
     {
       "title": "Corn earworm insecticide susceptibility in Colorado and Florida",
