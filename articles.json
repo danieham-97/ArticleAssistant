@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 26, 2026, 5:56 a.m. CST",
-  "coverage": "The December 13–26 review found no verified new journal articles, institutional updates, or link corrections in the sources checked. Four existing Pest Management Science entries were updated to Wiley’s Early View stage after the publisher listed their online Versions of Record. Their first-online dates were December 11, 14, and 15. All 11 core journals were checked. The four Oxford journals supplied direct current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology also supplied direct Advance listings. Journal of Insect Science supplied Latest Articles on its homepage, with indexed searches for the inaccessible Advance route. Weed Science and Weed Technology supplied direct Accepted Manuscripts, FirstView, and latest-volume listings. Crop, Forage & Turfgrass Management and Agronomy Journal supplied direct current issues, with indexed searches for inaccessible Early View routes. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed early and regular listings and article records, including PubMed where available, because direct APS listings were unavailable. Sampled RSS and exact-journal Crossref routes did not supply usable records for the gaps. All three supplemental journals were checked. Pest Management Science supplied direct Early View and current-issue listings, plus indexed results for its second Early View page. Crop Protection supplied a direct Articles in Press listing and indexed coverage of its inaccessible recent volumes. Phytopathology used indexed early and regular listings and article records. All six designated institutional publishers were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension, and USDA ARS supplied direct listings or archives. Minnesota’s monthly archive was accessible while its blog homepage was unavailable. Texas A&M AgriLife used indexed Field Crop Entomology and Texas Row Crops material because direct listings were unavailable. Broader checks included journals, land-grant Extension, research networks, and public agencies. The original December 23 Rio Grande do Sul soybean bulletin remains unverified.",
+  "checked": "December 26, 2026, 6:55 a.m. CST",
+  "coverage": "The December 13–26 review added two earlier ARVALIS resources discovered in the broader search. The spring 2027 winter wheat and winter barley guides were first posted on December 9 and 11, respectively. No other new articles, institutional updates, publication-stage changes, or link corrections were verified. All 11 core journals were checked. The four Oxford journals supplied direct current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology also supplied direct Advance listings. Journal of Insect Science supplied Latest Articles on its homepage, with indexed searches for its inaccessible Advance route. Weed Science and Weed Technology supplied direct Accepted Manuscripts, FirstView, and latest-volume listings. Crop, Forage & Turfgrass Management and Agronomy Journal supplied direct current issues, with indexed searches for inaccessible Early View routes. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed early and regular listings or article records, with PubMed where applicable, because direct APS listings were unavailable. Sampled RSS and exact-journal Crossref routes did not supply usable records for the remaining gaps. All three supplemental journals were checked. Pest Management Science supplied direct Early View and current-issue listings. Crop Protection supplied a recent direct volume and an alternate Articles in Press page, with indexed coverage for inaccessible routes. Phytopathology used indexed early and regular listings and article records. All six designated institutional publishers were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS supplied direct listings or archives. Minnesota Extension used its crop hub and indexed crop news because the blog and monthly archive were unavailable. Texas A&M AgriLife used indexed Field Crop Entomology and Texas Row Crops material because direct listings were unavailable. Broader checks included journals, land-grant Extension, research networks, and public agencies. The original December 23 Rio Grande do Sul soybean bulletin remains unverified.",
   "articles": [
     {
       "title": "Bacterial blend suppresses barley root rot in controlled tests",
@@ -2540,6 +2540,20 @@
       "url": "https://doi.org/10.1080/03601234.2026.2775975"
     },
     {
+      "title": "ARVALIS 2027 spring protection guides for winter barley",
+      "date": "2026-12-11",
+      "crops": [
+        "barley"
+      ],
+      "topic": "Foliar disease and spring pest management guidance",
+      "priority": true,
+      "summary": "ARVALIS used results from the 2025–26 season to update spring management guidance for winter barley across six French regions. The guides cover late-winter weed control and management of net blotch, scald, dwarf leaf rust, powdery mildew, and Ramularia leaf spot.",
+      "journal": "ARVALIS",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "url": "https://www.arvalis.fr/infos-techniques/orges-dhiver-reussir-ses-interventions-de-printemps-en-2027"
+    },
+    {
       "title": "Cotton thrips, variety, and acephate",
       "date": "2026-12-10",
       "crops": [
@@ -2765,6 +2779,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1093/ee/nvag133"
+    },
+    {
+      "title": "ARVALIS 2027 spring protection guides for winter wheat",
+      "date": "2026-12-09",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Foliar disease, weeds, and spring pest management guidance",
+      "priority": true,
+      "summary": "ARVALIS published region-specific spring guidance for winter wheat in France based on 2025–26 trials. The guides cover late-winter weed control, spring insect management, and disease strategies for eyespot, Septoria, stripe and leaf rust, powdery mildew, and Fusarium diseases.",
+      "journal": "ARVALIS",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "url": "https://www.arvalis.fr/infos-techniques/reussir-ses-interventions-de-printemps-en-2027-sur-ble"
     },
     {
       "title": "First report of soybean red crown rot in Ohio",
