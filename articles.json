@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 26, 2026, 2:55 a.m. CST",
-  "coverage": "The December 13–26 review added one core journal article, a first report of Fusarium head blight in highland barley. The date and stage came from indexed publication metadata because the publisher’s article page was unavailable. The sources checked yielded no verified supplemental articles, institutional updates, publication-stage changes, or link corrections. All 11 core journals were checked. The four Oxford journals supplied direct current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied direct Advance listings. The separate Journal of Insect Science Advance route was unavailable and used indexed searches. Weed Science and Weed Technology supplied direct Accepted Manuscripts, FirstView, and latest-volume listings. Crop, Forage & Turfgrass Management and Agronomy Journal supplied direct current issues, with indexed searches for their inaccessible Early View routes. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed listings or article records, with PubMed where available, because direct APS early and regular listings were inaccessible. Sampled publisher RSS and exact-journal Crossref routes for those gaps did not return usable records. All three supplemental journals were checked. Pest Management Science supplied direct Early View and regular listings. Crop Protection and Phytopathology used indexed early and regular listings or article records because direct listings were unavailable. All six designated institutional publishers were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS supplied direct listings or archives. Minnesota Extension used its crop hub and indexed crop news because its blog and monthly archive were unavailable. Texas A&M AgriLife used indexed Field Crop Entomology and Texas Row Crops material because the direct routes were unavailable. Broader checks included peer-reviewed journals, land-grant Extension, research networks, and public agencies. The original December 23 Rio Grande do Sul soybean bulletin remains unverified.",
+  "checked": "December 26, 2026, 5:56 a.m. CST",
+  "coverage": "The December 13–26 review found no verified new journal articles, institutional updates, or link corrections in the sources checked. Four existing Pest Management Science entries were updated to Wiley’s Early View stage after the publisher listed their online Versions of Record. Their first-online dates were December 11, 14, and 15. All 11 core journals were checked. The four Oxford journals supplied direct current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology also supplied direct Advance listings. Journal of Insect Science supplied Latest Articles on its homepage, with indexed searches for the inaccessible Advance route. Weed Science and Weed Technology supplied direct Accepted Manuscripts, FirstView, and latest-volume listings. Crop, Forage & Turfgrass Management and Agronomy Journal supplied direct current issues, with indexed searches for inaccessible Early View routes. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed early and regular listings and article records, including PubMed where available, because direct APS listings were unavailable. Sampled RSS and exact-journal Crossref routes did not supply usable records for the gaps. All three supplemental journals were checked. Pest Management Science supplied direct Early View and current-issue listings, plus indexed results for its second Early View page. Crop Protection supplied a direct Articles in Press listing and indexed coverage of its inaccessible recent volumes. Phytopathology used indexed early and regular listings and article records. All six designated institutional publishers were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension, and USDA ARS supplied direct listings or archives. Minnesota’s monthly archive was accessible while its blog homepage was unavailable. Texas A&M AgriLife used indexed Field Crop Entomology and Texas Row Crops material because direct listings were unavailable. Broader checks included journals, land-grant Extension, research networks, and public agencies. The original December 23 Rio Grande do Sul soybean bulletin remains unverified.",
   "articles": [
     {
       "title": "Bacterial blend suppresses barley root rot in controlled tests",
@@ -2097,7 +2097,7 @@
       "priority": true,
       "summary": "In laboratory tests, reduced sensitivity to one fungicide coincided with reduced sensitivity to others in the same class in the fungus that causes wheat crown rot. The findings can inform resistance monitoring. Field control was outside the study’s scope.",
       "journal": "Pest Management Science",
-      "stage": "Online ahead of print",
+      "stage": "Early View",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1002/ps.71582"
     },
@@ -2268,7 +2268,7 @@
       "priority": false,
       "summary": "In laboratory tests, Su et al. found that Asian corn borer saliva triggered early defense signals in corn but reduced accumulation of a protective compound. The findings may inform resistance breeding. Field performance remains untested.",
       "journal": "Pest Management Science",
-      "stage": "Online ahead of print",
+      "stage": "Early View",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1002/ps.71588"
     },
@@ -2282,7 +2282,7 @@
       "priority": false,
       "summary": "Disrupting a developmental gene in laboratory bean bugs impaired molting and reproduction. Young nymphs showed developmental effects after feeding, while adults showed little response. The study did not establish control in soybean fields.",
       "journal": "Pest Management Science",
-      "stage": "Online ahead of print",
+      "stage": "Early View",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1002/ps.71572"
     },
@@ -2381,7 +2381,7 @@
       "priority": true,
       "summary": "Twaibu et al. found reduced susceptibility to bifenthrin and chlorantraniliprole in laboratory tests of corn earworms from Colorado and Florida sweet corn fields. The study also found evidence of migration into Colorado. Field control was outside the study’s scope.",
       "journal": "Pest Management Science",
-      "stage": "Ahead of print",
+      "stage": "Early View",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1002/ps.71549"
     },
