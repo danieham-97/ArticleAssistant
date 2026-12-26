@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 25, 2026, 8:56 p.m. CST",
-  "coverage": "The December 13–25 review found no verified new matches in the sources checked. Plant Health Progress identifies October 29 as the First Look date for the Minnesota soybean white mold screening study and December 16 as the date it reached Just Published. The existing entry now uses the October 29 first-online date and the publisher’s current stage. No link corrections were verified. All 11 core journals were checked. All four Oxford journals supplied current issues or latest articles, and Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied direct Advance listings. The separate Journal of Insect Science Advance route was unavailable. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest-volume listings. Crop, Forage & Turfgrass Management supplied a direct current issue, and Agronomy Journal’s current issue was checked through indexed results. Direct Early View routes for both core Wiley journals were unavailable. The three core APS journals used journal-specific indexed early and regular listings, article records, and PubMed where applicable because direct listings were unavailable. Sampled public RSS and exact-journal Crossref queries were unavailable. All three supplemental journals were checked. Pest Management Science supplied a direct current issue and indexed Early View results. Crop Protection supplied a secondary Articles in Press route and the March volume. Phytopathology used indexed early and regular listings and PubMed. All six designated institutional publishers were checked. Crop Protection Network, Iowa State Extension and Nebraska Extension supplied direct listings. Minnesota Extension used its crop hub and indexed news because the blog and monthly archive were unavailable. Texas A&M AgriLife used the South Texas IPM archive and indexed program and newsletter results. USDA ARS relied on indexed official project and research listings because its direct publication and archive routes were unavailable. Broader checks included journals, land-grant Extension, public agencies, and research networks. A recent first-online date was not verified for the Crop Protection looper or French precision herbicide candidates. The original December 23 Rio Grande do Sul soybean bulletin remains unverified.",
+  "checked": "December 25, 2026, 9:55 p.m. CST",
+  "coverage": "The December 13–25 review added one institutional Extension update. UF/IFAS reported preliminary cotton jassid scouting findings in Florida and Georgia on December 23. No new journal articles, changes to existing publication stages, or link corrections were verified. All 11 core journals were checked. All four Oxford journals supplied a current issue or latest articles. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied direct Advance listings. The separate Journal of Insect Science Advance route was unavailable. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest-volume listings. Crop, Forage & Turfgrass Management supplied a current issue. Agronomy Journal used indexed current-issue results. Direct Early View listings for both core Wiley journals were unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed early and regular publisher listings, journal-specific article records and PubMed where applicable because direct APS listings were unavailable. Sampled publisher RSS and exact-journal Crossref fallbacks did not return usable results. All three supplemental journals were checked. Pest Management Science supplied a current issue via an alternate publisher URL and indexed Early View results. Crop Protection supplied a direct regular volume and indexed Articles in Press results. Phytopathology used indexed early and regular publisher listings and PubMed. All six designated institutional publishers were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS supplied direct listings or archives. Minnesota Extension used its crop hub and indexed news because direct blog and archive access was unavailable. Texas A&M AgriLife used the South Texas IPM archive and indexed program and newsletter results. Broader checks included journals, Extension, research networks, and public agencies. The original December 23 Rio Grande do Sul soybean bulletin and recent first-online dates for the Crop Protection looper and French precision herbicide candidates remain unverified.",
   "articles": [
     {
       "title": "Bacterial blend suppresses barley root rot in controlled tests",
@@ -314,6 +314,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.2015597/full"
+    },
+    {
+      "title": "UF/IFAS reports preliminary cotton jassid scouting in Florida and Georgia",
+      "date": "2026-12-23",
+      "crops": [
+        "cotton"
+      ],
+      "topic": "Cotton jassid and field surveillance",
+      "priority": false,
+      "summary": "UF/IFAS reported preliminary findings from a six-farm survey of the two-spot cotton leafhopper, also called the cotton jassid, in Florida and Georgia. Researchers found the insect on peppers, an unexpected detection in their survey of plants that may harbor the cotton pest. The survey is ongoing.",
+      "journal": "University of Florida Institute of Food and Agricultural Sciences",
+      "stage": "Extension update",
+      "linkText": "Read the update",
+      "url": "https://blogs.ifas.ufl.edu/news/2026/12/23/uf-ifas-researchers-race-to-track-new-cotton-pest/"
     },
     {
       "title": "Cell-wall damage signals and disease resistance in soybean and wheat",
