@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 26, 2026, 11:55 a.m. CST",
-  "coverage": "The December 13–26 review added one peer-reviewed article from outside the named journals, a December 17 review in Crops on nematode and fungal disease complexes. No other new articles, institutional updates, stage changes, or link corrections were verified. All 11 core journals were checked. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied its homepage Latest Articles and indexed records because its Advance page was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and latest-issue listings. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and used journal-specific search for unavailable Early View pages. Plant Disease, Plant Health Progress, and PhytoFrontiers were checked through indexed publisher listings or article records, with PubMed where available, because direct APS listings were unavailable. Sampled RSS and exact-journal Crossref routes did not supply usable records for the access gaps. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied Articles in Press and indexed issue results because direct issue listings were unavailable. Phytopathology was checked through indexed APS listings and article records, including PubMed. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS supplied direct listings or archives. Minnesota Extension supplied its crop hub and indexed news because its crop blog and monthly archive were unavailable. Texas A&M AgriLife supplied its Extension Entomology homepage and indexed results for its unavailable regional listings. Broader checks covered journals, Extension programs, public agencies, and research networks. The original December 23 Rio Grande do Sul soybean bulletin remains unverified.",
+  "checked": "December 26, 2026, 12:56 p.m. CST",
+  "coverage": "The December 13–26 review added one peer-reviewed article from outside the named journals, a December 13 study in Plant, Cell & Environment on adult-plant stripe rust resistance in wheat. PubMed supplied the first online date and ahead-of-print stage because the individual Wiley article page was unavailable. No other articles, institutional updates, stage changes, or corrected links were verified. All 11 core journals were checked. The four Oxford journals supplied direct current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied its homepage Latest Articles and indexed records because its Advance page was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and latest issues. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues, with journal-specific searches for unavailable Early View pages. Plant Disease, Plant Health Progress, and PhytoFrontiers were checked through indexed publisher listings or article records and PubMed where available because direct APS listings were unavailable. Sampled publisher RSS and exact-journal Crossref routes did not return usable records for the access gaps. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied Articles in Press, with indexed issue results because direct issue pages were unavailable. Phytopathology was checked through indexed APS listings and records, including PubMed. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS supplied direct listings or archives. Minnesota Extension supplied its crop hub and indexed news because its crop blog and monthly archive were unavailable. Texas A&M AgriLife supplied its Extension Entomology homepage and indexed results for unavailable regional listings. Broader checks covered journals, Extension programs, public agencies, and research networks. The original December 23 Rio Grande do Sul soybean bulletin remains unverified.",
   "articles": [
     {
       "title": "Review of jasmonate-related defenses against crop pests and diseases",
@@ -2317,6 +2317,20 @@
       "stage": "Early View",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1002/ps.71572"
+    },
+    {
+      "title": "Wheat stripe rust resistance across six field environments",
+      "date": "2026-12-13",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Stripe rust and adult-plant resistance",
+      "priority": true,
+      "summary": "Sharma et al. evaluated 5,618 wheat accessions for adult-plant stripe rust resistance across six field environments at three Indian sites. They found 28 genetic markers associated with resistance in at least two environments, two of which were detected in four environments. These markers give breeders candidates for follow-up validation.",
+      "journal": "Plant, Cell & Environment",
+      "stage": "Online ahead of print",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1111/pce.71120"
     },
     {
       "title": "Common smut in Ethiopian grain and seed maize",
