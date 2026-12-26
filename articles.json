@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 26, 2026, 8:55 a.m. CST",
-  "coverage": "The December 13–26 review added one peer-reviewed article from outside the core and supplemental lists. The sources checked yielded no other verified articles, institutional updates, publication-stage changes, or link corrections. All 11 core journals were checked. All four Oxford journals supplied direct current issues. Journal of Integrated Pest Management and Environmental Entomology supplied direct Advance listings. Journal of Economic Entomology supplied an alternate Advance listing and indexed individual records. Journal of Insect Science supplied its homepage Latest Articles, with indexed searches for its inaccessible Advance route. Weed Science and Weed Technology supplied direct Accepted Manuscripts, FirstView, and latest-volume listings. Crop, Forage & Turfgrass Management and Agronomy Journal supplied direct current issues, supplemented by indexed searches for inaccessible Early View routes. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed early and regular listings or article records, including PubMed when available, because direct APS listings were unavailable. Sampled publisher RSS and exact-journal Crossref routes did not supply usable records for the access gaps. All three supplemental journals were checked. Pest Management Science supplied direct Early View and current-issue listings. Crop Protection supplied a direct issue index and indexed early and recent-volume records because direct Articles in Press and volume routes were unavailable. Phytopathology used indexed early and regular listings or article records. All six designated institutional publishers were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS supplied direct listings or archives. Minnesota Extension used its crop hub and indexed crop news because the blog and monthly archive were unavailable. Texas A&M AgriLife used indexed Field Crop Entomology and Texas Row Crops material because its listings were unavailable. Broader checks included journals, land-grant Extension, research networks, and public agencies. The original December 23 Rio Grande do Sul soybean bulletin remains unverified.",
+  "checked": "December 26, 2026, 10:56 a.m. CST",
+  "coverage": "The December 13–26 review added one core journal article found through delayed indexing, a December 10 PhytoFrontiers report on soybean frogeye leaf spot. The sources checked yielded no other verified articles, institutional updates, stage changes, or link corrections. All 11 core journals were checked. Oxford current issues were available for all four journals. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles and indexed records because its Advance page was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and latest-issue listings. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues, with journal-specific search for unavailable Early View pages. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed APS listings and article records, plus PubMed where available, because direct APS listings were unavailable. Sampled publisher RSS and exact-journal Crossref routes did not return usable records for the gaps. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied Articles in Press and indexed issue records because direct issue listings were unavailable. Phytopathology used indexed APS listings and article records, including PubMed, because direct APS listings were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, and Nebraska Extension supplied direct listings. Minnesota Extension supplied its crop hub and indexed news because its crop blog and monthly archive were unavailable. Texas A&M AgriLife supplied its Extension Entomology homepage and indexed results for its unavailable regional listings. USDA ARS supplied an alternate news archive and indexed results because its latest publications page and primary archive route were unavailable. Broader searches covered peer-reviewed journals, Extension programs, public agencies, and research networks. The original December 23 Rio Grande do Sul soybean bulletin remains unverified.",
   "articles": [
     {
       "title": "Review of jasmonate-related defenses against crop pests and diseases",
@@ -2695,6 +2695,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1111/ppa.70339"
+    },
+    {
+      "title": "Reference genome for soybean frogeye leaf spot",
+      "date": "2026-12-10",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Frogeye leaf spot and foliar disease",
+      "priority": true,
+      "summary": "Parcon et al. published a reference genome for the fungus that causes soybean frogeye leaf spot using a strain collected from a symptomatic soybean leaf in Georgia. The resource supports future comparisons of pathogen populations and was released without field tests of disease control.",
+      "journal": "PhytoFrontiers",
+      "stage": "Just Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1094/PHYTOFR-09-26-0100-A"
     },
     {
       "title": "Italian ryegrass herbicide susceptibility in North Carolina",
