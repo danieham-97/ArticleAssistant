@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 26, 2026, 4:56 p.m. CST",
-  "coverage": "The December 13–26 review added two peer-reviewed studies from outside the named journals. A wider search found a December 7 wheat seed-treatment study and a November 26 corn foliar disease study that entered the SciELO collection December 14. No other articles, institutional updates, stage changes, or link corrections were verified. All 11 core journals were checked. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles and indexed results because its Advance page was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and latest issues. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues, with journal-specific searches for their unavailable Early View pages. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed APS listings or article records, including PubMed where available, because direct APS listings were unavailable. Sampled publisher RSS and exact-journal Crossref routes did not return usable records for the access gaps. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied Articles in Press and volume 214, with indexed results for inaccessible issue listings. Phytopathology used indexed APS listings and article records, including PubMed. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS supplied direct listings or archives. Minnesota Extension supplied its blog homepage and crop hub. Its December archive was unavailable. Texas A&M AgriLife supplied its Extension Entomology homepage and indexed results for unavailable regional listings. Broader checks included journals, Extension programs, public agencies, and research networks. The original December 23 Rio Grande do Sul soybean bulletin remains unverified.",
+  "checked": "December 26, 2026, 5:56 p.m. CST",
+  "coverage": "The December 13–26 review added four Illinois Soybean Association research reports posted individually on December 19, 21, 23, and 26. The reports present findings from the association’s earlier Illinois Soybean Research Review on cover crops and soybean cyst nematode, soybean stem pests, red crown rot, and waterhemp resistance. No journal additions, stage changes, or link corrections were verified. All 11 core journals were checked. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles and indexed results because its Advance page was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and latest issues. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues, with journal-specific searches for inaccessible Early View pages. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed APS listings or article records and PubMed where available because direct APS listings were unavailable. Sampled publisher RSS and exact-journal Crossref routes did not return usable records for those gaps. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied direct volume 213 and 214 listings and indexed search results. Its direct Articles in Press page and issue index were unavailable. Phytopathology used indexed APS listings and article records, including PubMed. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS supplied direct listings or archives. Minnesota Extension supplied its crop hub and indexed news because its crop blog and December archive were unavailable. Texas A&M AgriLife supplied its Extension Entomology homepage and indexed results for unavailable regional listings. Broader coverage included peer-reviewed journals, Extension programs, public agencies, and research networks. The original December 23 Rio Grande do Sul soybean bulletin remains unverified.",
   "articles": [
     {
       "title": "Review of jasmonate-related defenses against crop pests and diseases",
@@ -18,6 +18,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.mdpi.com/1422-0067/28/1/198"
+    },
+    {
+      "crops": [
+        "soybean"
+      ],
+      "journal": "Illinois Soybean Association",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "title": "Illinois waterhemp screening for Group 15 herbicide resistance",
+      "date": "2026-12-26",
+      "topic": "Waterhemp and Group 15 herbicide resistance",
+      "priority": false,
+      "summary": "An Illinois greenhouse screen tested waterhemp collected from fields across about 84 counties. Forty-four percent of sampled populations met the screening criterion for follow-up testing with S-metolachlor. The report gives the share that advanced to dose-response testing.",
+      "url": "https://fieldadvisor.org/documenting-the-extent-of-resistance-to-group-15-herbicides-in-illinois-waterhemp-populations-final-report/"
     },
     {
       "title": "Bacterial blend suppresses barley root rot in controlled tests",
@@ -344,6 +358,20 @@
       "stage": "Extension update",
       "linkText": "Read the update",
       "url": "https://blogs.ifas.ufl.edu/news/2026/12/23/uf-ifas-researchers-race-to-track-new-cotton-pest/"
+    },
+    {
+      "crops": [
+        "soybean"
+      ],
+      "journal": "Illinois Soybean Association",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "title": "Illinois red crown rot trials and disease mapping",
+      "date": "2026-12-23",
+      "topic": "Red crown rot and seed treatments",
+      "priority": true,
+      "summary": "In the 2025 Illinois trials, seed-treatment performance varied by site and product. The team also paired aerial imagery with field observations to identify disease hotspots for scouting. Controlled tests found the largest yield losses with early infections.",
+      "url": "https://fieldadvisor.org/red-crown-rot-roundup-2025-research-findings-progress-report/"
     },
     {
       "title": "Cell-wall damage signals and disease resistance in soybean and wheat",
@@ -800,6 +828,20 @@
       "url": "https://doi.org/10.1094/PDIS-10-26-2119-PDN"
     },
     {
+      "crops": [
+        "soybean"
+      ],
+      "journal": "Illinois Soybean Association",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "title": "Illinois survey of soybean stem diseases and insect pests",
+      "date": "2026-12-21",
+      "topic": "Diaporthe, Dectes stem borer, and gall midge surveillance",
+      "priority": true,
+      "summary": "Diaporthe was found in 75% of symptomatic stems sampled across 58 Illinois counties. Dectes stem borer was most common in south-central Illinois, and the survey detected no soybean gall midge in the sampled fields.",
+      "url": "https://fieldadvisor.org/soybean-stem-pests-survey-impact-and-education-final-report/"
+    },
+    {
       "title": "Experimental fungicide candidates for wheat take-all",
       "date": "2026-12-20",
       "crops": [
@@ -897,6 +939,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://sustainable-biodiversity.com/index.php/pub/article/view/192"
+    },
+    {
+      "crops": [
+        "soybean"
+      ],
+      "journal": "Illinois Soybean Association",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "title": "Cover crops and soybean cyst nematode in Illinois field trials",
+      "date": "2026-12-19",
+      "topic": "Soybean cyst nematode and cover crops",
+      "priority": true,
+      "summary": "Cereal rye reduced soybean cyst nematode populations by about 45% in two seasons at the Ewing site in Franklin County. A comparable trial in Belleville found no statistically significant effect across three seasons.",
+      "url": "https://fieldadvisor.org/assessing-the-impact-of-cover-crops-on-scn-populations-in-field-conditions-final-report/"
     },
     {
       "title": "European Food Safety Authority review of fenpropidin in wheat and barley",
