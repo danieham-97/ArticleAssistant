@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 25, 2026, 7:56 p.m. CST",
-  "coverage": "The December 13–25 review found no verified new matches in the sources checked. Plant Disease’s wheat stripe rust surveillance study in Tibet was updated to the publisher’s Just Published stage, dated December 14. Its August 18 First Look date remains the first-online date. No link corrections were verified. All 11 core journals were checked. Oxford supplied a current issue or latest content for all four and direct Advance listings for Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology. Journal of Insect Science’s separate Advance listing was unavailable. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest-volume listings. Crop, Forage & Turfgrass Management supplied a direct current issue, and Agronomy Journal used indexed current-issue results. Both core Wiley Early View routes were unavailable. The three core APS journals used journal-specific indexed early and regular listings, article records, and PubMed where applicable because their direct listings were unavailable. Sampled publisher RSS and exact-journal Crossref fallbacks were unavailable. All three supplemental journals were checked. Pest Management Science supplied direct Early View and its current issue via an alternate publisher URL. Crop Protection supplied a secondary Articles in Press route and two recent volume listings. Phytopathology used indexed early and regular publisher listings and PubMed. All six designated institutional publishers were checked. Crop Protection Network, Iowa State Extension, and Nebraska Extension supplied public listings. Minnesota Extension used its crop hub and indexed news because the blog and monthly archive were unavailable. Texas A&M AgriLife used its South Texas IPM archive and indexed program and newsletter results. USDA ARS used its publication finder and indexed research pages because its latest publications and news archive were unavailable. Broader checks included journals, Extension, public agencies, and research networks. No recent first-online date was verified for the Crop Protection looper and French precision herbicide candidates. The original December 23 Rio Grande do Sul soybean bulletin remains unverified.",
+  "checked": "December 25, 2026, 8:56 p.m. CST",
+  "coverage": "The December 13–25 review found no verified new matches in the sources checked. Plant Health Progress identifies October 29 as the First Look date for the Minnesota soybean white mold screening study and December 16 as the date it reached Just Published. The existing entry now uses the October 29 first-online date and the publisher’s current stage. No link corrections were verified. All 11 core journals were checked. All four Oxford journals supplied current issues or latest articles, and Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied direct Advance listings. The separate Journal of Insect Science Advance route was unavailable. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest-volume listings. Crop, Forage & Turfgrass Management supplied a direct current issue, and Agronomy Journal’s current issue was checked through indexed results. Direct Early View routes for both core Wiley journals were unavailable. The three core APS journals used journal-specific indexed early and regular listings, article records, and PubMed where applicable because direct listings were unavailable. Sampled public RSS and exact-journal Crossref queries were unavailable. All three supplemental journals were checked. Pest Management Science supplied a direct current issue and indexed Early View results. Crop Protection supplied a secondary Articles in Press route and the March volume. Phytopathology used indexed early and regular listings and PubMed. All six designated institutional publishers were checked. Crop Protection Network, Iowa State Extension and Nebraska Extension supplied direct listings. Minnesota Extension used its crop hub and indexed news because the blog and monthly archive were unavailable. Texas A&M AgriLife used the South Texas IPM archive and indexed program and newsletter results. USDA ARS relied on indexed official project and research listings because its direct publication and archive routes were unavailable. Broader checks included journals, land-grant Extension, public agencies, and research networks. A recent first-online date was not verified for the Crop Protection looper or French precision herbicide candidates. The original December 23 Rio Grande do Sul soybean bulletin remains unverified.",
   "articles": [
     {
       "title": "Bacterial blend suppresses barley root rot in controlled tests",
@@ -1672,20 +1672,6 @@
       "url": "https://doi.org/10.1186/s12870-026-10557-y"
     },
     {
-      "title": "Screening Minnesota soybean lines for white mold resistance",
-      "date": "2026-12-16",
-      "crops": [
-        "soybean"
-      ],
-      "topic": "White mold and soybean resistance",
-      "priority": true,
-      "summary": "Wang et al. evaluated a screening approach for soybean white mold in Minnesota. It distinguished soybean lines with known differences in resistance and could support future variety screening.",
-      "journal": "Plant Health Progress",
-      "stage": "Published",
-      "linkText": "Read the article",
-      "url": "https://doi.org/10.1094/PHP-07-26-0144-RS"
-    },
-    {
       "title": "Bipolaris leaf spot and corn yield in Paraguay",
       "date": "2026-12-16",
       "crops": [
@@ -2835,6 +2821,20 @@
       "stage": "Extension update",
       "linkText": "Read the update",
       "url": "https://crops.extension.iastate.edu/post/statewide-evaluation-foliar-fungicides-soybeans-2026-iowa"
+    },
+    {
+      "title": "Screening Minnesota soybean lines for white mold resistance",
+      "date": "2026-10-29",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "White mold and soybean resistance",
+      "priority": true,
+      "summary": "Wang et al. evaluated a screening approach for soybean white mold in Minnesota. It distinguished soybean lines with known differences in resistance and could support future variety screening.",
+      "journal": "Plant Health Progress",
+      "stage": "Just Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1094/PHP-07-26-0144-RS"
     },
     {
       "title": "Thirty years of field trials inform a cotton seed treatment model",
