@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 26, 2026, 12:56 p.m. CST",
-  "coverage": "The December 13–26 review added one peer-reviewed article from outside the named journals, a December 13 study in Plant, Cell & Environment on adult-plant stripe rust resistance in wheat. PubMed supplied the first online date and ahead-of-print stage because the individual Wiley article page was unavailable. No other articles, institutional updates, stage changes, or corrected links were verified. All 11 core journals were checked. The four Oxford journals supplied direct current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied its homepage Latest Articles and indexed records because its Advance page was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and latest issues. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues, with journal-specific searches for unavailable Early View pages. Plant Disease, Plant Health Progress, and PhytoFrontiers were checked through indexed publisher listings or article records and PubMed where available because direct APS listings were unavailable. Sampled publisher RSS and exact-journal Crossref routes did not return usable records for the access gaps. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied Articles in Press, with indexed issue results because direct issue pages were unavailable. Phytopathology was checked through indexed APS listings and records, including PubMed. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS supplied direct listings or archives. Minnesota Extension supplied its crop hub and indexed news because its crop blog and monthly archive were unavailable. Texas A&M AgriLife supplied its Extension Entomology homepage and indexed results for unavailable regional listings. Broader checks covered journals, Extension programs, public agencies, and research networks. The original December 23 Rio Grande do Sul soybean bulletin remains unverified.",
+  "checked": "December 26, 2026, 3:55 p.m. CST",
+  "coverage": "The December 13–26 review added two peer-reviewed studies from outside the named journals, a December 16 wheat stripe rust paper and a December 7 Italian ryegrass field study found during a wider search. PubMed supplied the date and ahead-of-print stage for the stripe rust paper because direct Elsevier article access was unavailable. No other new articles, institutional updates, stage changes, or link corrections were verified. All 11 core journals were checked. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied its homepage Latest Articles and indexed records because its Advance page was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and latest issues. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues, with indexed journal-specific searches for unavailable Early View pages. Plant Disease, Plant Health Progress, and PhytoFrontiers were checked through indexed APS listings or article records, including PubMed where available, because direct APS listings were unavailable. Sampled publisher RSS and exact-journal Crossref routes did not return usable records for the gaps. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied Articles in Press, its issue index and volume 213, with indexed fallback for volume 214. Phytopathology used indexed APS listings and records, including PubMed. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, Minnesota Extension, and USDA ARS supplied direct listings or archives. Texas A&M AgriLife supplied its Extension Entomology homepage and indexed results for unavailable regional listings. Broader checks included journals, Extension programs, public agencies, and research networks. The original December 23 Rio Grande do Sul soybean bulletin remains unverified.",
   "articles": [
     {
       "title": "Review of jasmonate-related defenses against crop pests and diseases",
@@ -1832,6 +1832,20 @@
       "url": "https://doi.org/10.1016/j.cropro.2026.108011"
     },
     {
+      "title": "Yr15 resistance to stripe rust in wheat",
+      "date": "2026-12-16",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Stripe rust and Yr15 resistance",
+      "priority": true,
+      "summary": "Chetan et al. compared two closely related wheat lines and found less fungal development in the line carrying the Yr15 resistance gene. The controlled comparison identified plant defense responses that can inform resistance breeding.",
+      "journal": "Microbiological Research",
+      "stage": "Online ahead of print",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1016/j.micres.2026.128883"
+    },
+    {
       "title": "Pendimethalin effects on a cotton aphid parasitoid",
       "date": "2026-12-15",
       "crops": [
@@ -2881,6 +2895,20 @@
       "stage": "Extension update",
       "linkText": "Read the update",
       "url": "https://farmdoc.illinois.edu/field-crop-production/red-crown-rot-trial-results-from-illinois-and-three-neighboring-states-now-online.html"
+    },
+    {
+      "title": "Timing Italian ryegrass control in wheat using growing degree days",
+      "date": "2026-12-07",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Italian ryegrass and weed control timing",
+      "priority": false,
+      "summary": "In two years of field trials in southern Brazil, Avila Neto et al. found that the shorter-season wheat cultivar needed earlier and longer Italian ryegrass control than the longer-season cultivar. Growing degree days helped account for differences across sites and seasons.",
+      "journal": "Scientia Agricola",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1590/1678-992X-2025-0200"
     },
     {
       "title": "Biological control of Fusarium crown rot in wheat",
