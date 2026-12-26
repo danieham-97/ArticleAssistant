@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 26, 2026, 10:56 a.m. CST",
-  "coverage": "The December 13–26 review added one core journal article found through delayed indexing, a December 10 PhytoFrontiers report on soybean frogeye leaf spot. The sources checked yielded no other verified articles, institutional updates, stage changes, or link corrections. All 11 core journals were checked. Oxford current issues were available for all four journals. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles and indexed records because its Advance page was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and latest-issue listings. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues, with journal-specific search for unavailable Early View pages. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed APS listings and article records, plus PubMed where available, because direct APS listings were unavailable. Sampled publisher RSS and exact-journal Crossref routes did not return usable records for the gaps. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied Articles in Press and indexed issue records because direct issue listings were unavailable. Phytopathology used indexed APS listings and article records, including PubMed, because direct APS listings were unavailable. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, and Nebraska Extension supplied direct listings. Minnesota Extension supplied its crop hub and indexed news because its crop blog and monthly archive were unavailable. Texas A&M AgriLife supplied its Extension Entomology homepage and indexed results for its unavailable regional listings. USDA ARS supplied an alternate news archive and indexed results because its latest publications page and primary archive route were unavailable. Broader searches covered peer-reviewed journals, Extension programs, public agencies, and research networks. The original December 23 Rio Grande do Sul soybean bulletin remains unverified.",
+  "checked": "December 26, 2026, 11:55 a.m. CST",
+  "coverage": "The December 13–26 review added one peer-reviewed article from outside the named journals, a December 17 review in Crops on nematode and fungal disease complexes. No other new articles, institutional updates, stage changes, or link corrections were verified. All 11 core journals were checked. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied its homepage Latest Articles and indexed records because its Advance page was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and latest-issue listings. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and used journal-specific search for unavailable Early View pages. Plant Disease, Plant Health Progress, and PhytoFrontiers were checked through indexed publisher listings or article records, with PubMed where available, because direct APS listings were unavailable. Sampled RSS and exact-journal Crossref routes did not supply usable records for the access gaps. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied Articles in Press and indexed issue results because direct issue listings were unavailable. Phytopathology was checked through indexed APS listings and article records, including PubMed. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS supplied direct listings or archives. Minnesota Extension supplied its crop hub and indexed news because its crop blog and monthly archive were unavailable. Texas A&M AgriLife supplied its Extension Entomology homepage and indexed results for its unavailable regional listings. Broader checks covered journals, Extension programs, public agencies, and research networks. The original December 23 Rio Grande do Sul soybean bulletin remains unverified.",
   "articles": [
     {
       "title": "Review of jasmonate-related defenses against crop pests and diseases",
@@ -1555,6 +1555,22 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1002/plr2.70088"
+    },
+    {
+      "title": "Nematode and fungal disease complexes in field crops",
+      "date": "2026-12-17",
+      "crops": [
+        "wheat",
+        "soybean",
+        "cotton"
+      ],
+      "topic": "Nematodes, sudden death syndrome, and crown rot",
+      "priority": true,
+      "summary": "Suhail et al. review how nematodes and fungal diseases interact in wheat, soybean, and cotton. They describe evidence that soybean cyst nematode can worsen sudden death syndrome and that cereal cyst nematodes can compound Fusarium crown rot in wheat. They recommend accounting for both pathogens in diagnosis and resistance screening.",
+      "journal": "Crops",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.mdpi.com/2673-7655/6/6/134"
     },
     {
       "title": "Review assesses RNA interference for fungal disease control in field crops",
