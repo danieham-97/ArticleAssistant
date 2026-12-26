@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 25, 2026, 9:55 p.m. CST",
-  "coverage": "The December 13–25 review added one institutional Extension update. UF/IFAS reported preliminary cotton jassid scouting findings in Florida and Georgia on December 23. No new journal articles, changes to existing publication stages, or link corrections were verified. All 11 core journals were checked. All four Oxford journals supplied a current issue or latest articles. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied direct Advance listings. The separate Journal of Insect Science Advance route was unavailable. Both Cambridge journals supplied Accepted Manuscripts, FirstView and latest-volume listings. Crop, Forage & Turfgrass Management supplied a current issue. Agronomy Journal used indexed current-issue results. Direct Early View listings for both core Wiley journals were unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed early and regular publisher listings, journal-specific article records and PubMed where applicable because direct APS listings were unavailable. Sampled publisher RSS and exact-journal Crossref fallbacks did not return usable results. All three supplemental journals were checked. Pest Management Science supplied a current issue via an alternate publisher URL and indexed Early View results. Crop Protection supplied a direct regular volume and indexed Articles in Press results. Phytopathology used indexed early and regular publisher listings and PubMed. All six designated institutional publishers were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS supplied direct listings or archives. Minnesota Extension used its crop hub and indexed news because direct blog and archive access was unavailable. Texas A&M AgriLife used the South Texas IPM archive and indexed program and newsletter results. Broader checks included journals, Extension, research networks, and public agencies. The original December 23 Rio Grande do Sul soybean bulletin and recent first-online dates for the Crop Protection looper and French precision herbicide candidates remain unverified.",
+  "checked": "December 26, 2026, 12:56 a.m. CST",
+  "coverage": "The December 13–26 review found one new supplemental journal article and no verified new core journal articles, institutional updates, publication-stage changes, or link corrections in the sources checked. All 11 core journals were checked. The four Oxford journals supplied direct current issues or latest articles. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology also supplied direct Advance listings, while the separate Journal of Insect Science Advance route was unavailable. Both Cambridge journals supplied direct Accepted Manuscripts, FirstView, and latest-volume listings. Crop, Forage & Turfgrass Management and Agronomy Journal supplied direct current issues, with indexed early coverage where available. Direct core Wiley Early View and APS early and regular listings were unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed listings and article records, with PubMed where available. Sampled RSS and exact-journal Crossref routes for coverage gaps did not return usable records. All three supplemental journals were checked. Pest Management Science supplied direct Early View and current-issue listings, plus PubMed metadata. Crop Protection supplied direct regular volumes and an alternate Articles in Press page. Its primary Articles in Press route was unavailable. Phytopathology used indexed First Look and regular listings. All six designated institutional publishers were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA ARS supplied direct listings or archives. Minnesota Extension used its crop hub and indexed news because the blog and monthly archive were unavailable. Texas A&M AgriLife used the South Texas Field Crop Entomology archive and indexed program and Texas Row Crops listings. Broader checks included journals, land-grant Extension, research networks, and public agencies. The original December 23 Rio Grande do Sul soybean bulletin remains unverified.",
   "articles": [
     {
       "title": "Bacterial blend suppresses barley root rot in controlled tests",
@@ -2257,6 +2257,20 @@
       "stage": "Online ahead of print",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1002/ps.71588"
+    },
+    {
+      "title": "Laboratory study of a potential control target in the soybean bean bug",
+      "date": "2026-12-14",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Bean bug and experimental insect control",
+      "priority": false,
+      "summary": "Disrupting a developmental gene in laboratory bean bugs impaired molting and reproduction. Young nymphs showed developmental effects after feeding, while adults showed little response. The study did not establish control in soybean fields.",
+      "journal": "Pest Management Science",
+      "stage": "Online ahead of print",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1002/ps.71572"
     },
     {
       "title": "Common smut in Ethiopian grain and seed maize",
