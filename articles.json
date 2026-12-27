@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 27, 2026, 1:56 a.m. CST",
-  "coverage": "The December 13–27 review added one peer-reviewed Experimental and Applied Acarology study on soybean as a host for citrus red mite under laboratory conditions. No new institutional items, stage changes to existing entries, or link corrections were verified. All 11 core journals were checked. The four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles because its Advance listing was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and latest issues. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and indexed records where Early View and RSS routes were unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed APS listings and article records because direct early and regular listings and sampled RSS routes were unavailable. All three supplemental journals were checked. Crop Protection used indexed issue and article records because its Articles in Press and regular issue routes were unavailable. Pest Management Science supplied Early View and its current issue. Phytopathology used indexed APS listings and article records. Exact-journal Crossref requests yielded no usable records. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA Agricultural Research Service supplied direct listings or archives. Minnesota Extension and Texas A&M AgriLife supplied crop and entomology hubs and indexed results for unavailable regional listings. Broader checks covered peer-reviewed journals, land-grant Extension programs, public agencies, and research networks.",
+  "checked": "December 27, 2026, 2:56 a.m. CST",
+  "coverage": "The December 13–27 review added one core journal study from Weed Science on harvest weed seed retention in corn, soybean, and wheat. No new supplemental journal or institutional items, stage changes to existing entries, or link corrections were verified. All 11 core journals were checked. The four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology also supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles because its Advance listing was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and current issues. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and indexed records where Early View and RSS routes were unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records because direct early and current listings and sampled RSS routes were unavailable. All three supplemental journals were checked. Crop Protection supplied its latest issue and indexed records where its Articles in Press and issue archive routes were unavailable. Pest Management Science supplied Early View and its current issue. Phytopathology used indexed publisher listings and article records. Exact-journal Crossref requests yielded no usable records. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, and Nebraska Extension supplied direct listings. Minnesota Extension and Texas A&M AgriLife supplied direct crop or entomology hubs and indexed results for unavailable listings. USDA Agricultural Research Service used indexed agency publication records because direct listings and archives were unavailable. Broader searches covered peer-reviewed journals, land-grant Extension programs, research networks, and public research agencies.",
   "articles": [
     {
       "title": "Review of jasmonate-related defenses against crop pests and diseases",
@@ -630,6 +630,22 @@
       "stage": "In Press, Journal Pre-proof",
       "linkText": "Read the article",
       "url": "https://www.sciencedirect.com/science/article/pii/S088557652600620X"
+    },
+    {
+      "title": "Harvest weed seed control and seed retention",
+      "date": "2026-12-22",
+      "crops": [
+        "corn",
+        "soybean",
+        "wheat"
+      ],
+      "topic": "Harvest weed seed control and seed retention",
+      "priority": false,
+      "summary": "In three years of Montana field trials, Desai et al. found that most weeds studied retained over half their seeds at harvest across corn, soybean, and wheat. Barnyardgrass retained less than 30% in corn and soybean, limiting the share of seeds that harvest weed seed control could capture.",
+      "journal": "Weed Science",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1017/wsc.2026.10153"
     },
     {
       "title": "How common ragweed affects corn germination and early growth",
