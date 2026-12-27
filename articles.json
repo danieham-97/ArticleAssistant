@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 26, 2026, 9:55 p.m. CST",
-  "coverage": "The December 13–26 review added one peer-reviewed study from Doklady Biological Sciences on how wheat responds to snow mold infection. No new institutional items, publication-stage changes, or link corrections were verified. All 11 core journals were checked. The four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles because its Advance listing was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and latest issues. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and indexed results for unavailable Early View and RSS routes. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records because direct early, regular, and sampled RSS routes were unavailable. All three supplemental journals were checked. Crop Protection supplied Articles in Press and volumes 213 and 214, with indexed coverage for its unavailable issue index. Pest Management Science supplied Early View and its current issue. Phytopathology used indexed publisher listings and article records. Exact-journal Crossref requests returned no usable records. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA Agricultural Research Service supplied direct listings or archives. Minnesota Extension and Texas A&M AgriLife supplied crop and entomology hubs, with indexed results for unavailable regional listings. Broader checks covered peer-reviewed journals, land-grant Extension programs, public agencies, and research networks.",
+  "checked": "December 26, 2026, 10:55 p.m. CST",
+  "coverage": "The December 13–26 review added two peer-reviewed journal records: a review of natural crop defense inducers and a wheat and rice disease-classification pre-proof supported by its publisher listing. No new institutional items, stage changes to existing entries, or link corrections were verified. All 11 core journals were checked. The four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles because its Advance listing was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and latest issues. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and indexed results for unavailable Early View and RSS routes. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed APS listings and article records because direct early and current listings and sampled RSS routes were unavailable. All three supplemental journals were checked. Crop Protection supplied Articles in Press and volume 213. Its direct issue index and volume 214 listing were unavailable. Pest Management Science supplied Early View and its current issue. Phytopathology used indexed APS listings and article records. Exact-journal Crossref requests yielded no usable records. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA Agricultural Research Service supplied direct listings or archives. Minnesota Extension and Texas A&M AgriLife supplied crop and entomology hubs and indexed results for unavailable regional listings. Broader checks covered peer-reviewed journals, land-grant Extension programs, public agencies, and research networks.",
   "articles": [
     {
       "title": "Review of jasmonate-related defenses against crop pests and diseases",
@@ -46,6 +46,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.mdpi.com/2309-608x/13/1/16"
+    },
+    {
+      "title": "Hybrid deep learning for wheat and rice disease classification",
+      "date": "2026-12-26",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Automated disease classification",
+      "priority": false,
+      "summary": "Shukla and Chandanan describe a deep-learning approach to classify diseases in wheat and rice. Publisher listing and title only.",
+      "journal": "Remote Sensing Applications: Society and Environment",
+      "stage": "Journal Pre-proof",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1016/j.rsase.2026.102382"
     },
     {
       "title": "Bacterial blend suppresses barley root rot in controlled tests",
@@ -215,6 +229,23 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.mdpi.com/1420-3049/32/1/45"
+    },
+    {
+      "title": "Systematic review of natural products that prime crop defenses",
+      "date": "2026-12-24",
+      "crops": [
+        "wheat",
+        "soybean",
+        "cotton",
+        "barley"
+      ],
+      "topic": "Induced resistance, foliar disease, and soybean looper",
+      "priority": true,
+      "summary": "Bilen et al. reviewed natural products and microbes that activate crop defenses. Examples include Septoria blotch in wheat, powdery mildew in barley, defense signaling in cotton, and soybean looper. The authors found that results varied across conditions and called for more standardized field testing.",
+      "journal": "Frontiers in Plant Science",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.2017590/full"
     },
     {
       "title": "Review of wheat resistance to Russian wheat aphid",
