@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 27, 2026, 8:55 a.m. CST",
-  "coverage": "The December 13–27 review added two peer-reviewed articles from outside the designated journals. One assessed wood vinegar for weed control and crop tolerance. The other reported Fusarium head blight and deoxynivalenol resistance in a winter barley cultivar. No new core or supplemental journal articles, institutional updates, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied its homepage Latest Articles where the Advance route was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and current volumes. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and indexed records where early publication and RSS routes were unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed APS listings and article records where direct early, regular, and sampled RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection and Phytopathology used indexed publisher listings and article records where direct early and regular listings were unavailable. Exact-journal Crossref requests returned no usable records. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA Agricultural Research Service supplied direct listings or archives. Minnesota Extension and Texas A&M AgriLife supplied crop or entomology hubs and indexed results where regional listings were unavailable. Broader searches covered peer-reviewed journals, land-grant Extension programs, public research agencies, and research networks.",
+  "checked": "December 27, 2026, 11:56 a.m. CST",
+  "coverage": "The December 13–27 review verified one new peer-reviewed journal article from a source outside the named list. The review found no verified new institutional updates, publication-stage upgrades, or link corrections. All 11 core journals were checked. The four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles where its Advance route was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and current volumes. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and indexed records where early publication and RSS routes were unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed APS listings and article records where direct early, regular, and sampled RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection and Phytopathology used indexed publisher listings and article records where direct early and regular listings were unavailable. Exact-journal Crossref searches returned no usable records. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and Minnesota Extension supplied accessible listings or hubs, including Minnesota Extension’s December archive. Texas A&M AgriLife supplied regional IPM and entomology hubs and indexed records where the Texas Row Crops Newsletter was unavailable. USDA Agricultural Research Service used indexed records where direct publication and news routes were unavailable. Broader searches covered peer-reviewed journals, land-grant Extension programs, public research agencies, and research networks.",
   "articles": [
     {
       "title": "Review of jasmonate-related defenses against crop pests and diseases",
@@ -674,6 +674,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1017/wsc.2026.10153"
+    },
+    {
+      "title": "Aflatoxin risk and irrigation in maize field trials",
+      "date": "2026-12-22",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Aflatoxin B1 and preharvest risk management",
+      "priority": true,
+      "summary": "Across multiyear maize field trials in Hungary, irrigation alone did not reliably predict aflatoxin B1 levels. The researchers concluded that irrigation on its own was insufficient for aflatoxin management.",
+      "journal": "Frontiers in Plant Science",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1984475/abstract"
     },
     {
       "title": "How common ragweed affects corn germination and early growth",
