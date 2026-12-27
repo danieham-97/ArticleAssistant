@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 26, 2026, 6:56 p.m. CST",
-  "coverage": "The December 13–26 review added one peer-reviewed Journal of Fungi study on snow mold. No new institutional items, stage changes, or link corrections were verified. All 11 core journals were checked. The four Oxford journals supplied current issues. Journal of Integrated Pest Management, Environmental Entomology, and Journal of Economic Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles and indexed results because its Advance page was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and latest issues. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and indexed results for inaccessible Early View listings. Plant Disease, Plant Health Progress, and PhytoFrontiers were checked through indexed APS listings and article records, with PubMed where available. Direct APS listings and sampled publisher RSS and exact-journal Crossref fallbacks were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection supplied its volume 214 listing and indexed search results. Its Articles in Press and regular issue index were unavailable. Phytopathology used indexed APS listings and article records, including PubMed. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA Agricultural Research Service supplied direct listings or archives. Minnesota Extension supplied its crop hub and indexed news because its crop blog and December archive were unavailable. Texas A&M AgriLife supplied its Extension Entomology homepage and indexed results for unavailable regional listings. Broader checks covered peer-reviewed journals, Extension programs, public agencies, and research networks.",
+  "checked": "December 26, 2026, 9:55 p.m. CST",
+  "coverage": "The December 13–26 review added one peer-reviewed study from Doklady Biological Sciences on how wheat responds to snow mold infection. No new institutional items, publication-stage changes, or link corrections were verified. All 11 core journals were checked. The four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles because its Advance listing was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and latest issues. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and indexed results for unavailable Early View and RSS routes. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records because direct early, regular, and sampled RSS routes were unavailable. All three supplemental journals were checked. Crop Protection supplied Articles in Press and volumes 213 and 214, with indexed coverage for its unavailable issue index. Pest Management Science supplied Early View and its current issue. Phytopathology used indexed publisher listings and article records. Exact-journal Crossref requests returned no usable records. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA Agricultural Research Service supplied direct listings or archives. Minnesota Extension and Texas A&M AgriLife supplied crop and entomology hubs, with indexed results for unavailable regional listings. Broader checks covered peer-reviewed journals, land-grant Extension programs, public agencies, and research networks.",
   "articles": [
     {
       "title": "Review of jasmonate-related defenses against crop pests and diseases",
@@ -2401,6 +2401,20 @@
       "stage": "Early View",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1002/ps.71572"
+    },
+    {
+      "title": "Gene expression in wheat roots and shoots after snow mold infection",
+      "date": "2026-12-14",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Snow mold and host defense",
+      "priority": false,
+      "summary": "Smirnova et al. found broader changes in gene expression in bread wheat roots than in shoots after snow mold infection. The changes included genes involved in plant defense signaling. The study examined the wheat response to infection under experimental conditions.",
+      "journal": "Doklady Biological Sciences",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://link.springer.com/article/10.1134/S0012496626600752"
     },
     {
       "title": "Wheat stripe rust resistance across six field environments",
