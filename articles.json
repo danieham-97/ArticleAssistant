@@ -1,8 +1,23 @@
 {
   "mode": "public",
-  "checked": "December 27, 2026, 11:56 a.m. CST",
-  "coverage": "The December 13–27 review verified one new peer-reviewed journal article from a source outside the named list. The review found no verified new institutional updates, publication-stage upgrades, or link corrections. All 11 core journals were checked. The four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles where its Advance route was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and current volumes. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and indexed records where early publication and RSS routes were unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed APS listings and article records where direct early, regular, and sampled RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection and Phytopathology used indexed publisher listings and article records where direct early and regular listings were unavailable. Exact-journal Crossref searches returned no usable records. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and Minnesota Extension supplied accessible listings or hubs, including Minnesota Extension’s December archive. Texas A&M AgriLife supplied regional IPM and entomology hubs and indexed records where the Texas Row Crops Newsletter was unavailable. USDA Agricultural Research Service used indexed records where direct publication and news routes were unavailable. Broader searches covered peer-reviewed journals, land-grant Extension programs, public research agencies, and research networks.",
+  "checked": "December 27, 2026, 1:56 p.m. CST",
+  "coverage": "The December 13–27 review verified one new peer-reviewed journal review from outside the named list. It found no verified new institutional updates, publication-stage upgrades, or link corrections. All 11 core journals were checked. The four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles where its Advance route was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and latest volumes. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and publisher records where Early View was unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used journal-specific indexed publisher listings and article records where direct early, regular, and sampled RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its December issue. Crop Protection supplied its latest issue through the journal homepage, with indexed results supplementing unavailable Articles in Press, archive, and RSS routes. Phytopathology used indexed publisher listings and article records where direct early, regular, and sampled RSS routes were unavailable. Exact-journal Crossref queries were inaccessible through public retrieval. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA Agricultural Research Service supplied accessible public listings. Minnesota Extension supplied its crop hub and December Crop News archive where the Crop News homepage was unavailable. Texas A&M AgriLife supplied its entomology hub and indexed results where the South Texas regional IPM and Texas Row Crops Newsletter routes were unavailable. Broader searches also covered peer-reviewed journals, land-grant Extension programs, public research agencies, and research networks.",
   "articles": [
+    {
+      "title": "Review of fungal biological control for insect pests in corn and cotton",
+      "date": "2026-12-27",
+      "crops": [
+        "corn",
+        "cotton"
+      ],
+      "topic": "Corn earworm, fall armyworm, and biological control",
+      "priority": true,
+      "summary": "Ramos et al. reviewed studies of plant-associated fungi as biological controls. They describe reduced corn earworm survival and plant damage in some cotton studies and include controlled tests of fall armyworm in corn. Results varied by host and fungal isolate.",
+      "journal": "Agriculture",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.mdpi.com/2077-0472/17/1/46"
+    },
     {
       "title": "Review of jasmonate-related defenses against crop pests and diseases",
       "date": "2026-12-26",
