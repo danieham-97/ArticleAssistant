@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 27, 2026, 6:55 a.m. CST",
-  "coverage": "The December 13–27 review added one peer-reviewed greenhouse study from outside the designated journals on Fusarium head blight and deoxynivalenol in wheat. No new articles were verified from the core or supplemental journals, and no new institutional updates, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied its homepage Latest Articles because the Advance route was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and current volumes. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and indexed records where early publication and RSS routes were unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed APS listings and article records because direct early, regular, and sampled RSS routes were unavailable. All three supplemental journals were checked. Crop Protection supplied the issue index and indexed article records where the latest volume contents and Articles in Press routes were unavailable. Pest Management Science supplied Early View and its current issue. Phytopathology used indexed APS listings and article records because its direct paths were unavailable. Exact-journal Crossref requests returned no usable records. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA Agricultural Research Service supplied direct listings or archives. Minnesota Extension and Texas A&M AgriLife supplied crop or entomology hubs and indexed results for unavailable regional listings. Broader searches covered other peer-reviewed journals, land-grant Extension programs, public research agencies, and research networks.",
+  "checked": "December 27, 2026, 7:58 a.m. CST",
+  "coverage": "The December 13–27 review added one research network update from the Prairie Crop Disease Monitoring Network on corn disease surveys in Manitoba and Alberta. No new journal articles, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied its homepage Latest Articles because the Advance route was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and current volumes. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and indexed records where early publication and RSS routes were unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed APS listings and article records where direct early, regular, and sampled RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current issue. Crop Protection and Phytopathology used indexed publisher listings and article records where direct early and regular listings were unavailable. Exact-journal Crossref requests returned no usable records. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, and Nebraska Extension supplied direct listings. Minnesota Extension and Texas A&M AgriLife supplied crop or entomology hubs and indexed results where regional listings were unavailable. USDA Agricultural Research Service used indexed agency records where direct listings and archives were unavailable. Broader searches covered other peer-reviewed journals, land-grant Extension programs, public research agencies, and research networks.",
   "articles": [
     {
       "title": "Review of jasmonate-related defenses against crop pests and diseases",
@@ -944,6 +944,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.3389/fpls.2026.2078099"
+    },
+    {
+      "title": "2026 corn disease survey findings in Manitoba and Alberta",
+      "date": "2026-12-21",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Corn foliar disease and root rot surveillance",
+      "priority": true,
+      "summary": "The network’s 2026 survey summary for Manitoba and Alberta highlights Goss’s wilt and leaf blight, holcus spot, northern and southern corn leaf blight, and Fusarium root rot.",
+      "journal": "Prairie Crop Disease Monitoring Network",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "url": "https://prairiecropdisease.com/2026/12/21/western-committee-on-plant-disease-special-crop-disease-summary/"
     },
     {
       "title": "Experimental fungicide candidates for wheat take-all",
