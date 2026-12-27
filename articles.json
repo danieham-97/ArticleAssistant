@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 27, 2026, 4:55 a.m. CST",
-  "coverage": "The December 13–27 review added one peer-reviewed review from outside the designated journals on optical detection of corn leaf blight and wheat stripe rust. No new core or supplemental journal articles, institutional updates, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. The four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology also supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles because the Advance route was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and current volume listings. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and indexed records where Early View, Accepted Articles, and RSS routes were unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed APS listings and article records where direct early, regular, and sampled RSS routes were unavailable. All three supplemental journals were checked. Crop Protection used an accessible secondary Articles in Press page and indexed publisher listings because its main early and regular issue routes were unavailable. Pest Management Science supplied Early View and a current issue. Phytopathology used indexed APS records because its direct listings were unavailable. Exact-journal Crossref requests yielded no usable records. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA Agricultural Research Service supplied direct listings or archives. Minnesota Extension supplied its December archive and crop hub. Texas A&M AgriLife supplied its row crops newsletter and entomology hub, with indexed results for the unavailable regional IPM listing. Broader searches covered peer-reviewed journals, land-grant Extension programs, public research agencies, and research networks.",
+  "checked": "December 27, 2026, 6:55 a.m. CST",
+  "coverage": "The December 13–27 review added one peer-reviewed greenhouse study from outside the designated journals on Fusarium head blight and deoxynivalenol in wheat. No new articles were verified from the core or supplemental journals, and no new institutional updates, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied its homepage Latest Articles because the Advance route was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and current volumes. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and indexed records where early publication and RSS routes were unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed APS listings and article records because direct early, regular, and sampled RSS routes were unavailable. All three supplemental journals were checked. Crop Protection supplied the issue index and indexed article records where the latest volume contents and Articles in Press routes were unavailable. Pest Management Science supplied Early View and its current issue. Phytopathology used indexed APS listings and article records because its direct paths were unavailable. Exact-journal Crossref requests returned no usable records. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA Agricultural Research Service supplied direct listings or archives. Minnesota Extension and Texas A&M AgriLife supplied crop or entomology hubs and indexed results for unavailable regional listings. Broader searches covered other peer-reviewed journals, land-grant Extension programs, public research agencies, and research networks.",
   "articles": [
     {
       "title": "Review of jasmonate-related defenses against crop pests and diseases",
@@ -1745,6 +1745,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.mdpi.com/2673-7655/6/6/134"
+    },
+    {
+      "title": "Greenhouse study of an experimental treatment for Fusarium head blight",
+      "date": "2026-12-17",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Fusarium head blight and deoxynivalenol",
+      "priority": true,
+      "summary": "In greenhouse tests, Bagdasarova et al. reported 81% fewer infected wheat spikelets and 64% less deoxynivalenol with an experimental treatment compared with untreated controls. Field efficacy remains unverified.",
+      "journal": "International Journal of Molecular Sciences",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.3390/ijms272411482"
     },
     {
       "title": "Review assesses RNA interference for fungal disease control in field crops",
