@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 27, 2026, 2:56 a.m. CST",
-  "coverage": "The December 13–27 review added one core journal study from Weed Science on harvest weed seed retention in corn, soybean, and wheat. No new supplemental journal or institutional items, stage changes to existing entries, or link corrections were verified. All 11 core journals were checked. The four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology also supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles because its Advance listing was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and current issues. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and indexed records where Early View and RSS routes were unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records because direct early and current listings and sampled RSS routes were unavailable. All three supplemental journals were checked. Crop Protection supplied its latest issue and indexed records where its Articles in Press and issue archive routes were unavailable. Pest Management Science supplied Early View and its current issue. Phytopathology used indexed publisher listings and article records. Exact-journal Crossref requests yielded no usable records. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, and Nebraska Extension supplied direct listings. Minnesota Extension and Texas A&M AgriLife supplied direct crop or entomology hubs and indexed results for unavailable listings. USDA Agricultural Research Service used indexed agency publication records because direct listings and archives were unavailable. Broader searches covered peer-reviewed journals, land-grant Extension programs, research networks, and public research agencies.",
+  "checked": "December 27, 2026, 3:56 a.m. CST",
+  "coverage": "The December 13–27 review added two core journal First Look papers from Plant Disease on barley yellow dwarf management and cereal cyst nematode surveillance in wheat. No new supplemental journal or institutional items, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology also supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles because its Advance route was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and current volume listings. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and indexed records where Early View, Accepted Articles, and RSS routes were unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed APS listings and article records where direct early and regular listings and sampled RSS routes were unavailable. All three supplemental journals were checked. Crop Protection supplied Articles in Press and its latest issue, with an indexed issue archive. Pest Management Science supplied Early View and a current issue. Phytopathology used indexed APS listings and article records where the direct routes were unavailable. Exact-journal Crossref requests yielded no usable records. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA Agricultural Research Service supplied direct listings or archives. Minnesota Extension and Texas A&M AgriLife supplied direct crop or entomology hubs and indexed results for unavailable regional listings. Broader searches covered other peer-reviewed journals, land-grant Extension programs, public research agencies, and research networks.",
   "articles": [
     {
       "title": "Review of jasmonate-related defenses against crop pests and diseases",
@@ -417,6 +417,34 @@
       "priority": true,
       "summary": "In the 2025 Illinois trials, seed-treatment performance varied by site and product. The team also paired aerial imagery with field observations to identify disease hotspots for scouting. Controlled tests found the largest yield losses with early infections.",
       "url": "https://fieldadvisor.org/red-crown-rot-roundup-2025-research-findings-progress-report/"
+    },
+    {
+      "title": "Wheat resistance and insecticides for barley yellow dwarf",
+      "date": "2026-12-23",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Barley yellow dwarf and cultivar resistance",
+      "priority": true,
+      "summary": "Across six North Carolina field environments with low aphid pressure, Cowger et al. found that insecticide treatments reduced barley yellow dwarf severity and increased yield in susceptible winter wheat. The same treatments had little effect on severity or yield in two experimental lines carrying the Bdv2 resistance gene.",
+      "journal": "Plant Disease",
+      "stage": "First Look",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1094/PDIS-07-26-1305-RE"
+    },
+    {
+      "title": "Cereal cyst nematode survey in Shaanxi wheat fields",
+      "date": "2026-12-23",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Cereal cyst nematode surveillance",
+      "priority": false,
+      "summary": "Guo et al. detected cereal cyst nematodes in 158 of 435 soil samples collected from wheat fields in Shaanxi, China, in 2024–2025. Heterodera avenae was the predominant species, and detection rates varied across the surveyed districts.",
+      "journal": "Plant Disease",
+      "stage": "First Look",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1094/PDIS-07-26-1511-RE"
     },
     {
       "title": "Cell-wall damage signals and disease resistance in soybean and wheat",
