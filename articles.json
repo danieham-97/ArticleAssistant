@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 26, 2026, 11:55 p.m. CST",
-  "coverage": "The December 13–26 review added one peer-reviewed Plant Science article on mycorrhiza-induced wheat defenses against Septoria tritici blotch. The abstract, DOI, and ahead-of-print date were verified through PubMed because the direct publisher page was unavailable. No new institutional items, stage changes to existing entries, or link corrections were verified. All 11 core journals were checked. The four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles because its Advance listing was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and latest issues. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and indexed results for unavailable Early View and RSS routes. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed APS listings and article records because direct early and regular listings and sampled RSS routes were unavailable. All three supplemental journals were checked. Crop Protection supplied Articles in Press and indexed regular-issue coverage because its direct issue index and volumes 213 and 214 were unavailable. Pest Management Science supplied Early View and its current issue. Phytopathology used indexed APS listings and article records. Exact-journal Crossref requests yielded no usable records. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA Agricultural Research Service supplied direct listings or archives. Minnesota Extension and Texas A&M AgriLife supplied crop and entomology hubs and indexed results for unavailable regional listings. Broader checks covered peer-reviewed journals, land-grant Extension programs, public agencies, and research networks.",
+  "checked": "December 27, 2026, 12:55 a.m. CST",
+  "coverage": "The December 13–27 review added one peer-reviewed Early View article from the Journal of Integrative Plant Biology on soybean mosaic virus resistance. No new institutional items, stage changes to existing entries, or link corrections were verified. All 11 core journals were checked. The four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles because its Advance listing was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and latest issues. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and indexed results for unavailable Early View and RSS routes. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed APS listings and article records because direct early and regular listings and sampled RSS routes were unavailable. All three supplemental journals were checked. Crop Protection supplied Articles in Press and indexed regular-issue coverage because its direct issue index and volumes 213 and 214 were unavailable. Pest Management Science supplied Early View and its current issue. Phytopathology used indexed APS listings and article records. Exact-journal Crossref requests yielded no usable records. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA Agricultural Research Service supplied direct listings or archives. Minnesota Extension and Texas A&M AgriLife supplied crop and entomology hubs and indexed results for unavailable regional listings. Broader checks covered peer-reviewed journals, land-grant Extension programs, public agencies, and research networks.",
   "articles": [
     {
       "title": "Review of jasmonate-related defenses against crop pests and diseases",
@@ -1140,6 +1140,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.2026587/full"
+    },
+    {
+      "title": "Host defenses against soybean mosaic virus",
+      "date": "2026-12-18",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Soybean mosaic virus and host resistance",
+      "priority": true,
+      "summary": "He et al. found that soybean plants with stronger activity in an antiviral defense pathway showed greater resistance to soybean mosaic virus. The evidence comes from controlled plant experiments.",
+      "journal": "Journal of Integrative Plant Biology",
+      "stage": "Early View",
+      "linkText": "Read the article",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/jipb.70491"
     },
     {
       "title": "Cotton-associated microbes for disease suppression",
