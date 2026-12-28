@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 28, 2026, 2:56 a.m. CST",
-  "coverage": "The December 14–28 review and follow-up searches added one previously unlisted core-journal article on alfalfa weed management, first published December 2. No other new matches, publication-stage upgrades, or link corrections were verified in the sources checked. All 11 core journals were checked. The four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles where its Advance route was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and latest volumes. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and indexed publisher records where Early View was unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records where direct early, regular, and sampled RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and current and December issues. Crop Protection supplied its homepage, Articles in Press, and issue archive. Indexed publisher records supplemented unavailable direct latest issues and RSS. Phytopathology used indexed publisher listings and article records where direct early, regular, and sampled RSS routes were unavailable. Exact-journal Crossref queries were inaccessible through public retrieval. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA Agricultural Research Service supplied public listings. Minnesota Extension supplied its Crop News homepage and crop hub while the December archive was unavailable. Texas A&M AgriLife supplied its entomology hub and indexed records where the South Texas regional IPM and Texas Row Crops Newsletter routes were unavailable. Broader searches included peer-reviewed journals, land-grant Extension programs, public research agencies, and research networks.",
+  "checked": "December 28, 2026, 6:57 a.m. CST",
+  "coverage": "The December 14–28 review verified three new peer-reviewed articles from journals outside the core and supplemental lists. No new institutional items, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. The four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles where Advance was unavailable. Both Cambridge journals supplied Accepted Manuscripts and Latest Volume. Weed Science FirstView was accessible directly, and Weed Technology used its indexed FirstView listing. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and indexed publisher records where Early View was unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records where direct early, regular, and RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and current and December issues. Crop Protection supplied its homepage and used indexed publisher records where its issues, Articles in Press, and RSS routes were unavailable. Phytopathology used indexed publisher listings and records where direct early, regular, and RSS routes were unavailable. Exact-journal Crossref index-date queries for the 14 journals were inaccessible. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and USDA Agricultural Research Service supplied public listings. Minnesota Extension supplied its crop hub where its Crop News homepage and December archive were unavailable. Texas A&M AgriLife supplied its entomology hub and indexed records where its South Texas regional IPM and Texas Row Crops Newsletter routes were unavailable. Broader searches included peer-reviewed journals, land-grant Extension programs, public research agencies, and research networks.",
   "articles": [
     {
       "title": "Crop rotation, tillage, and herbicide-resistant kochia",
@@ -136,6 +136,20 @@
       "url": "https://doi.org/10.1016/j.rsase.2026.102382"
     },
     {
+      "title": "Intercropping and fertilization in barley and forage mixtures",
+      "date": "2026-12-26",
+      "crops": [
+        "barley"
+      ],
+      "topic": "Intercropping, weeds, and disease",
+      "priority": false,
+      "summary": "Gökçe et al. examined how intercropping and fertilization influenced insect diversity, weed abundance, and disease incidence in barley and other forage crops. This description is based on the publisher’s title.",
+      "journal": "International Journal of Pest Management",
+      "stage": "Published online",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1080/09670874.2026.2774203"
+    },
+    {
       "title": "Bacterial blend suppresses barley root rot in controlled tests",
       "date": "2026-12-25",
       "crops": [
@@ -205,6 +219,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.mdpi.com/2075-4450/18/1/11"
+    },
+    {
+      "title": "Southern corn leaf blight resistance across six field environments",
+      "date": "2026-12-25",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Southern corn leaf blight and host resistance",
+      "priority": true,
+      "summary": "Singh et al. evaluated 56 corn entries at two Indian sites over three seasons. MIL 2–173-2 had the lowest average southern corn leaf blight severity and intermediate stability across environments, making it a candidate for further resistance testing.",
+      "journal": "Archives of Phytopathology and Plant Protection",
+      "stage": "Published online",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1080/03235408.2026.2782876"
     },
     {
       "title": "Digital weed and pest management tools for cotton",
@@ -762,6 +790,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1984475/abstract"
+    },
+    {
+      "title": "Mapping push–pull suitability for maize pests in Malawi",
+      "date": "2026-12-22",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Stemborers, fall armyworm, Striga, and push–pull IPM",
+      "priority": false,
+      "summary": "Meltus et al. mapped where conventional and drought-tolerant push–pull systems may suit Malawi’s maize fields, accounting for stemborers, fall armyworm, Striga, and companion crops. The models identified about 68% of conventional sites and 74% of drought-tolerant sites during validation.",
+      "journal": "International Journal of Pest Management",
+      "stage": "Published online",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1080/09670874.2026.2780872"
     },
     {
       "title": "How common ragweed affects corn germination and early growth",
