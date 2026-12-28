@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 28, 2026, 10:57 a.m. CST",
-  "coverage": "The December 14–28 review verified two peer-reviewed studies from outside the core and supplemental journal lists, both published December 28 in Plants. One existing Weed Technology entry received its direct article link. No new institutional items or publication-stage upgrades were verified. All 11 core journals were checked. Both Cambridge journals supplied Accepted Manuscripts, FirstView, and latest volumes. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied direct Advance listings. Journal of Insect Science supplied homepage Latest Articles where Advance was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and used journal-specific search where Early View and sampled RSS were unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records where direct early, regular, and RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and current and December issues. Crop Protection supplied its issue archive and latest issue contents and used indexed records where Articles in Press and RSS were unavailable. Phytopathology used indexed publisher listings and article records where direct early, regular, and RSS routes were unavailable. Exact-journal Crossref index-date queries were inaccessible for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and USDA Agricultural Research Service supplied public listings. Minnesota Extension supplied its Crop News homepage and crop hub where the December archive was unavailable. Texas A&M AgriLife supplied its entomology hub and indexed records where the South Texas regional IPM and Texas Row Crops Newsletter routes were unavailable. Broader searches covered peer-reviewed journals, land-grant Extension programs, research networks, and public research agencies.",
+  "checked": "December 28, 2026, 3:56 p.m. CST",
+  "coverage": "The December 14–28 review added two previously untracked peer-reviewed articles from the Pakistan Journal of Botany. Both appeared in the issue released December 28, with publisher-confirmed August first-online dates. No new institutional updates, publication-stage upgrades to existing entries, or link corrections were verified. All 11 core journals were checked. Both Cambridge journals supplied Accepted Manuscripts, FirstView, and latest volumes. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied direct Advance listings. Journal of Insect Science supplied homepage Latest Articles where Advance was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and used indexed publisher records where Early View and sampled RSS were unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records where direct early, regular, and RSS routes were unavailable. All three supplemental journals were checked. Crop Protection supplied Articles in Press, its issue archive, and its latest issue, with RSS unavailable. Pest Management Science supplied Early View and current and December issues. Phytopathology used indexed publisher listings and records where direct early, regular, and RSS routes were unavailable. Exact-journal Crossref index-date queries were inaccessible for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and USDA Agricultural Research Service supplied public listings. Minnesota Extension supplied its December archive and crop hub. Texas A&M AgriLife supplied its entomology hub and used indexed records where the regional IPM and Texas Row Crops Newsletter routes were unavailable. Broader searches covered peer-reviewed journals, land-grant Extension programs, research networks, and public research agencies.",
   "articles": [
     {
       "title": "Crop rotation, tillage, and herbicide-resistant kochia",
@@ -3583,6 +3583,34 @@
       "stage": "Just Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1094/PHYTO-04-26-0137-R"
+    },
+    {
+      "title": "Stripe rust resistance and yield traits in bread wheat",
+      "date": "2026-08-30",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Stripe rust and host resistance",
+      "priority": true,
+      "summary": "Khan et al. screened 53 bread wheat genotypes and found strong adult-plant resistance in 18. Under stripe rust pressure, a longer grain-filling period was associated with heavier grain and greater grain weight per spike.",
+      "journal": "Pakistan Journal of Botany",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://pakbs.org/pjbot/paper_details.php?id=13986"
+    },
+    {
+      "title": "Fungal stalk rot in maize fields in Haripur, Pakistan",
+      "date": "2026-08-25",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Fungal stalk rot and field diagnosis",
+      "priority": true,
+      "summary": "Bano et al. sampled 50 corn plants with stalk rot symptoms across fields in Haripur, Pakistan. Fusarium moniliforme and Macrophomina phaseolina were the most frequently detected fungi associated with the disease.",
+      "journal": "Pakistan Journal of Botany",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://pakbs.org/pjbot/paper_details.php?id=13773"
     },
     {
       "title": "Wheat stripe rust surveillance across five regions of Tibet",
