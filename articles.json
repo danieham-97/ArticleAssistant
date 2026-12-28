@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 28, 2026, 1:56 a.m. CST",
-  "coverage": "The December 14–28 review and follow-up searches added two peer-reviewed journal entries: an accepted manuscript from outside the core and supplemental lists, dated December 27, and a previously unlisted core-journal article first published December 2. No additional supplemental-journal or institutional matches, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. The four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles where its Advance route was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and latest volumes. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and indexed publisher records where Early View was unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records where direct early, regular, and sampled RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and current and December issues. Crop Protection supplied its homepage and Articles in Press on follow-up, with indexed publisher records supplementing unavailable issue, archive, and RSS routes. Phytopathology used indexed publisher listings and article records where direct early, regular, and sampled RSS routes were unavailable. Exact-journal Crossref queries were inaccessible through public retrieval. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA Agricultural Research Service supplied public listings. Minnesota Extension supplied its crop hub and indexed Crop News records where the homepage and December archive were unavailable. Texas A&M AgriLife supplied its entomology hub and indexed records where the South Texas regional IPM and Texas Row Crops Newsletter were unavailable. Broader searches included peer-reviewed journals, land-grant Extension programs, public research agencies, and research networks.",
+  "checked": "December 28, 2026, 2:56 a.m. CST",
+  "coverage": "The December 14–28 review and follow-up searches added one previously unlisted core-journal article on alfalfa weed management, first published December 2. No other new matches, publication-stage upgrades, or link corrections were verified in the sources checked. All 11 core journals were checked. The four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles where its Advance route was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and latest volumes. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and indexed publisher records where Early View was unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records where direct early, regular, and sampled RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and current and December issues. Crop Protection supplied its homepage, Articles in Press, and issue archive. Indexed publisher records supplemented unavailable direct latest issues and RSS. Phytopathology used indexed publisher listings and article records where direct early, regular, and sampled RSS routes were unavailable. Exact-journal Crossref queries were inaccessible through public retrieval. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA Agricultural Research Service supplied public listings. Minnesota Extension supplied its Crop News homepage and crop hub while the December archive was unavailable. Texas A&M AgriLife supplied its entomology hub and indexed records where the South Texas regional IPM and Texas Row Crops Newsletter routes were unavailable. Broader searches included peer-reviewed journals, land-grant Extension programs, public research agencies, and research networks.",
   "articles": [
     {
       "title": "Crop rotation, tillage, and herbicide-resistant kochia",
@@ -3383,6 +3383,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1017/wsc.2026.10162"
+    },
+    {
+      "title": "Herbicide options for glyphosate-resistant Palmer amaranth in alfalfa",
+      "date": "2026-12-02",
+      "crops": [
+        "alfalfa"
+      ],
+      "topic": "Palmer amaranth and herbicide field trials",
+      "priority": false,
+      "summary": "In two seasons of Knoxville, Tennessee, field trials in glyphosate-resistant alfalfa, glyphosate plus flumioxazin gave 95% weed control. The mixture caused early crop injury that resolved within three weeks, with no detected reduction in forage accumulation or nutritive value.",
+      "journal": "Weed Technology",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1017/wet.2026.10153"
     },
     {
       "title": "Argentina’s 2025–26 REM insect and disease survey",
