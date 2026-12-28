@@ -1,8 +1,53 @@
 {
   "mode": "public",
-  "checked": "December 27, 2026, 9:56 p.m. CST",
-  "coverage": "The December 13–27 review and follow-up searches added two previously unlisted items with earlier first-online dates: one supplemental peer-reviewed journal article (December 6) and one original research network survey (December 1). No publication-stage upgrades or link corrections were verified. All 11 core journals were checked. The four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles where its Advance route was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and latest volumes. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and indexed publisher records where Early View was unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records where direct early, regular, and sampled RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current and December issues. Crop Protection supplied its homepage, issue archive, and March issue. Its April issue, Articles in Press, and RSS were unavailable, so journal-specific search supplemented those routes. Phytopathology used indexed publisher listings and article records where direct early, regular, and sampled RSS routes were unavailable. Exact-journal Crossref queries were inaccessible through public retrieval. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA Agricultural Research Service supplied accessible listings. Minnesota Extension supplied its crop hub and December Crop News archive where the Crop News homepage was unavailable. Texas A&M AgriLife supplied its entomology hub and indexed records where the South Texas regional IPM and Texas Row Crops Newsletter routes were unavailable. Broader searches covered peer-reviewed journals, land-grant Extension programs, public research agencies, and research networks, including Aapresid’s original survey release.",
+  "checked": "December 27, 2026, 10:57 p.m. CST",
+  "coverage": "The review overlapped December 13–27 and captured three newly accessible core-journal manuscripts dated December 28 by Cambridge University Press. No new supplemental-journal or institutional matches, publication-stage upgrades, or link corrections were verified in the sources checked. All 11 core journals were checked. The four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles where its Advance route was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and latest volumes. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and indexed publisher records where Early View was unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records where direct early, regular, and sampled RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and current and December issues. Crop Protection used indexed publisher article records where direct issue, archive, Articles in Press, and RSS routes were unavailable. Phytopathology used indexed publisher listings and article records where direct early, regular, and sampled RSS routes were unavailable. Exact-journal Crossref queries were inaccessible through public retrieval. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA Agricultural Research Service supplied public listings. Minnesota Extension supplied its crop hub and indexed Crop News posts where its homepage and monthly archive were unavailable. Texas A&M AgriLife supplied its entomology hub and indexed records where regional IPM and the Texas Row Crops Newsletter were unavailable. Broader searches covered peer-reviewed journals, land-grant Extension programs, public research agencies, and research networks.",
   "articles": [
+    {
+      "title": "Crop rotation, tillage, and herbicide-resistant kochia",
+      "date": "2026-12-28",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Herbicide-resistant kochia and crop rotation",
+      "priority": false,
+      "summary": "At four sites in Wyoming, Nebraska, and Montana, a rotation that included corn, dry bean, small grain, and sugar beet produced fewer kochia seeds per square meter than the other rotations. Intensive tillage also reduced seed production relative to minimum tillage.",
+      "journal": "Weed Science",
+      "stage": "Accepted manuscript",
+      "linkText": "Publisher listing",
+      "url": "https://www.cambridge.org/core/journals/weed-science/accepted-manuscripts"
+    },
+    {
+      "title": "Preplant burndown timing for Italian ryegrass in Tennessee",
+      "date": "2026-12-28",
+      "crops": [
+        "corn",
+        "soybean",
+        "cotton"
+      ],
+      "topic": "Italian ryegrass and preplant burndown",
+      "priority": false,
+      "summary": "In two seasons of Gibson County, Tennessee, field trials, February and March burndown generally controlled Italian ryegrass better than April applications. Glyphosate mixtures with clethodim, tiafenacil, or saflufenacil gave the most consistent control among the tested treatments.",
+      "journal": "Weed Technology",
+      "stage": "Accepted manuscript",
+      "linkText": "Publisher listing",
+      "url": "https://www.cambridge.org/core/journals/weed-technology/accepted-manuscripts"
+    },
+    {
+      "title": "Spray adjuvants and epyrifenacil performance",
+      "date": "2026-12-28",
+      "crops": [
+        "soybean",
+        "wheat"
+      ],
+      "topic": "Preplant weed control and spray adjuvants",
+      "priority": false,
+      "summary": "Nebraska field and greenhouse trials found that adding a spray adjuvant improved epyrifenacil control of the tested weeds at lower doses. The study evaluated weed control for potential preplant use in soybean and wheat.",
+      "journal": "Weed Technology",
+      "stage": "Accepted manuscript",
+      "linkText": "Publisher listing",
+      "url": "https://www.cambridge.org/core/journals/weed-technology/open-access"
+    },
     {
       "title": "Review of fungal biological control for insect pests in corn and cotton",
       "date": "2026-12-27",
