@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 28, 2026, 3:56 p.m. CST",
-  "coverage": "The December 14–28 review added two previously untracked peer-reviewed articles from the Pakistan Journal of Botany. Both appeared in the issue released December 28, with publisher-confirmed August first-online dates. No new institutional updates, publication-stage upgrades to existing entries, or link corrections were verified. All 11 core journals were checked. Both Cambridge journals supplied Accepted Manuscripts, FirstView, and latest volumes. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied direct Advance listings. Journal of Insect Science supplied homepage Latest Articles where Advance was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and used indexed publisher records where Early View and sampled RSS were unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records where direct early, regular, and RSS routes were unavailable. All three supplemental journals were checked. Crop Protection supplied Articles in Press, its issue archive, and its latest issue, with RSS unavailable. Pest Management Science supplied Early View and current and December issues. Phytopathology used indexed publisher listings and records where direct early, regular, and RSS routes were unavailable. Exact-journal Crossref index-date queries were inaccessible for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and USDA Agricultural Research Service supplied public listings. Minnesota Extension supplied its December archive and crop hub. Texas A&M AgriLife supplied its entomology hub and used indexed records where the regional IPM and Texas Row Crops Newsletter routes were unavailable. Broader searches covered peer-reviewed journals, land-grant Extension programs, research networks, and public research agencies.",
+  "checked": "December 28, 2026, 4:56 p.m. CST",
+  "coverage": "The December 14–28 review added one previously untracked peer-reviewed article on western corn rootworm from the Journal of Experimental Botany. Oxford first posted it December 1 and released its corrected and typeset version December 15. No new institutional updates, publication-stage upgrades to existing entries, or link corrections were verified. All 11 core journals were checked. Both Cambridge titles supplied Accepted Manuscripts, FirstView, and latest volumes. The four Oxford titles supplied regular issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage coverage where Advance was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and used indexed publisher records where Early View and sampled RSS were unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed listings and publisher records where direct early, regular, and RSS routes were unavailable. All three supplemental journals were checked. Crop Protection supplied its issue archive and newest issue, with indexed coverage for Articles in Press where direct access and RSS were unavailable. Pest Management Science supplied Early View and current and December issues. Phytopathology used indexed publisher listings and records where direct early, regular, and RSS routes were unavailable. Exact-journal Crossref index-date requests were inaccessible for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and USDA Agricultural Research Service supplied public listings. Minnesota Extension supplied its Crop News homepage and crop hub, with its December archive unavailable directly. Texas A&M AgriLife supplied its entomology hub and indexed coverage for the regional IPM and Texas Row Crops Newsletter routes. Broader searches covered peer-reviewed journals, land-grant Extension programs, research networks, and public research agencies.",
   "articles": [
     {
       "title": "Crop rotation, tillage, and herbicide-resistant kochia",
@@ -3541,6 +3541,20 @@
       "stage": "Research network resource",
       "linkText": "Read the update",
       "url": "https://www.aapresid.org.ar/es/novedades/6b0f1560b66d690e11dc5608"
+    },
+    {
+      "title": "Corn root lignin and western corn rootworm feeding",
+      "date": "2026-12-01",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Western corn rootworm and root defenses",
+      "priority": true,
+      "summary": "Paddock et al. found that western corn rootworm larvae grew less on corn roots with a higher share of guaiacyl lignin and tended to avoid those roots when offered a choice. The findings come from controlled assays.",
+      "journal": "Journal of Experimental Botany",
+      "stage": "Advance Article",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1093/jxb/erag596"
     },
     {
       "title": "Image classification for three corn foliar diseases",
