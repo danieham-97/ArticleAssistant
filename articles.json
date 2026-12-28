@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 28, 2026, 7:57 a.m. CST",
-  "coverage": "The December 14–28 review verified two new core-journal articles, both in Plant Disease First Look. No new supplemental journal articles, outside-list research, institutional updates, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Both Cambridge journals supplied Accepted Manuscripts, FirstView, and latest volumes. The four Oxford journals supplied current issues. Journal of Integrated Pest Management and Environmental Entomology supplied direct Advance listings, Journal of Economic Entomology used its indexed Advance listing, and Journal of Insect Science supplied homepage Latest Articles where Advance was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and used indexed publisher records where Early View and sampled RSS were unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records where direct early, regular, and RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and current and December issues. Crop Protection supplied its latest volume and used indexed records where its homepage, articles in press, issue archive, and RSS were unavailable. Phytopathology used indexed early, regular, and article records where direct listings and RSS were unavailable. Exact-journal Crossref index-date queries were inaccessible for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and USDA Agricultural Research Service supplied public listings. Minnesota Extension supplied its Crop News homepage and crop hub where the December archive was unavailable. Texas A&M AgriLife supplied its entomology hub and indexed records where the regional IPM and Texas Row Crops Newsletter routes were unavailable. Broader searches included peer-reviewed journals, land-grant Extension programs, public research agencies, and research networks.",
+  "checked": "December 28, 2026, 8:56 a.m. CST",
+  "coverage": "The December 14–28 review verified two new core-journal studies on herbicide resistance, one each in Weed Science and Weed Technology. Cambridge publisher listings supplied December 28 publication dates and abstracts. Individual article links were unavailable. No new supplemental journal articles, outside-list research, institutional updates, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Both Cambridge journals supplied Accepted Manuscripts, FirstView, and latest volumes. All four Oxford journals supplied current issues. Journal of Integrated Pest Management and Environmental Entomology supplied direct Advance listings, Journal of Economic Entomology used its indexed Advance listing, and Journal of Insect Science supplied homepage Latest Articles where Advance was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and used indexed publisher records where Early View and sampled RSS were unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records where direct early, regular, and RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View through an alternate publisher URL and current and December issues. Crop Protection supplied its issue archive and used indexed records where Articles in Press, the latest issue contents, and RSS were unavailable. Phytopathology used indexed listings and article records where direct early, regular, and RSS routes were unavailable. Exact-journal Crossref index-date queries were inaccessible for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and USDA Agricultural Research Service supplied public listings. Minnesota Extension supplied its Crop News homepage, December archive, and crop hub. Texas A&M AgriLife supplied its entomology hub and used indexed records where the regional IPM and Texas Row Crops Newsletter routes were unavailable. Broader searches included peer-reviewed journals, land-grant Extension programs, public research agencies, and research networks.",
   "articles": [
     {
       "title": "Crop rotation, tillage, and herbicide-resistant kochia",
@@ -47,6 +47,35 @@
       "stage": "Accepted manuscript",
       "linkText": "Publisher listing",
       "url": "https://www.cambridge.org/core/journals/weed-technology/open-access"
+    },
+    {
+      "title": "Clodinafop resistance in Italian ryegrass from Anhui",
+      "date": "2026-12-28",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Italian ryegrass and Group 1 herbicide resistance",
+      "priority": false,
+      "summary": "Han et al. screened 10 Italian ryegrass populations from Anhui, China, for resistance to a herbicide used in wheat. Two resisted clodinafop-propargyl and also showed cross-resistance to pinoxaden and fenoxaprop. The study linked the stronger resistance to changes in the herbicide’s target enzyme.",
+      "journal": "Weed Science",
+      "stage": "Published",
+      "linkText": "Publisher listing",
+      "url": "https://www.cambridge.org/core/journals/weed-science/listing?pageNum=1"
+    },
+    {
+      "title": "Dicamba resistance in Palmer amaranth and waterhemp from three states",
+      "date": "2026-12-28",
+      "crops": [
+        "soybean",
+        "cotton"
+      ],
+      "topic": "Palmer amaranth, waterhemp, and dicamba resistance",
+      "priority": false,
+      "summary": "Varanasi et al. confirmed dicamba resistance in greenhouse tests of Palmer amaranth collected from a Kansas soybean field and an Arkansas cotton field, and waterhemp from an Iowa soybean field. The Iowa waterhemp showed the highest resistance among the populations tested.",
+      "journal": "Weed Technology",
+      "stage": "Published",
+      "linkText": "Publisher listing",
+      "url": "https://www.cambridge.org/core/publications/open-access/listing?pageNum=23"
     },
     {
       "title": "Review of fungal biological control for insect pests in corn and cotton",
