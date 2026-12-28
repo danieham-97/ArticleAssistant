@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 27, 2026, 10:57 p.m. CST",
-  "coverage": "The review overlapped December 13–27 and captured three newly accessible core-journal manuscripts dated December 28 by Cambridge University Press. No new supplemental-journal or institutional matches, publication-stage upgrades, or link corrections were verified in the sources checked. All 11 core journals were checked. The four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles where its Advance route was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and latest volumes. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and indexed publisher records where Early View was unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records where direct early, regular, and sampled RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and current and December issues. Crop Protection used indexed publisher article records where direct issue, archive, Articles in Press, and RSS routes were unavailable. Phytopathology used indexed publisher listings and article records where direct early, regular, and sampled RSS routes were unavailable. Exact-journal Crossref queries were inaccessible through public retrieval. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA Agricultural Research Service supplied public listings. Minnesota Extension supplied its crop hub and indexed Crop News posts where its homepage and monthly archive were unavailable. Texas A&M AgriLife supplied its entomology hub and indexed records where regional IPM and the Texas Row Crops Newsletter were unavailable. Broader searches covered peer-reviewed journals, land-grant Extension programs, public research agencies, and research networks.",
+  "checked": "December 28, 2026, 1:56 a.m. CST",
+  "coverage": "The December 14–28 review and follow-up searches added two peer-reviewed journal entries: an accepted manuscript from outside the core and supplemental lists, dated December 27, and a previously unlisted core-journal article first published December 2. No additional supplemental-journal or institutional matches, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. The four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles where its Advance route was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and latest volumes. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and indexed publisher records where Early View was unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records where direct early, regular, and sampled RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and current and December issues. Crop Protection supplied its homepage and Articles in Press on follow-up, with indexed publisher records supplementing unavailable issue, archive, and RSS routes. Phytopathology used indexed publisher listings and article records where direct early, regular, and sampled RSS routes were unavailable. Exact-journal Crossref queries were inaccessible through public retrieval. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA Agricultural Research Service supplied public listings. Minnesota Extension supplied its crop hub and indexed Crop News records where the homepage and December archive were unavailable. Texas A&M AgriLife supplied its entomology hub and indexed records where the South Texas regional IPM and Texas Row Crops Newsletter were unavailable. Broader searches included peer-reviewed journals, land-grant Extension programs, public research agencies, and research networks.",
   "articles": [
     {
       "title": "Crop rotation, tillage, and herbicide-resistant kochia",
@@ -62,6 +62,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.mdpi.com/2077-0472/17/1/46"
+    },
+    {
+      "title": "Drone imagery for weed detection across soybean growth stages",
+      "date": "2026-12-27",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Weed detection and drone-based scouting",
+      "priority": false,
+      "summary": "Pan et al. tested a weed-detection model on drone images from three soybean growth stages. It identified about 76% of labeled weeds, with performance varying by growth stage. The authors call for validation in more fields before using it to guide weed management.",
+      "journal": "Frontiers in Plant Science",
+      "stage": "Accepted manuscript",
+      "linkText": "Read the article",
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.2015760/abstract"
     },
     {
       "title": "Review of jasmonate-related defenses against crop pests and diseases",
@@ -3355,6 +3369,20 @@
       "stage": "Extension update",
       "linkText": "Read the update",
       "url": "https://crops.extension.iastate.edu/post/statewide-evaluation-foliar-fungicides-soybeans-2026-iowa"
+    },
+    {
+      "title": "Residual herbicide timing for resistant pigweeds in no-till soybean",
+      "date": "2026-12-02",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Herbicide-resistant pigweeds and planting into cereal rye",
+      "priority": false,
+      "summary": "At three Mid-Atlantic sites, delaying pyroxasulfone until after emergence or splitting residual applications between planting and postemergence improved season-long control of resistant pigweeds. Delaying cereal rye termination did not reduce soybean yield relative to standard termination in the trials.",
+      "journal": "Weed Science",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1017/wsc.2026.10162"
     },
     {
       "title": "Argentina’s 2025–26 REM insect and disease survey",
