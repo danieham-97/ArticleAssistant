@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 27, 2026, 1:56 p.m. CST",
-  "coverage": "The December 13–27 review verified one new peer-reviewed journal review from outside the named list. It found no verified new institutional updates, publication-stage upgrades, or link corrections. All 11 core journals were checked. The four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles where its Advance route was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and latest volumes. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and publisher records where Early View was unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used journal-specific indexed publisher listings and article records where direct early, regular, and sampled RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its December issue. Crop Protection supplied its latest issue through the journal homepage, with indexed results supplementing unavailable Articles in Press, archive, and RSS routes. Phytopathology used indexed publisher listings and article records where direct early, regular, and sampled RSS routes were unavailable. Exact-journal Crossref queries were inaccessible through public retrieval. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA Agricultural Research Service supplied accessible public listings. Minnesota Extension supplied its crop hub and December Crop News archive where the Crop News homepage was unavailable. Texas A&M AgriLife supplied its entomology hub and indexed results where the South Texas regional IPM and Texas Row Crops Newsletter routes were unavailable. Broader searches also covered peer-reviewed journals, land-grant Extension programs, public research agencies, and research networks.",
+  "checked": "December 27, 2026, 9:56 p.m. CST",
+  "coverage": "The December 13–27 review and follow-up searches added two previously unlisted items with earlier first-online dates: one supplemental peer-reviewed journal article (December 6) and one original research network survey (December 1). No publication-stage upgrades or link corrections were verified. All 11 core journals were checked. The four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles where its Advance route was unavailable. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and latest volumes. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and indexed publisher records where Early View was unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records where direct early, regular, and sampled RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and its current and December issues. Crop Protection supplied its homepage, issue archive, and March issue. Its April issue, Articles in Press, and RSS were unavailable, so journal-specific search supplemented those routes. Phytopathology used indexed publisher listings and article records where direct early, regular, and sampled RSS routes were unavailable. Exact-journal Crossref queries were inaccessible through public retrieval. All six designated institutional sources were checked. Crop Protection Network, Iowa State Extension, Nebraska Extension, and USDA Agricultural Research Service supplied accessible listings. Minnesota Extension supplied its crop hub and December Crop News archive where the Crop News homepage was unavailable. Texas A&M AgriLife supplied its entomology hub and indexed records where the South Texas regional IPM and Texas Row Crops Newsletter routes were unavailable. Broader searches covered peer-reviewed journals, land-grant Extension programs, public research agencies, and research networks, including Aapresid’s original survey release.",
   "articles": [
     {
       "title": "Review of fungal biological control for insect pests in corn and cotton",
@@ -3270,6 +3270,20 @@
       "url": "https://doi.org/10.1094/PDIS-04-26-0793-RE"
     },
     {
+      "title": "Insect pest communities in Bt and non-Bt soybean in northwestern Argentina",
+      "date": "2026-12-06",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Bt soybean, insect scouting, and stink bugs",
+      "priority": true,
+      "summary": "Scouting in four commercial fields in northwestern Argentina found lower overall adjusted pest abundance in Cry1Ac Bt soybean and similar pest diversity in comparable Bt and non-Bt fields. Weevils and stink bugs were among the main non-target pests.",
+      "journal": "Pest Management Science",
+      "stage": "Early View",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1002/ps.71559"
+    },
+    {
       "title": "Barley field trial compares silicon and fungicide for Fusarium head blight",
       "date": "2026-12-04",
       "crops": [
@@ -3296,6 +3310,23 @@
       "stage": "Extension update",
       "linkText": "Read the update",
       "url": "https://crops.extension.iastate.edu/post/statewide-evaluation-foliar-fungicides-soybeans-2026-iowa"
+    },
+    {
+      "title": "Argentina’s 2025–26 REM insect and disease survey",
+      "date": "2026-12-01",
+      "crops": [
+        "corn",
+        "soybean",
+        "wheat",
+        "barley"
+      ],
+      "topic": "Regional pest surveillance, soybean sudden death syndrome, and wheat stripe rust",
+      "priority": true,
+      "summary": "Aapresid’s survey found black soybean weevil in five surveyed Córdoba departments and wheat stripe rust in 90% of surveyed wheat departments. It also reported more insecticide use against fall armyworm in late-planted Vip corn, mapped soybean sudden death syndrome for the first time, and reported barley net blotch.",
+      "journal": "Aapresid Red de Manejo de Plagas",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "url": "https://www.aapresid.org.ar/es/novedades/6b0f1560b66d690e11dc5608"
     },
     {
       "title": "Image classification for three corn foliar diseases",
