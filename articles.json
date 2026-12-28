@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 28, 2026, 6:57 a.m. CST",
-  "coverage": "The December 14–28 review verified three new peer-reviewed articles from journals outside the core and supplemental lists. No new institutional items, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. The four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles where Advance was unavailable. Both Cambridge journals supplied Accepted Manuscripts and Latest Volume. Weed Science FirstView was accessible directly, and Weed Technology used its indexed FirstView listing. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and indexed publisher records where Early View was unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records where direct early, regular, and RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and current and December issues. Crop Protection supplied its homepage and used indexed publisher records where its issues, Articles in Press, and RSS routes were unavailable. Phytopathology used indexed publisher listings and records where direct early, regular, and RSS routes were unavailable. Exact-journal Crossref index-date queries for the 14 journals were inaccessible. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and USDA Agricultural Research Service supplied public listings. Minnesota Extension supplied its crop hub where its Crop News homepage and December archive were unavailable. Texas A&M AgriLife supplied its entomology hub and indexed records where its South Texas regional IPM and Texas Row Crops Newsletter routes were unavailable. Broader searches included peer-reviewed journals, land-grant Extension programs, public research agencies, and research networks.",
+  "checked": "December 28, 2026, 7:57 a.m. CST",
+  "coverage": "The December 14–28 review verified two new core-journal articles, both in Plant Disease First Look. No new supplemental journal articles, outside-list research, institutional updates, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Both Cambridge journals supplied Accepted Manuscripts, FirstView, and latest volumes. The four Oxford journals supplied current issues. Journal of Integrated Pest Management and Environmental Entomology supplied direct Advance listings, Journal of Economic Entomology used its indexed Advance listing, and Journal of Insect Science supplied homepage Latest Articles where Advance was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and used indexed publisher records where Early View and sampled RSS were unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records where direct early, regular, and RSS routes were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and current and December issues. Crop Protection supplied its latest volume and used indexed records where its homepage, articles in press, issue archive, and RSS were unavailable. Phytopathology used indexed early, regular, and article records where direct listings and RSS were unavailable. Exact-journal Crossref index-date queries were inaccessible for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and USDA Agricultural Research Service supplied public listings. Minnesota Extension supplied its Crop News homepage and crop hub where the December archive was unavailable. Texas A&M AgriLife supplied its entomology hub and indexed records where the regional IPM and Texas Row Crops Newsletter routes were unavailable. Broader searches included peer-reviewed journals, land-grant Extension programs, public research agencies, and research networks.",
   "articles": [
     {
       "title": "Crop rotation, tillage, and herbicide-resistant kochia",
@@ -547,6 +547,34 @@
       "stage": "First Look",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1094/PDIS-07-26-1511-RE"
+    },
+    {
+      "title": "Barley resistance to bacterial leaf streak",
+      "date": "2026-12-23",
+      "crops": [
+        "barley"
+      ],
+      "topic": "Bacterial leaf streak and host resistance",
+      "priority": true,
+      "summary": "Ahmad et al. screened 700 barley lines for bacterial leaf streak. About 9% were highly resistant, and the analysis identified two genomic regions where resistance effects added together. The results identify material for resistance breeding.",
+      "journal": "Plant Disease",
+      "stage": "First Look",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1094/PDIS-10-26-1984-RE"
+    },
+    {
+      "title": "Resistance to powdery mildew and Fusarium head blight in wheat and relatives",
+      "date": "2026-12-23",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Powdery mildew, Fusarium head blight, and host resistance",
+      "priority": true,
+      "summary": "Wang et al. screened 394 wheat and related accessions for seedling powdery mildew resistance and tested 66 for Fusarium head blight in the field. Sixteen carried resistance genes for both diseases, identifying material that could support wheat breeding.",
+      "journal": "Plant Disease",
+      "stage": "First Look",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1094/PDIS-08-26-1679-RE"
     },
     {
       "title": "Cell-wall damage signals and disease resistance in soybean and wheat",
