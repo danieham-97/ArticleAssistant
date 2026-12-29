@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 29, 2026, 11:57 a.m. CST",
-  "coverage": "The December 15–29 review added two public agency reports from Rio Grande do Sul on corn leafhopper and bacterial disease scouting and on barley mycotoxins. No new journal articles, publication-stage upgrades, or link corrections were verified in the sources checked. All 11 core journals were checked. Both Cambridge journals supplied Accepted Manuscripts, FirstView, and latest volumes. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles because its Advance path was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues. Journal-specific searches supplemented unavailable Early View and RSS paths. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and records because direct early, current, and RSS paths were unavailable. All three supplemental journals were checked. Crop Protection supplied Articles in Press and its latest issue, with an indexed issue archive and unavailable RSS. Pest Management Science supplied Early View, current, and December issues. Phytopathology used indexed publisher listings and records because direct early, current, and RSS paths were unavailable. Exact-journal Crossref index-date queries were inaccessible for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and USDA Agricultural Research Service supplied public listings or archives. Minnesota Extension supplied its crop news homepage and indexed December archive. Texas A&M AgriLife Extension supplied its entomology hub and indexed South Texas IPM and Texas Row Crops Newsletter listings. Broader searches covered peer-reviewed journals, Extension programs, research networks, and public research agencies.",
+  "checked": "December 29, 2026, 12:56 p.m. CST",
+  "coverage": "The December 15–29 review added one public agency report on stink bug scouting in soybeans. No new journal articles, publication-stage upgrades, or link corrections were verified in the sources checked. All 11 core journals were checked. Both Cambridge journals supplied Accepted Manuscripts, FirstView, and latest volumes. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles because its Advance path was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues, supplemented by journal-specific searches because their Early View and RSS paths were unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and records because direct early, current, and RSS paths were unavailable. All three supplemental journals were checked. Crop Protection supplied Articles in Press and recent issue listings, with an indexed issue archive and unavailable RSS. Pest Management Science supplied Early View, current, and December issues. Phytopathology used indexed publisher listings and records because direct early, current, and RSS paths were unavailable. Exact-journal Crossref index-date queries were inaccessible for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, Minnesota Extension, and USDA Agricultural Research Service supplied public listings or archives. Texas A&M AgriLife Extension supplied its entomology hub and indexed South Texas IPM and Texas Row Crops Newsletter listings. Broader searches covered peer-reviewed journals, Extension programs, research networks, and public research agencies.",
   "articles": [
     {
       "title": "Laboratory screening of thymol-based antifungals against wheat and barley isolates",
@@ -133,6 +133,20 @@
       "stage": "In Press, Journal Pre-proof",
       "linkText": "Publisher listing",
       "url": "https://www.sciencedirect.com/journal/smart-agricultural-technology/articles-in-press"
+    },
+    {
+      "title": "Stink bug incidence rises in soybean fields in Mato Grosso do Sul",
+      "date": "2026-12-28",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Stink bugs and soybean scouting",
+      "priority": true,
+      "summary": "In its December 21–27 crop monitoring report, Conab recorded increased stink bug incidence in soybean fields at grain fill in Mato Grosso do Sul, Brazil. The report did not identify the species or quantify the increase.",
+      "journal": "Companhia Nacional de Abastecimento (Conab)",
+      "stage": "Agency report",
+      "linkText": "Read the update",
+      "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra/acompanhamento-das-lavouras-21-12-a-27-12-26/monitoramento-das-condicoes-das-lavouras"
     },
     {
       "title": "Review of fungal biological control for insect pests in corn and cotton",
