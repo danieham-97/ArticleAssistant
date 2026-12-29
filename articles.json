@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 29, 2026, 9:56 a.m. CST",
-  "coverage": "The December 15–29 review verified two new article links for existing entries on herbicide-resistant kochia and Italian ryegrass burndown. No new journal articles, institutional updates, or publication-stage upgrades were verified in the sources checked. All 11 core journals were checked. Both Cambridge journals supplied Accepted Manuscripts, FirstView, and latest volumes. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles because its Advance path was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues, with journal-specific search covering unavailable Early View and RSS paths. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records because their direct early, current, and RSS paths were unavailable. All three supplemental journals were checked. Crop Protection supplied Articles in Press and homepage listings, with an indexed issue archive and unavailable RSS. Pest Management Science supplied Early View, current, and December issues. Phytopathology used indexed publisher listings and article records because its direct early, current, and RSS paths were unavailable. Exact-journal Crossref index-date queries were inaccessible for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and USDA Agricultural Research Service supplied public listings or archives. Minnesota Extension supplied its crop news homepage and indexed December archive. Texas A&M AgriLife Extension supplied its entomology hub and indexed South Texas IPM and Texas Row Crops Newsletter listings. Broader searches covered peer-reviewed journals, Extension programs, research networks, and public research agencies.",
+  "checked": "December 29, 2026, 11:57 a.m. CST",
+  "coverage": "The December 15–29 review added two public agency reports from Rio Grande do Sul on corn leafhopper and bacterial disease scouting and on barley mycotoxins. No new journal articles, publication-stage upgrades, or link corrections were verified in the sources checked. All 11 core journals were checked. Both Cambridge journals supplied Accepted Manuscripts, FirstView, and latest volumes. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles because its Advance path was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues. Journal-specific searches supplemented unavailable Early View and RSS paths. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and records because direct early, current, and RSS paths were unavailable. All three supplemental journals were checked. Crop Protection supplied Articles in Press and its latest issue, with an indexed issue archive and unavailable RSS. Pest Management Science supplied Early View, current, and December issues. Phytopathology used indexed publisher listings and records because direct early, current, and RSS paths were unavailable. Exact-journal Crossref index-date queries were inaccessible for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and USDA Agricultural Research Service supplied public listings or archives. Minnesota Extension supplied its crop news homepage and indexed December archive. Texas A&M AgriLife Extension supplied its entomology hub and indexed South Texas IPM and Texas Row Crops Newsletter listings. Broader searches covered peer-reviewed journals, Extension programs, research networks, and public research agencies.",
   "articles": [
     {
       "title": "Laboratory screening of thymol-based antifungals against wheat and barley isolates",
@@ -661,6 +661,20 @@
       "stage": "First Look",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1094/PDIS-08-26-1679-RE"
+    },
+    {
+      "title": "Corn leafhoppers and bacterial disease in Rio Grande do Sul",
+      "date": "2026-12-23",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Corn leafhoppers and bacterial disease scouting",
+      "priority": false,
+      "summary": "Rio Grande do Sul’s bulletin 52/2026 reported bacterial disease in more humid areas and corn leafhoppers in young corn. The state’s field teams flagged early-stage fields for monitoring and control.",
+      "journal": "Rio Grande do Sul Secretariat of Agriculture (SEAPI)",
+      "stage": "Agency report",
+      "linkText": "Read the update",
+      "url": "https://agricultura.rs.gov.br/upload/arquivos/202612/28140219-boletim-integrado-agrometeorolo-gico-52-2026.pdf"
     },
     {
       "title": "Cell-wall damage signals and disease resistance in soybean and wheat",
@@ -1487,6 +1501,20 @@
       "stage": "Early View",
       "linkText": "Read the article",
       "url": "https://onlinelibrary.wiley.com/doi/10.1111/jipb.70491"
+    },
+    {
+      "title": "Barley harvest mycotoxins and malting quality in Rio Grande do Sul",
+      "date": "2026-12-18",
+      "crops": [
+        "barley"
+      ],
+      "topic": "Mycotoxins and grain quality",
+      "priority": true,
+      "summary": "Rio Grande do Sul’s bulletin 51/2026 reported higher mycotoxin levels and poorer malting quality in some barley harvested earlier in the season. Later-harvested barley had lower mycotoxin levels and better germination. Emater/RS-Ascar estimated that about 20% of the state’s 2026 barley harvest would go to malting.",
+      "journal": "Rio Grande do Sul Secretariat of Agriculture (SEAPI)",
+      "stage": "Agency report",
+      "linkText": "Read the update",
+      "url": "https://agricultura.rs.gov.br/upload/arquivos/202612/28144220-boletim-integrado-agrometeorologico-51-2026.pdf"
     },
     {
       "title": "Cotton-associated microbes for disease suppression",
