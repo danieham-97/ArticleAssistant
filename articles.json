@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 29, 2026, 12:55 a.m. CST",
-  "coverage": "The December 15–29 review added one peer-reviewed journal article on laboratory antifungal screening against wheat and barley isolates. No new institutional updates, publication-stage upgrades, or link corrections were verified. All 11 core journals were checked. Both Cambridge journals supplied Accepted Manuscripts, FirstView, and latest volumes. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles where Advance was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and used indexed publisher records where Early View and sampled RSS were unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and records where direct early, regular, and RSS routes were unavailable. All three supplemental journals were checked. Crop Protection supplied its latest issue and used indexed listings and records where Articles in Press, the direct archive, and RSS were unavailable. Pest Management Science supplied Early View and current and December issues. Phytopathology used indexed publisher listings and records where direct early, regular, and RSS routes were unavailable. Exact-journal Crossref index-date queries were inaccessible for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and USDA Agricultural Research Service supplied public listings. Minnesota Extension supplied its December archive and crop hub. Texas A&M AgriLife supplied its entomology hub and indexed records for its regional IPM page and Texas Row Crops Newsletter. Broader searches covered peer-reviewed journals, land-grant Extension programs, research networks, and public research agencies.",
+  "checked": "December 29, 2026, 7:56 a.m. CST",
+  "coverage": "The December 15–29 review found one new peer-reviewed journal article on Hessian fly detection in wheat. No institutional updates, publication-stage upgrades, or link corrections were verified in the sources checked. All 11 core journals were checked. Both Cambridge journals supplied Accepted Manuscripts, FirstView, and latest volumes. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles because its Advance path was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues. Public search supplemented their unavailable Early View and RSS paths. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records because direct early, regular, and RSS paths were unavailable. All three supplemental journals were checked. Crop Protection supplied its issue archive and homepage latest listings. Its direct Articles in Press and RSS paths were unavailable. Pest Management Science supplied Early View, current, and December issues. Phytopathology used indexed publisher listings and records because direct early, regular, and RSS paths were unavailable. Exact-journal Crossref index-date queries were inaccessible for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, Minnesota Extension, and USDA Agricultural Research Service supplied public listings or archives. Texas A&M AgriLife Extension supplied its entomology hub, with indexed results for its regional IPM page and Texas Row Crops Newsletter. Broader searches covered peer-reviewed journals, Extension programs, research networks, and public research agencies.",
   "articles": [
     {
       "title": "Laboratory screening of thymol-based antifungals against wheat and barley isolates",
@@ -119,6 +119,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.mdpi.com/2223-7747/16/1/58"
+    },
+    {
+      "title": "Hessian fly detection with leaf reflectance",
+      "date": "2026-12-28",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Hessian fly detection and diagnostics",
+      "priority": false,
+      "summary": "Opoku-Ware et al. used leaf reflectance measurements and machine learning to predict Hessian fly infestation in wheat. Summary based on the publisher’s title.",
+      "journal": "Smart Agricultural Technology",
+      "stage": "In Press, Journal Pre-proof",
+      "linkText": "Publisher listing",
+      "url": "https://www.sciencedirect.com/journal/smart-agricultural-technology/articles-in-press"
     },
     {
       "title": "Review of fungal biological control for insect pests in corn and cotton",
