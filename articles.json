@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 29, 2026, 7:56 a.m. CST",
-  "coverage": "The December 15–29 review found one new peer-reviewed journal article on Hessian fly detection in wheat. No institutional updates, publication-stage upgrades, or link corrections were verified in the sources checked. All 11 core journals were checked. Both Cambridge journals supplied Accepted Manuscripts, FirstView, and latest volumes. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles because its Advance path was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues. Public search supplemented their unavailable Early View and RSS paths. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records because direct early, regular, and RSS paths were unavailable. All three supplemental journals were checked. Crop Protection supplied its issue archive and homepage latest listings. Its direct Articles in Press and RSS paths were unavailable. Pest Management Science supplied Early View, current, and December issues. Phytopathology used indexed publisher listings and records because direct early, regular, and RSS paths were unavailable. Exact-journal Crossref index-date queries were inaccessible for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, Minnesota Extension, and USDA Agricultural Research Service supplied public listings or archives. Texas A&M AgriLife Extension supplied its entomology hub, with indexed results for its regional IPM page and Texas Row Crops Newsletter. Broader searches covered peer-reviewed journals, Extension programs, research networks, and public research agencies.",
+  "checked": "December 29, 2026, 9:56 a.m. CST",
+  "coverage": "The December 15–29 review verified two new article links for existing entries on herbicide-resistant kochia and Italian ryegrass burndown. No new journal articles, institutional updates, or publication-stage upgrades were verified in the sources checked. All 11 core journals were checked. Both Cambridge journals supplied Accepted Manuscripts, FirstView, and latest volumes. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles because its Advance path was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues, with journal-specific search covering unavailable Early View and RSS paths. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records because their direct early, current, and RSS paths were unavailable. All three supplemental journals were checked. Crop Protection supplied Articles in Press and homepage listings, with an indexed issue archive and unavailable RSS. Pest Management Science supplied Early View, current, and December issues. Phytopathology used indexed publisher listings and article records because its direct early, current, and RSS paths were unavailable. Exact-journal Crossref index-date queries were inaccessible for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and USDA Agricultural Research Service supplied public listings or archives. Minnesota Extension supplied its crop news homepage and indexed December archive. Texas A&M AgriLife Extension supplied its entomology hub and indexed South Texas IPM and Texas Row Crops Newsletter listings. Broader searches covered peer-reviewed journals, Extension programs, research networks, and public research agencies.",
   "articles": [
     {
       "title": "Laboratory screening of thymol-based antifungals against wheat and barley isolates",
@@ -29,8 +29,8 @@
       "summary": "At four sites in Wyoming, Nebraska, and Montana, a rotation that included corn, dry bean, small grain, and sugar beet produced fewer kochia seeds per square meter than the other rotations. Intensive tillage also reduced seed production relative to minimum tillage.",
       "journal": "Weed Science",
       "stage": "Accepted manuscript",
-      "linkText": "Publisher listing",
-      "url": "https://www.cambridge.org/core/journals/weed-science/accepted-manuscripts"
+      "linkText": "Read the article",
+      "url": "https://www.cambridge.org/core/journals/weed-science/article/evaluation-of-crop-rotation-tillage-and-herbicide-use-pattern-for-herbicideresistant-kochia-bassia-scoparia-management/98C4A13C36BF032D1317F7A9C01B9FDC"
     },
     {
       "title": "Preplant burndown timing for Italian ryegrass in Tennessee",
@@ -45,8 +45,8 @@
       "summary": "In two seasons of Gibson County, Tennessee, field trials, February and March burndown generally controlled Italian ryegrass better than April applications. Glyphosate mixtures with clethodim, tiafenacil, or saflufenacil gave the most consistent control among the tested treatments.",
       "journal": "Weed Technology",
       "stage": "Accepted manuscript",
-      "linkText": "Publisher listing",
-      "url": "https://www.cambridge.org/core/journals/weed-technology/accepted-manuscripts"
+      "linkText": "Read the article",
+      "url": "https://www.cambridge.org/core/journals/weed-technology/article/evaluating-preplant-burndown-timings-and-herbicide-selection-for-italian-ryegrass-lolium-perenne-ssp-multiflorum-control-in-tennessee/9B0AA689031F220D18B824D4D7081826"
     },
     {
       "title": "Spray adjuvants and epyrifenacil performance",
