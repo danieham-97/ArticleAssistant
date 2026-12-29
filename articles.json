@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 28, 2026, 4:56 p.m. CST",
-  "coverage": "The December 14–28 review added one previously untracked peer-reviewed article on western corn rootworm from the Journal of Experimental Botany. Oxford first posted it December 1 and released its corrected and typeset version December 15. No new institutional updates, publication-stage upgrades to existing entries, or link corrections were verified. All 11 core journals were checked. Both Cambridge titles supplied Accepted Manuscripts, FirstView, and latest volumes. The four Oxford titles supplied regular issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage coverage where Advance was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and used indexed publisher records where Early View and sampled RSS were unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed listings and publisher records where direct early, regular, and RSS routes were unavailable. All three supplemental journals were checked. Crop Protection supplied its issue archive and newest issue, with indexed coverage for Articles in Press where direct access and RSS were unavailable. Pest Management Science supplied Early View and current and December issues. Phytopathology used indexed publisher listings and records where direct early, regular, and RSS routes were unavailable. Exact-journal Crossref index-date requests were inaccessible for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and USDA Agricultural Research Service supplied public listings. Minnesota Extension supplied its Crop News homepage and crop hub, with its December archive unavailable directly. Texas A&M AgriLife supplied its entomology hub and indexed coverage for the regional IPM and Texas Row Crops Newsletter routes. Broader searches covered peer-reviewed journals, land-grant Extension programs, research networks, and public research agencies.",
+  "checked": "December 28, 2026, 6:55 p.m. CST",
+  "coverage": "The December 14–28 review added one previously untracked Weed Science accepted manuscript on cereal rye termination and pigweed management in early-planted soybean. It first appeared online December 17. The existing Plant Disease entry on soybean cyst nematode and Fusarium now uses the publisher’s First Look label. No new institutional updates or corrected links were verified. All 11 core journals were checked. Both Cambridge journals supplied Accepted Manuscripts, FirstView, and latest volumes. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied direct Advance listings. Journal of Insect Science supplied homepage Latest Articles where Advance was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and used indexed publisher records where Early View and sampled RSS were unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and records where direct early, regular, and RSS routes were unavailable. All three supplemental journals were checked. Crop Protection supplied Articles in Press, its issue archive, and its latest issue, with RSS unavailable. Pest Management Science supplied Early View and current and December issues. Phytopathology used indexed publisher listings and records where direct early, regular, and RSS routes were unavailable. Exact-journal Crossref index-date queries were inaccessible for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and USDA Agricultural Research Service supplied public listings. Minnesota Extension supplied its Crop News homepage and crop hub, with indexed coverage for the December archive. Texas A&M AgriLife supplied its entomology hub and indexed records for the regional IPM and Texas Row Crops Newsletter routes. Broader searches covered peer-reviewed journals, land-grant Extension programs, research networks, and public research agencies.",
   "articles": [
     {
       "title": "Crop rotation, tillage, and herbicide-resistant kochia",
@@ -2020,6 +2020,20 @@
       "url": "https://doi.org/10.1002/plr2.70080"
     },
     {
+      "title": "Cereal rye termination timing for early-planted soybean",
+      "date": "2026-12-17",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Cereal rye termination and pigweed management",
+      "priority": false,
+      "summary": "Across 20 U.S. site-years, Chudzik et al. found that terminating cereal rye at soybean emergence produced 61% more rye biomass with similar soybean yield to termination at planting. Termination at the first trifoliolate stage or later reduced yield by 22–34%, and a soil residual herbicide at termination reduced pigweed density by at least 52%.",
+      "journal": "Weed Science",
+      "stage": "Accepted manuscript",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1017/wsc.2026.10180"
+    },
+    {
       "title": "Review assesses RNA interference for fungal disease control in field crops",
       "date": "2026-12-16",
       "crops": [
@@ -2217,7 +2231,7 @@
       "priority": true,
       "summary": "Yin and Lahr compared four soybean cultivars and found that responses to soybean cyst nematode and Fusarium graminearum varied with cultivar resistance. PubMed records it as published online ahead of print on December 16.",
       "journal": "Plant Disease",
-      "stage": "Online ahead of print",
+      "stage": "First Look",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1094/PDIS-10-26-2134-RE"
     },
