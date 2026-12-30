@@ -1,8 +1,36 @@
 {
   "mode": "public",
-  "checked": "December 30, 2026, 5:57 a.m. CST",
-  "coverage": "The December 16–30 review verified one new peer-reviewed journal entry from Journal of Hazardous Materials and found no new institutional updates, publication-stage changes, or link corrections. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied current issue listings. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles. Journal of Insect Science supplied homepage Latest Articles because its Advance path was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues, with journal-specific searches supplementing unavailable Early View and RSS paths. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records because direct listing and RSS access was unavailable. All three supplemental journals were checked. Crop Protection supplied Articles in Press and its issue archive. Direct latest-volume detail and RSS were unavailable. Pest Management Science supplied Early View, current, and December issue listings. Phytopathology used indexed First Look and current issue listings because direct access was unavailable. Crossref index-date queries were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and USDA Agricultural Research Service supplied direct listings. Minnesota Extension used indexed December listings. Texas A&M AgriLife Extension supplied its entomology hub and indexed field crop IPM and newsletter pages. Broader searches included peer-reviewed journals, land-grant Extension programs, research networks, and public agencies. Brazil’s soybean rust tally in trade coverage remained unconfirmed by the original dashboard.",
+  "checked": "December 30, 2026, 9:56 a.m. CST",
+  "coverage": "The December 16–30 review verified two newly published peer-reviewed journal entries, from Insects and the International Journal of Plant Biology. No new institutional updates, publication-stage changes, or link corrections were verified. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles pages, and Journal of Insect Science supplied homepage Latest Articles. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues, with journal-specific searches supplementing unavailable Early View and RSS paths. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed First Look, Just Published, and current issue listings because direct access was unavailable. All three supplemental journals were checked. Crop Protection supplied Articles in Press, the issue archive, and March issue detail. April issue detail and RSS were unavailable. Pest Management Science supplied Early View, its current issue, and its December issue. Phytopathology used indexed First Look, Just Published, and current issue listings. Crossref index-date queries were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and USDA Agricultural Research Service supplied direct listings. Minnesota Extension used indexed listings. Texas A&M AgriLife Extension supplied its entomology hub, with index results used for Field Crop IPM and Texas Row Crops Newsletter coverage. Broader searches covered peer-reviewed journals, land-grant Extension programs, research networks, and public agencies. The Missouri SARE corn fungicide trial report still lacked a verifiable public release date.",
   "articles": [
+    {
+      "title": "Degree-day forecasting for cotton bollworm in northern Greece",
+      "date": "2026-12-30",
+      "crops": [
+        "cotton"
+      ],
+      "topic": "Cotton bollworm and scouting forecasts",
+      "priority": false,
+      "summary": "Across 10 growing seasons in northern Greece, a temperature-based forecast predicted the start of the July–August cotton bollworm flight within two days of the date estimated from pheromone traps. The forecast also held in the unusually warm 2024 season, when the flight began 13 days earlier than its previous average.",
+      "journal": "Insects",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.mdpi.com/2075-4450/18/1/27"
+    },
+    {
+      "title": "Physiological and Adaptive Bases of Wheat Rust Resistance in a Changing Climate",
+      "date": "2026-12-30",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Stripe rust, leaf rust, and stem rust resistance",
+      "priority": true,
+      "summary": "The review examines how heat, drought, and fluctuating moisture influence resistance to wheat stripe, leaf, and stem rust. It highlights that some resistance genes respond differently across temperatures and crop growth stages, with implications for breeding varieties that remain resistant under changing conditions.",
+      "journal": "International Journal of Plant Biology",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.mdpi.com/2037-0164/18/1/7"
+    },
     {
       "title": "Fungal biological control of soybean brown stink bug and effects on egg parasitoids",
       "date": "2026-12-29",
