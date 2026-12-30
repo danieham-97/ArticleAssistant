@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 29, 2026, 7:55 p.m. CST",
-  "coverage": "The December 15–29 review verified one new peer-reviewed article on biological control of soybean brown stink bug. No new institutional updates, publication-stage changes, or link corrections were verified. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume listings. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance listings. Journal of Insect Science supplied homepage Latest Articles because its Advance path was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues, supplemented by journal-specific searches because Early View and RSS were unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers were checked through indexed publisher listings or article records because direct early, current, and RSS paths were unavailable. All three supplemental journals were checked. Crop Protection supplied its Articles in Press listing and journal homepage. Its regular issues were checked through indexed publisher records because direct issue listings and RSS were unavailable. Pest Management Science supplied Early View, current, and December issue listings. Phytopathology was checked through indexed First Look and current issue listings because direct access was unavailable. Exact-journal Crossref queries were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, Minnesota Extension, and USDA Agricultural Research Service supplied public listings or archives. Texas A&M AgriLife Extension supplied its entomology hub and indexed field crop IPM and newsletter listings. Broader searches covered peer-reviewed journals, Extension programs, research networks, and public research agencies. The Brazil soybean rust tally reported in trade coverage remained unverified from the original dashboard.",
+  "checked": "December 30, 2026, 4:56 a.m. CST",
+  "coverage": "The December 16–30 review verified one new peer-reviewed journal entry from Molecular Plant Pathology and found no new institutional updates, publication-stage changes, or link corrections. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied current issue listings. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles. Journal of Insect Science supplied homepage Latest Articles because its Advance path was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues, with journal-specific searches supplementing unavailable Early View and RSS paths. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records because direct listing and RSS access was unavailable. All three supplemental journals were checked. Crop Protection supplied Articles in Press, its issue archive, and its April issue in progress. Its RSS path was unavailable. Pest Management Science supplied Early View, current, and December issue listings. Phytopathology used indexed First Look and current issue listings because direct access was unavailable. Crossref index-date queries were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and USDA Agricultural Research Service supplied direct listings. Minnesota Extension used indexed December listings. Texas A&M AgriLife Extension supplied its entomology hub and indexed field crop IPM and newsletter pages. Broader searches included peer-reviewed journals, land-grant Extension programs, research networks, and public agencies. Brazil’s soybean rust tally in trade coverage remained unconfirmed by the original dashboard.",
   "articles": [
     {
       "title": "Fungal biological control of soybean brown stink bug and effects on egg parasitoids",
@@ -731,6 +731,20 @@
       "stage": "Agency report",
       "linkText": "Read the update",
       "url": "https://agricultura.rs.gov.br/upload/arquivos/202612/28140219-boletim-integrado-agrometeorolo-gico-52-2026.pdf"
+    },
+    {
+      "title": "GmCIPK49 and soybean mosaic virus resistance",
+      "date": "2026-12-22",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Soybean mosaic virus and host resistance",
+      "priority": true,
+      "summary": "Chu et al. found that increasing expression of the soybean gene GmCIPK49 reduced soybean mosaic virus levels in treated and upper leaves of the susceptible cultivar Williams 82. The study used controlled plant experiments, and field performance remains unknown.",
+      "journal": "Molecular Plant Pathology",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://bsppjournals.onlinelibrary.wiley.com/doi/full/10.1111/mpp.70396"
     },
     {
       "title": "Cell-wall damage signals and disease resistance in soybean and wheat",
