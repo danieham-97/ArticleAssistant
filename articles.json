@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 30, 2026, 9:56 a.m. CST",
-  "coverage": "The December 16–30 review verified two newly published peer-reviewed journal entries, from Insects and the International Journal of Plant Biology. No new institutional updates, publication-stage changes, or link corrections were verified. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles pages, and Journal of Insect Science supplied homepage Latest Articles. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues, with journal-specific searches supplementing unavailable Early View and RSS paths. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed First Look, Just Published, and current issue listings because direct access was unavailable. All three supplemental journals were checked. Crop Protection supplied Articles in Press, the issue archive, and March issue detail. April issue detail and RSS were unavailable. Pest Management Science supplied Early View, its current issue, and its December issue. Phytopathology used indexed First Look, Just Published, and current issue listings. Crossref index-date queries were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and USDA Agricultural Research Service supplied direct listings. Minnesota Extension used indexed listings. Texas A&M AgriLife Extension supplied its entomology hub, with index results used for Field Crop IPM and Texas Row Crops Newsletter coverage. Broader searches covered peer-reviewed journals, land-grant Extension programs, research networks, and public agencies. The Missouri SARE corn fungicide trial report still lacked a verifiable public release date.",
+  "checked": "December 30, 2026, 5:56 p.m. CST",
+  "coverage": "The December 16–30 review added one peer-reviewed journal article, on a parasitoid of fall armyworm, first published December 27. No new institutional updates, publication-stage changes, or link corrections were verified. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles, and Journal of Insect Science supplied homepage Latest Articles. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues, with journal-specific searches supplementing unavailable Early View and RSS paths. Plant Disease and Plant Health Progress used indexed First Look, Just Published, and current issue listings. PhytoFrontiers used indexed journal and article results, with incomplete early and current listing coverage. All three supplemental journals were checked. Crop Protection supplied its issue archive and April issue. March issue coverage was indexed, and the main Articles in Press page and RSS were unavailable. Pest Management Science supplied Early View, its current issue, and its December issue. Phytopathology used indexed First Look, Just Published, and current issue listings. Crossref index-date queries were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Minnesota Extension, Nebraska Extension, and USDA Agricultural Research Service supplied direct listings. Texas A&M AgriLife Extension supplied its entomology hub, with indexed coverage of Field Crop IPM and the Texas Row Crops Newsletter. Broader searches covered peer-reviewed journals, land-grant Extension programs, research networks, and public agencies.",
   "articles": [
     {
       "title": "Degree-day forecasting for cotton bollworm in northern Greece",
@@ -246,6 +246,20 @@
       "stage": "Accepted manuscript",
       "linkText": "Read the article",
       "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.2015760/abstract"
+    },
+    {
+      "title": "Laboratory comparison of two fall armyworm parasitoid populations",
+      "date": "2026-12-27",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Fall armyworm and biological control",
+      "priority": false,
+      "summary": "Ferreira et al. found that two populations of the egg parasitoid Telenomus remus differed in which armyworm species they attacked in laboratory tests. Fall armyworm was the host most frequently parasitized by the genetically diverse population. The study did not test control in corn fields.",
+      "journal": "Entomologia Experimentalis et Applicata",
+      "stage": "Early View",
+      "linkText": "Read the article",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/eea.70239"
     },
     {
       "title": "Nicosulfuron breakdown products and soybean carryover risk",
