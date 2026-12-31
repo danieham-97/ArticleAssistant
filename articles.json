@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 31, 2026, 1:56 a.m. CST",
-  "coverage": "The December 16–31 review added one original Extension update from Rio Grande do Sul, Brazil, on corn leafhopper-associated stunt and soybean foliar disease scouting. No new journal articles, stage upgrades, or link corrections were verified. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles. Journal of Insect Science supplied Latest Articles. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues, with journal-specific searches supplementing unavailable Early View and RSS paths. Plant Disease and Plant Health Progress used indexed early-publication and issue results. PhytoFrontiers used indexed journal and article results, with incomplete early and regular listing coverage. All three supplemental journals were checked. Pest Management Science supplied Early View and its current and December issues. Phytopathology used indexed First Look, Just Published, and current issue listings. Crop Protection supplied its issue archive and a secondary Articles in Press page. The main Articles in Press page, recent issue detail, and RSS were unavailable. Crossref index-date queries were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, Minnesota Extension, and USDA Agricultural Research Service supplied direct listings. Texas A&M AgriLife Extension supplied its entomology hub, with indexed checks for Field Crop IPM and the Texas Row Crops Newsletter. Broader searches covered peer-reviewed journals, land-grant Extension programs, research networks, and public agencies.",
+  "checked": "December 31, 2026, 2:56 a.m. CST",
+  "coverage": "The December 16–31 review added one peer-reviewed Genes article on greenhouse wheat cultivar resistance to stripe rust, verified through indexed publisher metadata. Direct retrieval of the article and its pending DOI was unavailable. No institutional additions, stage upgrades, or link corrections were verified. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles, and Journal of Insect Science supplied Latest Articles. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues, with journal-specific searches supplementing unavailable Early View and RSS feeds. Plant Disease and Plant Health Progress used indexed journal listings and article records. PhytoFrontiers used indexed journal and article records, with incomplete early and issue coverage. All three supplemental journals were checked. Pest Management Science supplied Early View, its current issue, and its December issue. Crop Protection supplied Articles in Press and its issue archive, with recent issue detail and RSS unavailable. Phytopathology used indexed First Look, Just Published, and current issue results. Crossref index-date queries were unavailable for all 14 journals. All six designated institutional sources provided a direct listing. The Texas Row Crops Newsletter was checked through indexed results because its direct page was unavailable. Broader searches covered peer-reviewed journals, land-grant Extension programs, research networks, and public agencies.",
   "articles": [
     {
       "title": "Bacterial root colonization and soybean anthracnose control",
@@ -16,6 +16,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.mdpi.com/2076-2607/15/1/63"
+    },
+    {
+      "title": "Greenhouse comparison of wheat cultivar resistance to stripe rust",
+      "date": "2026-12-31",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Stripe rust and cultivar resistance",
+      "priority": true,
+      "summary": "In a greenhouse comparison, Yang et al. found that stripe rust developed less extensively in the wheat cultivar Qingchun 343 than in the susceptible cultivar Taichung 29. The study also compared gene activity during the two cultivars’ defense responses. Field performance remains unverified.",
+      "journal": "Genes",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.mdpi.com/2073-4425/18/1/68"
     },
     {
       "title": "Degree-day forecasting for cotton bollworm in northern Greece",
