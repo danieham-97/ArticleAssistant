@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 31, 2026, 3:55 a.m. CST",
-  "coverage": "The December 16–31 review verified no new matching articles or institutional updates in the available sources. The Smart Agricultural Technology review on digital weed control and pest scouting in cotton was updated from Journal Pre-proof to Published after Elsevier listed the final article in volume 16. Its December 24 first-online date was retained. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles. Journal of Insect Science supplied Latest Articles, and its Advance Articles URL was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues, with journal-specific searches supplementing unavailable Early View and RSS. Plant Disease and Plant Health Progress used indexed early or recent publication results. PhytoFrontiers used indexed journal and article records, with incomplete early and issue listing coverage. All three supplemental journals were checked. Crop Protection supplied Articles in Press and March and April issue listings, with partial April listing access and unavailable RSS. Pest Management Science supplied Early View, its current issue, and its December issue. Phytopathology used indexed journal and issue listings. Crossref index-date queries were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, Minnesota Extension, and USDA Agricultural Research Service supplied direct listings. Texas A&M AgriLife Extension supplied its entomology hub, with indexed checks for Field Crop IPM and the Texas Row Crops Newsletter. Broader searches covered peer-reviewed journals, land-grant Extension programs, research networks, and public agencies.",
+  "checked": "December 31, 2026, 4:55 a.m. CST",
+  "coverage": "The December 16–31 review added one peer-reviewed Environment International article on temperature and insecticide response in wheat aphids, first online December 25 and now published in volume 219. No new institutional updates, existing-entry stage upgrades, or link corrections were verified. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles, and Journal of Insect Science supplied Latest Articles. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues, with journal-specific searches supplementing unavailable Early View and RSS. Plant Disease and Plant Health Progress used indexed journal listings and article results. PhytoFrontiers used indexed journal and article results, with incomplete early and regular listing coverage. All three supplemental journals were checked. Pest Management Science supplied Early View, its current issue, and its December issue. Phytopathology used indexed journal and issue listings. Crop Protection supplied its March issue and indexed early-publication results. Direct Articles in Press, archive, April issue, and RSS paths were unavailable. Crossref index-date queries were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, Minnesota Extension, and USDA Agricultural Research Service supplied direct listings. Texas A&M AgriLife Extension supplied its entomology hub, with indexed checks for Field Crop IPM and the Texas Row Crops Newsletter. Broader searches covered peer-reviewed journals, land-grant Extension programs, research networks, and public agencies.",
   "articles": [
     {
       "title": "Bacterial root colonization and soybean anthracnose control",
@@ -489,6 +489,20 @@
       "stage": "Published online",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1080/03235408.2026.2782876"
+    },
+    {
+      "title": "Heat exposure and insecticide response in wheat aphids",
+      "date": "2026-12-25",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Grain aphids and temperature-dependent insecticide efficacy",
+      "priority": false,
+      "summary": "Wang et al. found that short-term heat exposure increased the English grain aphid’s susceptibility to imidacloprid in laboratory tests. A model built from those experiments predicted aphid mortality using independent field data from two wheat-growing regions in China. The authors called for further validation with other pests and insecticides.",
+      "journal": "Environment International",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1016/j.envint.2026.110686"
     },
     {
       "title": "Digital weed and pest management tools for cotton",
