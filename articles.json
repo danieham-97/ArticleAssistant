@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 31, 2026, 5:55 a.m. CST",
-  "coverage": "The December 16–31 review verified no new matching articles or institutional updates in the available sources. The Journal of Hazardous Materials article on nicosulfuron carryover in rotational soybean advanced from Journal Pre-proof to Published in volume 521. Its December 26 first-online date was retained. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles. Journal of Insect Science supplied Latest Articles, and its Advance Articles URL was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues, with journal-specific searches supplementing unavailable Early View and RSS. Plant Disease and Plant Health Progress used indexed early or recent publication results. PhytoFrontiers used indexed journal and article records, with incomplete early and regular listing coverage. All three supplemental journals were checked. Crop Protection supplied its March issue and indexed early-publication and archive results. Direct Articles in Press, archive, April issue, and RSS paths were unavailable. Pest Management Science supplied Early View, its current issue, and its December issue. Phytopathology used indexed First Look and issue results. Crossref index-date queries were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, Minnesota Extension, and USDA Agricultural Research Service supplied direct listings. Texas A&M AgriLife Extension supplied its entomology hub, with indexed checks for Field Crop IPM and the Texas Row Crops Newsletter. Broader searches covered peer-reviewed journals, land-grant Extension programs, research networks, and public agencies.",
+  "checked": "December 31, 2026, 10:56 a.m. CST",
+  "coverage": "The December 16–31 review verified one new peer-reviewed article from outside the listed journals. No new institutional updates, publication-stage changes, or link corrections were verified. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles. Journal of Insect Science supplied Latest Articles, with its Advance Articles listing unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and were searched by journal because Early View and RSS were unavailable. Plant Disease used indexed First Look, Just Published, and issue listings. Plant Health Progress and PhytoFrontiers used indexed listings and individual articles, with incomplete early and issue coverage. All three supplemental journals were checked. Crop Protection supplied Articles in Press and the April issue, with indexed searches used for other issue coverage. Its RSS was unavailable. Pest Management Science supplied Early View, the current issue, and the December issue. Phytopathology used indexed First Look and issue listings. Crossref index-date queries were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, Minnesota Extension, and USDA Agricultural Research Service supplied direct listings. The Minnesota December archive used a search fallback. Texas A&M AgriLife Extension supplied its entomology hub, with indexed searches for Field Crop IPM and Texas Row Crops Newsletter. Broader searches covered peer-reviewed journals, land-grant Extension programs, research networks, and public agencies.",
   "articles": [
     {
       "title": "Bacterial root colonization and soybean anthracnose control",
@@ -30,6 +30,21 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.mdpi.com/2073-4425/18/1/68"
+    },
+    {
+      "title": "Wheat dwarf virus patterns in wheat and barley",
+      "date": "2026-12-31",
+      "crops": [
+        "wheat",
+        "barley"
+      ],
+      "topic": "Wheat dwarf virus and foliar disease surveillance",
+      "priority": true,
+      "summary": "Using existing records, Çelik et al. found that wheat dwarf virus populations in wheat and barley differed most in Western Europe. Uneven sampling limits comparisons across regions.",
+      "journal": "International Journal of Molecular Sciences",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.mdpi.com/1422-0067/28/1/346"
     },
     {
       "title": "Degree-day forecasting for cotton bollworm in northern Greece",
