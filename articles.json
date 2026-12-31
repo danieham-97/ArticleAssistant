@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 30, 2026, 8:56 p.m. CST",
-  "coverage": "The December 16–30 review added one peer-reviewed Crop Protection pre-proof on biological control of fall armyworm in corn, first online December 30. No new institutional updates, publication-stage changes, or link corrections were verified. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles, and Journal of Insect Science supplied homepage Latest Articles. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues, with journal-specific searches supplementing unavailable Early View and RSS paths. Plant Disease and Plant Health Progress used indexed First Look, Just Published, and current issue listings. PhytoFrontiers used indexed journal and article results, with incomplete early and current listing coverage. All three supplemental journals were checked. Crop Protection supplied Articles in Press and the issue archive. March and April issue detail and RSS were unavailable. Pest Management Science supplied Early View, its current issue, and its December issue. Phytopathology used indexed First Look, Just Published, and current issue listings. Crossref index-date queries were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Minnesota Extension, Nebraska Extension, and USDA Agricultural Research Service supplied direct listings. Texas A&M AgriLife Extension supplied its entomology hub, with indexed coverage of Field Crop IPM and the Texas Row Crops Newsletter. Broader searches covered peer-reviewed journals, land-grant Extension programs, research networks, and public agencies.",
+  "checked": "December 30, 2026, 9:55 p.m. CST",
+  "coverage": "The December 16–30 review added one peer-reviewed Plant and Soil field study on spring black stem disease and pea aphids in alfalfa, first published December 16. December 30 coverage led to the original paper. No new institutional updates, publication-stage changes, or link corrections were verified. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles, and Journal of Insect Science supplied homepage Latest Articles. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues, with journal-specific searches supplementing unavailable Early View and RSS paths. Plant Disease and Plant Health Progress used indexed First Look, Just Published, and current issue listings. PhytoFrontiers used indexed journal and article results, with incomplete early and current listing coverage. All three supplemental journals were checked. Crop Protection supplied the issue archive and used indexed Articles in Press results. Its direct early listing, March and April issue detail, and RSS were unavailable. Pest Management Science supplied Early View, its current issue, and its December issue. Phytopathology used indexed First Look, Just Published, and current issue listings. Crossref index-date queries were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Minnesota Extension, Nebraska Extension, and USDA Agricultural Research Service supplied direct listings. Texas A&M AgriLife Extension supplied its entomology hub, with indexed coverage of Field Crop IPM and the Texas Row Crops Newsletter. Broader searches covered peer-reviewed journals, land-grant Extension programs, research networks, and public agencies.",
   "articles": [
     {
       "title": "Degree-day forecasting for cotton bollworm in northern Greece",
@@ -2531,6 +2531,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://link.springer.com/article/10.1007/s10493-026-01225-9"
+    },
+    {
+      "title": "Spring black stem disease and pea aphids in field-grown alfalfa",
+      "date": "2026-12-16",
+      "crops": [
+        "alfalfa"
+      ],
+      "topic": "Spring black stem disease and pea aphids",
+      "priority": true,
+      "summary": "In an alfalfa field experiment, Bai et al. found that spring black stem infection reduced hay yields by about 21–23%, whether pea aphids were present or not. The fungus drove the largest changes in disease severity and in the microbial communities on leaves.",
+      "journal": "Plant and Soil",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://link.springer.com/article/10.1007/s11104-026-09479-3"
     },
     {
       "title": "Pendimethalin effects on a cotton aphid parasitoid",
