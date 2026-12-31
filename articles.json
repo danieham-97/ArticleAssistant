@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "December 31, 2026, 10:56 a.m. CST",
-  "coverage": "The December 16–31 review verified one new peer-reviewed article from outside the listed journals. No new institutional updates, publication-stage changes, or link corrections were verified. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles. Journal of Insect Science supplied Latest Articles, with its Advance Articles listing unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues and were searched by journal because Early View and RSS were unavailable. Plant Disease used indexed First Look, Just Published, and issue listings. Plant Health Progress and PhytoFrontiers used indexed listings and individual articles, with incomplete early and issue coverage. All three supplemental journals were checked. Crop Protection supplied Articles in Press and the April issue, with indexed searches used for other issue coverage. Its RSS was unavailable. Pest Management Science supplied Early View, the current issue, and the December issue. Phytopathology used indexed First Look and issue listings. Crossref index-date queries were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, Minnesota Extension, and USDA Agricultural Research Service supplied direct listings. The Minnesota December archive used a search fallback. Texas A&M AgriLife Extension supplied its entomology hub, with indexed searches for Field Crop IPM and Texas Row Crops Newsletter. Broader searches covered peer-reviewed journals, land-grant Extension programs, research networks, and public agencies.",
+  "checked": "December 31, 2026, 3:56 p.m. CST",
+  "coverage": "The December 16–31 review verified two new institutional scouting reports from the SIGA-MS research network. No new journal articles, publication-stage changes, or link corrections were verified in the available sources. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles. Journal of Insect Science supplied Latest Articles, with its Advance Articles listing unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied regular issues and were searched by journal because Early View and RSS were unavailable. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records. Direct APS access failed, leaving gaps in early and issue coverage. All three supplemental journals were checked. Pest Management Science supplied Early View, the current issue, and the December issue. Crop Protection supplied March and April issues. Articles in Press and the archive used indexed results, and RSS was unavailable. Phytopathology used indexed First Look, Just Published, and issue results. Crossref index-date queries were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, Minnesota Extension, and USDA Agricultural Research Service supplied direct listings. Minnesota Extension’s December archive used indexed results. Texas A&M AgriLife Extension supplied its entomology hub, with indexed results for Field Crop IPM and Texas Row Crops Newsletter. Broader searches covered peer-reviewed journals, land-grant Extension programs, research networks, and public agencies.",
   "articles": [
     {
       "title": "Bacterial root colonization and soybean anthracnose control",
@@ -159,6 +159,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.mdpi.com/2079-9292/16/1/178"
+    },
+    {
+      "title": "Asian soybean rust and stink bug scouting in Mato Grosso do Sul",
+      "date": "2026-12-29",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Asian soybean rust, stink bugs, and scouting",
+      "priority": true,
+      "summary": "In the fourth week of December, SIGA-MS scouts rated Asian soybean rust incidence high in southern, southwestern, and southern-border areas of Mato Grosso do Sul. They reported stink bugs in all monitored areas, with moderate to high incidence in most.",
+      "journal": "Aprosoja/MS (Projeto SIGA-MS)",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "url": "https://aprosojams.org.br/node/13289"
     },
     {
       "title": "Crop rotation, tillage, and herbicide-resistant kochia",
@@ -1145,6 +1159,20 @@
       "stage": "Published online",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1080/09670874.2026.2780872"
+    },
+    {
+      "title": "Soybean beetle, stink bug, and weed scouting in Mato Grosso do Sul",
+      "date": "2026-12-22",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Soybean beetles, brown stink bugs, and weed scouting",
+      "priority": true,
+      "summary": "In the third week of December, SIGA-MS reported moderate to high incidence of soybean beetles, snails, and slugs in northern Mato Grosso do Sul. In the central region, scouts reported high incidence of brown stink bugs and fleabane.",
+      "journal": "Aprosoja/MS (Projeto SIGA-MS)",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "url": "https://aprosojams.org.br/node/13287"
     },
     {
       "title": "How common ragweed affects corn germination and early growth",
