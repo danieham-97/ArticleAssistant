@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "January 1, 2027, 1:56 p.m. CST",
-  "coverage": "The December 16–January 1 review verified three institutional updates beyond the designated list, including two INTA agency reports and one Argentine corn leafhopper monitoring report. No new journal articles, publication-stage changes, or link corrections were verified in the available sources. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied regular issues. Journal of Integrated Pest Management and Environmental Entomology supplied Advance Articles; Journal of Economic Entomology supplied an alternate Advance Articles page, and Journal of Insect Science supplied Latest Articles while Advance Articles was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied regular issues. Journal-specific searches supplemented unavailable Early View, Accepted Articles, and RSS. Direct APS listings and RSS were unavailable. Plant Disease and Plant Health Progress used indexed early and regular listings. PhytoFrontiers used indexed First Look and article records, with incomplete regular listing coverage. All three supplemental journals were checked. Pest Management Science supplied Early View and regular issues. Crop Protection supplied the March issue and a secondary Articles in Press page. Its main early listing, issues index, April issue, and RSS were unavailable directly, so indexed results supplemented coverage. Phytopathology used indexed early and regular listings. Crossref index-date requests were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and USDA Agricultural Research Service supplied direct listings. Minnesota Extension used indexed December listings. Texas A&M AgriLife Extension supplied its entomology hub, with indexed listings for Field Crop IPM and Texas Row Crops Newsletter. Broader checks included the Illinois Soybean Association, INIA Uruguay, the Badger Crop Network, SIGA-MS, ICAR, INTA and EEAOC. First-online dates remained unconfirmed for mycotoxin candidates in Food Bioscience, Journal of Cereal Science, and Journal of Stored Products Research.",
+  "checked": "January 1, 2027, 2:56 p.m. CST",
+  "coverage": "The December 16–January 1 review verified one agency report beyond the designated institutional list. No new journal articles, publication-stage changes, or link corrections were verified in the available sources. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied regular issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles. Journal of Insect Science supplied Latest Articles while Advance Articles was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied regular issues, with journal-specific search for unavailable Early View, Accepted Articles, and RSS. Direct APS listings and RSS were unavailable. Plant Disease and Plant Health Progress used indexed early and regular listings, and PhytoFrontiers used indexed early listings and publisher records with incomplete regular listing coverage. All three supplemental journals were checked. Pest Management Science supplied Early View and regular issues. Crop Protection supplied a secondary Articles in Press page, which returned no articles. Its main early listing, regular issues, and RSS were unavailable directly, so indexed results supplemented coverage. Phytopathology used indexed early and issue listings. Crossref index-date requests were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, and Nebraska Extension supplied direct listings. Minnesota Extension supplied an alternate mobile listing, supplemented by indexed December results. Texas A&M AgriLife Extension supplied its entomology hub and used indexed listings for Field Crop IPM and Texas Row Crops Newsletter. USDA Agricultural Research Service publications and news used indexed listings after direct access failed. Broader checks included other peer-reviewed journals, INTA, EEAOC, INIA Uruguay, the Illinois Soybean Association, the Badger Crop Network, SIGA-MS, and ICAR. First-online dates remained unconfirmed for mycotoxin candidates in Food Bioscience, Journal of Cereal Science, and Journal of Stored Products Research.",
   "articles": [
     {
       "title": "Wheat head blight, deoxynivalenol, and tebuconazole sensitivity",
@@ -1115,6 +1115,20 @@
       "stage": "Agency report",
       "linkText": "Read the update",
       "url": "https://agricultura.rs.gov.br/upload/arquivos/202612/28140219-boletim-integrado-agrometeorolo-gico-52-2026.pdf"
+    },
+    {
+      "title": "INTA reports fall armyworm injury in Bt corn in Argentina",
+      "date": "2026-12-22",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Fall armyworm, Bt corn injury, and resistance management",
+      "priority": false,
+      "summary": "INTA Montecarlo reported fall armyworm injury during Argentina’s 2025–26 season in Bt corn, including hybrids carrying Vip3. The agency emphasized scouting from emergence and rotating insecticide modes of action. Its new control trials in Misiones are still underway.",
+      "journal": "INTA Montecarlo",
+      "stage": "Agency report",
+      "linkText": "Read the update",
+      "url": "https://www.argentina.gob.ar/noticias/evaluan-alternativas-de-control-frente-al-gusano-cogollero-en-maiz"
     },
     {
       "title": "GmCIPK49 and soybean mosaic virus resistance",
