@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "January 1, 2027, 7:55 a.m. CST",
-  "coverage": "The December 16–January 1 review verified one new peer-reviewed article, a Molecules review with findings on soybean cyst and cotton reniform nematodes. No new institutional matches, publication-stage changes, or link corrections were verified in the available sources. First-online dates remained unconfirmed for candidates in Food Bioscience, Journal of Cereal Science, and Journal of Stored Products Research. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied regular issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles. Journal of Insect Science supplied Latest Articles, with Advance Articles unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied regular issues. Journal-specific searches supplemented unavailable Early View, Accepted Articles, and RSS. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed early and issue listings and publisher article records after direct APS access failed. All three supplemental journals were checked. Pest Management Science supplied Early View and January and December issues. Crop Protection and Phytopathology used indexed early and regular listings after direct access failed. Crossref index-date requests were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, Minnesota Extension, and USDA Agricultural Research Service supplied direct listings. Minnesota Extension’s December archive was checked through indexed results. Texas A&M AgriLife Extension supplied its entomology hub, with indexed results for Field Crop IPM and Texas Row Crops Newsletter. Broader searches covered journals, land-grant Extension, and public agencies and research networks, including the Pacific Northwest Pest Alert Network, SIGA-MS, and ICAR.",
+  "checked": "January 1, 2027, 10:56 a.m. CST",
+  "coverage": "The December 16–January 1 review verified four new journal articles from sources beyond the core and supplemental lists. No institutional updates, publication-stage changes, or link corrections were verified. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied regular issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles. Journal of Insect Science supplied Latest Articles while its Advance Articles page was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied regular issues. Journal-specific searches supplemented unavailable Early View, Accepted Articles, and RSS. Plant Disease and Plant Health Progress used indexed early and issue listings, and PhytoFrontiers used indexed publisher records with incomplete early and regular listing coverage. Direct APS listings and RSS were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and regular issues. Crop Protection supplied the April issue and a second Articles in Press page, but the primary Articles in Press listing, issues index, and RSS were unavailable; indexed results supplemented coverage. Phytopathology used indexed early and regular listings. Crossref index-date requests were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and the Minnesota Extension December archive supplied direct listings. Texas A&M AgriLife Extension supplied its entomology hub and used indexed results for Field Crop IPM and Texas Row Crops Newsletter. USDA Agricultural Research Service publications and news were checked through indexed listings after direct access failed. Broader searches included other peer-reviewed journals, the Badger Crop Network, SIGA-MS, and ICAR. Three mycotoxin candidates in Food Bioscience, Journal of Cereal Science, and Journal of Stored Products Research still lack confirmed first-online dates.",
   "articles": [
     {
       "title": "Review links maize lipoxygenases to fungal resistance and fumonisins",
@@ -45,6 +45,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.mdpi.com/1420-3049/32/1/146"
+    },
+    {
+      "title": "Two sources of stripe rust resistance in wheat cultivar Chuanmai 36",
+      "date": "2026-12-31",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Stripe rust and Chuanmai 36 cultivar resistance",
+      "priority": true,
+      "summary": "Song et al. found that wheat cultivar Chuanmai 36 owes much of its adult-plant stripe rust resistance to Yr29 and a chromosome segment carrying Yr17. Wheat plants carrying both showed stronger resistance than plants carrying either alone.",
+      "journal": "Frontiers in Plant Science",
+      "stage": "Accepted manuscript",
+      "linkText": "Read the article",
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.2084976/abstract"
     },
     {
       "title": "Bacterial root colonization and soybean anthracnose control",
@@ -131,6 +145,48 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://doi.org/10.1002/agj2.70660"
+    },
+    {
+      "title": "First report of barley stripe rust in Uruguay",
+      "date": "2026-12-30",
+      "crops": [
+        "barley"
+      ],
+      "topic": "Stripe rust and first report in Uruguay",
+      "priority": true,
+      "summary": "Silva et al. documented stripe rust on barley at two sites in Uruguay in October 2025. The two barley isolates grouped with the barley stripe rust pathogen and differed from the wheat stripe rust isolates collected in the same survey.",
+      "journal": "New Disease Reports",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1002/ndr2.70167"
+    },
+    {
+      "title": "Soybean chaff suppressed emergence of three annual weeds in greenhouse tests",
+      "date": "2026-12-30",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Harvest weed seed control and soybean chaff lining",
+      "priority": false,
+      "summary": "Bennett et al. tested soybean chaff as a way to suppress weeds after harvest. In greenhouse trials, waterhemp was the most sensitive, followed by velvetleaf and giant foxtail. Field trials are needed to determine how well the practice works on farms.",
+      "journal": "Agrosystems, Geosciences & Environment",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1002/agg2.70534"
+    },
+    {
+      "title": "Pre-heading weather as an early warning for wheat head blast",
+      "date": "2026-12-30",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Wheat head blast and weather-based risk forecasting",
+      "priority": false,
+      "summary": "Hu et al. reanalyzed field data from 11 Brazilian locations to test whether weather before heading could predict wheat head blast. The pooled model showed some predictive value, but one site contributed most observations and sowing date complicated the temperature signal.",
+      "journal": "Journal of Phytopathology",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1111/jph.70456"
     },
     {
       "title": "Degree-day forecasting for cotton bollworm in northern Greece",
