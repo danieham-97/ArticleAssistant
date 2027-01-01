@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "January 1, 2027, 5:55 a.m. CST",
-  "coverage": "The December 16–January 1 review verified one new peer-reviewed article, on cotton Verticillium wilt in Microorganisms. No new institutional matches, publication-stage changes, or link corrections were verified in the available sources. Exact first-online dates remained unconfirmed for mycotoxin candidates in Food Bioscience, Journal of Cereal Science, and Journal of Stored Products Research. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied regular issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles. Journal of Insect Science supplied Latest Articles, with Advance Articles unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied regular issues. Journal-specific searches supplemented unavailable Early View, Accepted Articles, and RSS. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed early and issue listings and publisher article records because direct APS access failed. All three supplemental journals were checked. Pest Management Science supplied Early View and January and December issues. Crop Protection supplied its issue archive, with indexed results for Articles in Press and individual issues after direct access failed. Phytopathology used indexed early and regular listings. Crossref index-date requests were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, Minnesota Extension, and USDA Agricultural Research Service supplied direct listings, including Minnesota Extension’s December archive. Texas A&M AgriLife Extension supplied its entomology hub, with indexed results for Field Crop IPM and Texas Row Crops Newsletter. Broader searches covered peer-reviewed journals, land-grant Extension programs, research networks, and public agencies, including the SIGA-MS and ICAR cotton advisory archives.",
+  "checked": "January 1, 2027, 7:55 a.m. CST",
+  "coverage": "The December 16–January 1 review verified one new peer-reviewed article, a Molecules review with findings on soybean cyst and cotton reniform nematodes. No new institutional matches, publication-stage changes, or link corrections were verified in the available sources. First-online dates remained unconfirmed for candidates in Food Bioscience, Journal of Cereal Science, and Journal of Stored Products Research. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied regular issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles. Journal of Insect Science supplied Latest Articles, with Advance Articles unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied regular issues. Journal-specific searches supplemented unavailable Early View, Accepted Articles, and RSS. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed early and issue listings and publisher article records after direct APS access failed. All three supplemental journals were checked. Pest Management Science supplied Early View and January and December issues. Crop Protection and Phytopathology used indexed early and regular listings after direct access failed. Crossref index-date requests were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, Minnesota Extension, and USDA Agricultural Research Service supplied direct listings. Minnesota Extension’s December archive was checked through indexed results. Texas A&M AgriLife Extension supplied its entomology hub, with indexed results for Field Crop IPM and Texas Row Crops Newsletter. Broader searches covered journals, land-grant Extension, and public agencies and research networks, including the Pacific Northwest Pest Alert Network, SIGA-MS, and ICAR.",
   "articles": [
     {
       "title": "Review links maize lipoxygenases to fungal resistance and fumonisins",
@@ -30,6 +30,21 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.mdpi.com/2076-2607/15/1/80"
+    },
+    {
+      "title": "Review of cover crops and residues for nematode control in soybean and cotton",
+      "date": "2027-01-01",
+      "crops": [
+        "soybean",
+        "cotton"
+      ],
+      "topic": "Soybean cyst nematode, reniform nematode, and cover crops",
+      "priority": true,
+      "summary": "This scoping review found that several cover crops lowered soybean cyst nematode populations relative to susceptible soybean in outdoor microplots. In cotton greenhouse tests, dry cover-crop residues reduced reniform nematode abundance and reproduction in two of three trials. Effects varied with the cover crop and nematode.",
+      "journal": "Molecules",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.mdpi.com/1420-3049/32/1/146"
     },
     {
       "title": "Bacterial root colonization and soybean anthracnose control",
