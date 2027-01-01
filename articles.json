@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "January 1, 2027, 11:56 a.m. CST",
-  "coverage": "The December 16–January 1 review verified one new journal article and one agency scouting update from sources beyond the designated lists. No publication-stage changes or link corrections were verified. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied regular issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles. Journal of Insect Science supplied Latest Articles while its Advance Articles page was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied regular issues, with journal-specific search for unavailable Early View, Accepted Articles, and RSS. Direct APS listings and RSS were unavailable. Plant Disease and Plant Health Progress used indexed early and regular listings and publisher records. PhytoFrontiers used indexed publisher records with incomplete early and regular listing coverage. All three supplemental journals were checked. Pest Management Science supplied Early View and regular issues. Crop Protection supplied its March issue and an alternate Articles in Press page. Its primary Articles in Press listing, issues index, and RSS were unavailable, and indexed results supplemented coverage. Phytopathology used indexed early and regular listings. Crossref index-date requests were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and USDA Agricultural Research Service supplied direct listings. Minnesota Extension used indexed December listings. Texas A&M AgriLife Extension supplied its entomology hub, with indexed listings for Field Crop IPM and Texas Row Crops Newsletter. Broader checks included other peer-reviewed journals and original listings from the Badger Crop Network, SIGA-MS, and ICAR. First-online dates remained unconfirmed for the three mycotoxin candidates in Food Bioscience, Journal of Cereal Science, and Journal of Stored Products Research.",
+  "checked": "January 1, 2027, 12:56 p.m. CST",
+  "coverage": "The December 16–January 1 review verified one new research network report and no new journal articles, publication-stage changes, or link corrections in the available sources. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied regular issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles. Journal of Insect Science supplied Latest Articles while its Advance Articles page was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied regular issues, with journal-specific searches for unavailable Early View, Accepted Articles, and RSS. APS direct listings and RSS were unavailable. Plant Disease and Plant Health Progress used indexed early and regular listings. PhytoFrontiers used its indexed First Look page and individual records, with incomplete regular listing coverage. All three supplemental journals were checked. Pest Management Science supplied Early View and regular issues. Crop Protection supplied a secondary Articles in Press page but its primary early listing, regular issues, and RSS were unavailable directly. Indexed listings supplemented coverage. Phytopathology used indexed early and regular listings. Crossref index-date requests were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and USDA Agricultural Research Service supplied direct listings. Minnesota Extension used indexed current and December listings, supplemented by an older direct mobile listing. Texas A&M AgriLife Extension supplied Field Crop IPM and its entomology hub, with indexed results for Texas Row Crops Newsletter. Broader checks included peer-reviewed journals and original listings from the Illinois Soybean Association, University of Missouri, INIA Uruguay, the Badger Crop Network, SIGA-MS, and ICAR. Three mycotoxin candidates in Food Bioscience, Journal of Cereal Science, and Journal of Stored Products Research still lack confirmed first-online dates.",
   "articles": [
     {
       "title": "Wheat head blight, deoxynivalenol, and tebuconazole sensitivity",
@@ -343,6 +343,20 @@
       "stage": "Research network resource",
       "linkText": "Read the update",
       "url": "https://aprosojams.org.br/node/13289"
+    },
+    {
+      "title": "Illinois field trials on residual herbicide injury in early-planted soybean",
+      "date": "2026-12-28",
+      "crops": [
+        "soybean"
+      ],
+      "topic": "Preemergence herbicides and early-planted soybean injury",
+      "priority": false,
+      "summary": "In Illinois field trials, PPO-inhibiting herbicide premixes caused the most soybean injury at Champaign in 2024 and Perry in 2025, but little or none at Champaign in 2025. Preemergence herbicide treatments had no detectable yield effect at Champaign in either year. The Perry trial did not measure yield.",
+      "journal": "Illinois Soybean Association",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "url": "https://fieldadvisor.org/injury-potential-to-very-early-planted-soybeans-from-various-soil-residual-herbicides-and-active-ingredients-final-report/"
     },
     {
       "title": "Crop rotation, tillage, and herbicide-resistant kochia",
