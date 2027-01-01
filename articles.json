@@ -1,8 +1,22 @@
 {
   "mode": "public",
-  "checked": "January 1, 2027, 10:56 a.m. CST",
-  "coverage": "The December 16–January 1 review verified four new journal articles from sources beyond the core and supplemental lists. No institutional updates, publication-stage changes, or link corrections were verified. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied regular issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles. Journal of Insect Science supplied Latest Articles while its Advance Articles page was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied regular issues. Journal-specific searches supplemented unavailable Early View, Accepted Articles, and RSS. Plant Disease and Plant Health Progress used indexed early and issue listings, and PhytoFrontiers used indexed publisher records with incomplete early and regular listing coverage. Direct APS listings and RSS were unavailable. All three supplemental journals were checked. Pest Management Science supplied Early View and regular issues. Crop Protection supplied the April issue and a second Articles in Press page, but the primary Articles in Press listing, issues index, and RSS were unavailable; indexed results supplemented coverage. Phytopathology used indexed early and regular listings. Crossref index-date requests were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and the Minnesota Extension December archive supplied direct listings. Texas A&M AgriLife Extension supplied its entomology hub and used indexed results for Field Crop IPM and Texas Row Crops Newsletter. USDA Agricultural Research Service publications and news were checked through indexed listings after direct access failed. Broader searches included other peer-reviewed journals, the Badger Crop Network, SIGA-MS, and ICAR. Three mycotoxin candidates in Food Bioscience, Journal of Cereal Science, and Journal of Stored Products Research still lack confirmed first-online dates.",
+  "checked": "January 1, 2027, 11:56 a.m. CST",
+  "coverage": "The December 16–January 1 review verified one new journal article and one agency scouting update from sources beyond the designated lists. No publication-stage changes or link corrections were verified. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied regular issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles. Journal of Insect Science supplied Latest Articles while its Advance Articles page was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied regular issues, with journal-specific search for unavailable Early View, Accepted Articles, and RSS. Direct APS listings and RSS were unavailable. Plant Disease and Plant Health Progress used indexed early and regular listings and publisher records. PhytoFrontiers used indexed publisher records with incomplete early and regular listing coverage. All three supplemental journals were checked. Pest Management Science supplied Early View and regular issues. Crop Protection supplied its March issue and an alternate Articles in Press page. Its primary Articles in Press listing, issues index, and RSS were unavailable, and indexed results supplemented coverage. Phytopathology used indexed early and regular listings. Crossref index-date requests were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and USDA Agricultural Research Service supplied direct listings. Minnesota Extension used indexed December listings. Texas A&M AgriLife Extension supplied its entomology hub, with indexed listings for Field Crop IPM and Texas Row Crops Newsletter. Broader checks included other peer-reviewed journals and original listings from the Badger Crop Network, SIGA-MS, and ICAR. First-online dates remained unconfirmed for the three mycotoxin candidates in Food Bioscience, Journal of Cereal Science, and Journal of Stored Products Research.",
   "articles": [
+    {
+      "title": "Wheat head blight, deoxynivalenol, and tebuconazole sensitivity",
+      "date": "2027-01-01",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Fusarium head blight, deoxynivalenol, and fungicide sensitivity",
+      "priority": true,
+      "summary": "In controlled tests, Pang et al. observed less severe Fusarium head blight in wheat alongside lower accumulation of deoxynivalenol and greater fungal sensitivity to tebuconazole. These findings concern experimental conditions.",
+      "journal": "Microorganisms",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.mdpi.com/2076-2607/15/1/87"
+    },
     {
       "title": "Review links maize lipoxygenases to fungal resistance and fumonisins",
       "date": "2027-01-01",
@@ -45,6 +59,20 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.mdpi.com/1420-3049/32/1/146"
+    },
+    {
+      "title": "Cotton scouting advisory reports pink bollworm above threshold in Guntur",
+      "date": "2026-12-31",
+      "crops": [
+        "cotton"
+      ],
+      "topic": "Pink bollworm and regional cotton scouting",
+      "priority": false,
+      "summary": "The December 31–January 6 advisory reported pink bollworm above the economic threshold at Guntur, Andhra Pradesh, during boll opening and picking. It also recorded whiteflies near coconut shade in Coimbatore and several sucking pests around Srivilliputhur, Tamil Nadu.",
+      "journal": "ICAR–Central Institute for Cotton Research",
+      "stage": "Agency report",
+      "linkText": "Read the update",
+      "url": "https://cicr.org.in/wp-content/uploads/2027/01/XXX__Weekly_Advisory_for_Cotton_-31st-Dec-2026-to-6th-Jan-2027.pdf"
     },
     {
       "title": "Two sources of stripe rust resistance in wheat cultivar Chuanmai 36",
