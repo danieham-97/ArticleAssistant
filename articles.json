@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "January 1, 2027, 2:56 p.m. CST",
-  "coverage": "The December 16–January 1 review verified one agency report beyond the designated institutional list. No new journal articles, publication-stage changes, or link corrections were verified in the available sources. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied regular issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles. Journal of Insect Science supplied Latest Articles while Advance Articles was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied regular issues, with journal-specific search for unavailable Early View, Accepted Articles, and RSS. Direct APS listings and RSS were unavailable. Plant Disease and Plant Health Progress used indexed early and regular listings, and PhytoFrontiers used indexed early listings and publisher records with incomplete regular listing coverage. All three supplemental journals were checked. Pest Management Science supplied Early View and regular issues. Crop Protection supplied a secondary Articles in Press page, which returned no articles. Its main early listing, regular issues, and RSS were unavailable directly, so indexed results supplemented coverage. Phytopathology used indexed early and issue listings. Crossref index-date requests were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, and Nebraska Extension supplied direct listings. Minnesota Extension supplied an alternate mobile listing, supplemented by indexed December results. Texas A&M AgriLife Extension supplied its entomology hub and used indexed listings for Field Crop IPM and Texas Row Crops Newsletter. USDA Agricultural Research Service publications and news used indexed listings after direct access failed. Broader checks included other peer-reviewed journals, INTA, EEAOC, INIA Uruguay, the Illinois Soybean Association, the Badger Crop Network, SIGA-MS, and ICAR. First-online dates remained unconfirmed for mycotoxin candidates in Food Bioscience, Journal of Cereal Science, and Journal of Stored Products Research.",
+  "checked": "January 1, 2027, 3:56 p.m. CST",
+  "coverage": "The December 16–January 1 review verified three dated herbicide-resistance records from the International Herbicide-Resistant Weed Database. The entries distinguish database record dates from the original years of detection. No new journal articles, publication-stage changes, or link corrections were verified in the available sources. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied regular issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles. Journal of Insect Science supplied Latest Articles while its Advance Articles listing was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied regular issues. Journal-specific searches supplemented unavailable Early View, Accepted Articles, and RSS. Direct APS listings and RSS were unavailable, so Plant Disease, Plant Health Progress, and PhytoFrontiers were checked through indexed early and issue listings and available article records. All three supplemental journals were checked. Pest Management Science supplied Early View and regular issues. Crop Protection and Phytopathology were checked through indexed publisher listings after their direct early, regular, and RSS paths failed. Crossref index-date requests were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and USDA Agricultural Research Service supplied direct listings. Minnesota Extension used indexed December listings. Texas A&M AgriLife Extension supplied its entomology hub and used indexed listings for Field Crop IPM and Texas Row Crops Newsletter. Broader checks included other peer-reviewed journals, the international weed resistance database, Ontario Field Crop News, Manitoba Agriculture, North Dakota State University Extension, INTA, EEAOC, and ICAR. First-online dates remained unconfirmed for three mycotoxin candidates in Food Bioscience, Journal of Cereal Science, and Journal of Stored Products Research.",
   "articles": [
     {
       "title": "Wheat head blight, deoxynivalenol, and tebuconazole sensitivity",
@@ -59,6 +59,21 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.mdpi.com/1420-3049/32/1/146"
+    },
+    {
+      "title": "Wild oat resistant to Group 1 and 2 herbicides in Argentine wheat and barley",
+      "date": "2026-12-31",
+      "crops": [
+        "wheat",
+        "barley"
+      ],
+      "topic": "Wild oat and multiple herbicide resistance",
+      "priority": false,
+      "summary": "The December 31 database record documents wild oat from wheat and winter barley in southwestern Buenos Aires, where resistance was first detected in 2024. Greenhouse comparisons confirmed resistance to Group 1 and Group 2 herbicides, including pinoxaden and mesosulfuron.",
+      "journal": "International Herbicide-Resistant Weed Database",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "url": "https://www.weedscience.org/Pages/Case.aspx?ResistID=40292"
     },
     {
       "title": "Cotton scouting advisory reports pink bollworm above threshold in Guntur",
@@ -1414,6 +1429,35 @@
       "stage": "Research network resource",
       "linkText": "Read the update",
       "url": "https://aprosojams.org.br/node/13287"
+    },
+    {
+      "title": "Birdsrape mustard resistant to Groups 2, 9, and 12 in Argentine winter cereals",
+      "date": "2026-12-21",
+      "crops": [
+        "wheat",
+        "barley"
+      ],
+      "topic": "Birdsrape mustard resistance to herbicide Groups 2, 9, and 12",
+      "priority": false,
+      "summary": "The December 21 database record documents birdsrape mustard from winter wheat and barley in Buenos Aires Province, first detected in 2024. Greenhouse comparisons confirmed resistance to Group 2, 9, and 12 herbicides, including metsulfuron, glyphosate, and diflufenican.",
+      "journal": "International Herbicide-Resistant Weed Database",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "url": "https://www.weedscience.org/Pages/Case.aspx?ResistID=40291"
+    },
+    {
+      "title": "Birdsrape mustard resistant to Groups 2, 4, and 9 in Argentine winter barley",
+      "date": "2026-12-21",
+      "crops": [
+        "barley"
+      ],
+      "topic": "Birdsrape mustard resistance to herbicide Groups 2, 4, and 9",
+      "priority": false,
+      "summary": "The December 21 database record documents a winter barley case from Buenos Aires Province first detected in 2016. Greenhouse comparisons confirmed birdsrape mustard resistance to metsulfuron, 2,4-D, and glyphosate.",
+      "journal": "International Herbicide-Resistant Weed Database",
+      "stage": "Research network resource",
+      "linkText": "Read the update",
+      "url": "https://www.weedscience.org/Pages/Case.aspx?ResistID=40290"
     },
     {
       "title": "How common ragweed affects corn germination and early growth",
