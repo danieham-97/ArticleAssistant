@@ -1,8 +1,22 @@
 {
   "mode": "public",
-  "checked": "December 31, 2026, 11:56 p.m. CST",
-  "coverage": "The December 16–31 review verified one new institutional match, an agency report from ICAR–Central Institute for Cotton Research. No new journal matches, publication-stage changes, or link corrections were verified in the available sources. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied current issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles. Journal of Insect Science supplied Latest Articles, with its Advance Articles listing unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied current issues. Early View, Accepted Articles, and RSS were unavailable for those two journals, so journal-specific searches supplemented the review. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records. Direct APS listings were unavailable or returned a login page. All three supplemental journals were checked. Pest Management Science supplied Early View, the current issue, and the December issue. Crop Protection supplied Articles in Press, with indexed results for regular issues and no accessible RSS. Phytopathology used indexed early and issue results after direct access failed. Crossref index-date requests were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and Minnesota Extension supplied direct listings, including Minnesota Extension’s December archive. Texas A&M AgriLife Extension supplied its entomology hub, with indexed results for Field Crop IPM and Texas Row Crops Newsletter. USDA Agricultural Research Service used indexed publication listings because direct archive access failed. Broader searches covered peer-reviewed journals, land-grant Extension, research networks, and public agencies, including the SIGA-MS bulletin archive.",
+  "checked": "January 1, 2027, 12:56 a.m. CST",
+  "coverage": "The December 16–January 1 review verified three new peer-reviewed journal articles, two from Agronomy Journal and one from Biology. No new institutional matches, publication-stage changes, or link corrections were verified in the available sources. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied regular issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles. Journal of Insect Science supplied Latest Articles, with its Advance Articles listing unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied regular issues. Early View, Accepted Articles, and RSS were unavailable for those two journals, so journal-specific searches supplemented the review. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed early and issue listings and article records because direct APS access failed. All three supplemental journals were checked. Pest Management Science supplied Early View and January and December issues. Crop Protection supplied Articles in Press, with indexed regular issues and no accessible RSS. Phytopathology used indexed early and issue results after direct access failed. Crossref index-date requests were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and USDA Agricultural Research Service supplied direct listings. Minnesota Extension used the indexed December archive and article results after direct access failed. Texas A&M AgriLife Extension supplied its entomology hub, with indexed results for Field Crop IPM and Texas Row Crops Newsletter. Broader searches covered peer-reviewed journals, land-grant Extension programs, research networks, and public agencies, including the SIGA-MS and ICAR cotton advisory archives.",
   "articles": [
+    {
+      "title": "Review links maize lipoxygenases to fungal resistance and fumonisins",
+      "date": "2027-01-01",
+      "crops": [
+        "corn"
+      ],
+      "topic": "Fusarium ear rot, fumonisins, and host resistance",
+      "priority": true,
+      "summary": "Arellano and Kolomiets reviewed evidence that different maize lipoxygenases can increase resistance or susceptibility to fungal infection. They describe studies linking these enzymes to Fusarium kernel colonization and fumonisin accumulation.",
+      "journal": "Biology",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://www.mdpi.com/2079-7737/16/1/67"
+    },
     {
       "title": "Bacterial root colonization and soybean anthracnose control",
       "date": "2026-12-31",
@@ -59,6 +73,35 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.mdpi.com/2073-4395/17/1/90"
+    },
+    {
+      "title": "Wheat–soybean relay intercropping suppresses Palmer amaranth",
+      "date": "2026-12-31",
+      "crops": [
+        "wheat",
+        "soybean"
+      ],
+      "topic": "Palmer amaranth and relay intercropping",
+      "priority": false,
+      "summary": "Across three Arkansas site-years, Godar et al. found fewer Palmer amaranth plants in wheat cover crop and wheat–soybean relay systems than in full-season soybean. Relay intercropping reduced soybean yield, but the cost-adjusted yield from both crops was comparable to full-season soybean.",
+      "journal": "Agronomy Journal",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1002/agj2.70668"
+    },
+    {
+      "title": "Review examines drought, wheat stem sawfly, and Fusarium head blight",
+      "date": "2026-12-31",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Wheat stem sawfly, Fusarium head blight, and integrated management",
+      "priority": false,
+      "summary": "Davis et al. reviewed how drought can affect dryland wheat defenses against stem sawfly and Fusarium head blight in the Central Great Plains. They propose combining breeding, cultural practices, and better-timed interventions.",
+      "journal": "Agronomy Journal",
+      "stage": "Published",
+      "linkText": "Read the article",
+      "url": "https://doi.org/10.1002/agj2.70660"
     },
     {
       "title": "Degree-day forecasting for cotton bollworm in northern Greece",
