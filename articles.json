@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "January 2, 2027, 6:56 a.m. CST",
-  "coverage": "The December 20–January 2 review verified one new peer-reviewed journal article. It found no verified new institutional updates, publication-stage upgrades, or link corrections in the sources available. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied regular issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles. Journal of Insect Science supplied Latest Articles, with its Advance Articles path unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied regular issues, with journal-specific searches for unavailable RSS, Accepted Articles, and Early View. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records because direct APS listings and RSS were unavailable. All three supplemental journals were checked. Pest Management Science supplied two Early View pages and regular issues, with RSS and Accepted Articles unavailable. Crop Protection supplied its issue index and January issue, with indexed early coverage because its direct Articles in Press and RSS paths were unavailable. Phytopathology used indexed early and regular listings. Crossref index-date requests were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, Minnesota Extension, and USDA Agricultural Research Service supplied direct listings. Minnesota’s mobile listing was available, while its monthly archives were unavailable. Texas A&M AgriLife supplied its entomology hub, with indexed searches for unavailable Field Crop IPM and Row Crops Newsletter pages. Broader checks included MDPI, Smart Agricultural Technology, the International Herbicide-Resistant Weed Database, the International Plant Protection Convention, ICAR, Brazil’s Conab, and New Zealand’s Foundation for Arable Research. First-online dates remained unconfirmed for several other Elsevier papers.",
+  "checked": "January 2, 2027, 10:56 a.m. CST",
+  "coverage": "The December 20–January 2 review verified one new peer-reviewed journal article and found no verified new institutional updates, publication-stage upgrades, or link corrections in the sources available. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied regular issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles. Journal of Insect Science supplied Latest Articles, with its Advance Articles path unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied regular issues, with journal-specific searches for unavailable RSS, Accepted Articles, and Early View. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records because direct APS listings and RSS were unavailable. All three supplemental journals were checked. Pest Management Science supplied two Early View pages and regular issues, while Accepted Articles and RSS were unavailable. Crop Protection supplied its January issue, with indexed coverage for unavailable direct Articles in Press and RSS paths. Phytopathology used indexed early and regular listings. Crossref index-date requests were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, and USDA Agricultural Research Service supplied direct listings. Minnesota Extension supplied its crop production hub, with indexed searches for unavailable Crop News listings and archives. Texas A&M AgriLife supplied its entomology hub, with indexed searches for unavailable Field Crop IPM and Row Crops Newsletter pages. Broader checks included The Crop Journal, Crop Science, MDPI, Food Bioscience, NC State Extension, ICAR, the International Plant Protection Convention, and New Zealand’s Foundation for Arable Research. Several Elsevier candidates still lacked verifiable first-online dates.",
   "articles": [
     {
       "title": "Bacterial enzyme formulations against fall armyworm larvae",
@@ -333,6 +333,20 @@
       "stage": "Extension update",
       "linkText": "Read the update",
       "url": "https://www.agricultura.rs.gov.br/plantio-das-lavouras-de-graos-de-verao-se-aproxima-da-conclusao-no-rs"
+    },
+    {
+      "title": "Adult-plant wheat stripe rust resistance associated with Yr3V",
+      "date": "2026-12-30",
+      "crops": [
+        "wheat"
+      ],
+      "topic": "Stripe rust and adult-plant resistance from Yr3V",
+      "priority": true,
+      "summary": "Duan et al. found that wheat lines carrying Yr3V from a wild wheat relative became more resistant to stripe rust as they matured. In preliminary tests across three wheat varieties, lines carrying the resistance segment showed adult-plant resistance without adverse effects on the agronomic traits measured.",
+      "journal": "The Crop Journal",
+      "stage": "In Press, Journal Pre-proof",
+      "linkText": "Read the article",
+      "url": "https://www.sciencedirect.com/science/article/pii/S221451412600351X"
     },
     {
       "title": "Tan spot was prominent in central Argentina’s 2026 wheat season",
