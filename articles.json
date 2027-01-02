@@ -1,7 +1,7 @@
 {
   "mode": "public",
-  "checked": "January 2, 2027, 4:55 a.m. CST",
-  "coverage": "The December 20–January 2 review verified one new peer-reviewed journal article. It found no verified new institutional updates, publication-stage upgrades, or link corrections in the sources available. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied regular issues, with Advance Articles for Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology, and Latest Articles for Journal of Insect Science, whose Advance Articles path was unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied regular issues, with journal-specific searches for unavailable RSS, Accepted Articles, and Early View. Plant Disease, Plant Health Progress, and PhytoFrontiers were checked through indexed publisher listings and article records because direct APS listings and RSS were unavailable. All three supplemental journals were checked. Pest Management Science supplied two Early View pages and regular issues, while RSS and Accepted Articles were unavailable. Crop Protection was checked through indexed listings and publisher article records because its direct early and issue listings and RSS were unavailable. Phytopathology used indexed early and regular listings. Crossref index-date requests were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, Minnesota Extension, and USDA Agricultural Research Service supplied direct listings. Minnesota’s January archive was unavailable. Texas A&M AgriLife supplied its entomology hub, with indexed searches for unavailable Field Crop IPM and Row Crops Newsletter pages. Broader checks included MDPI, other peer-reviewed publishers, North Dakota State University Extension, South Dakota State University Extension, Mississippi State University Extension, Aprosoja/MS, ICAR, and Argentine scouting networks. Several Elsevier papers lacked verifiable first-online dates, and the cereal weed-mapping review did not identify covered crops in accessible metadata.",
+  "checked": "January 2, 2027, 6:56 a.m. CST",
+  "coverage": "The December 20–January 2 review verified one new peer-reviewed journal article. It found no verified new institutional updates, publication-stage upgrades, or link corrections in the sources available. All 11 core journals were checked. Weed Science and Weed Technology supplied Accepted Manuscripts, FirstView, and Latest Volume. All four Oxford journals supplied regular issues. Journal of Integrated Pest Management, Journal of Economic Entomology, and Environmental Entomology supplied Advance Articles. Journal of Insect Science supplied Latest Articles, with its Advance Articles path unavailable. Crop, Forage & Turfgrass Management and Agronomy Journal supplied regular issues, with journal-specific searches for unavailable RSS, Accepted Articles, and Early View. Plant Disease, Plant Health Progress, and PhytoFrontiers used indexed publisher listings and article records because direct APS listings and RSS were unavailable. All three supplemental journals were checked. Pest Management Science supplied two Early View pages and regular issues, with RSS and Accepted Articles unavailable. Crop Protection supplied its issue index and January issue, with indexed early coverage because its direct Articles in Press and RSS paths were unavailable. Phytopathology used indexed early and regular listings. Crossref index-date requests were unavailable for all 14 journals. All six designated institutional sources were checked. Crop Protection Network, Iowa State University Extension, Nebraska Extension, Minnesota Extension, and USDA Agricultural Research Service supplied direct listings. Minnesota’s mobile listing was available, while its monthly archives were unavailable. Texas A&M AgriLife supplied its entomology hub, with indexed searches for unavailable Field Crop IPM and Row Crops Newsletter pages. Broader checks included MDPI, Smart Agricultural Technology, the International Herbicide-Resistant Weed Database, the International Plant Protection Convention, ICAR, Brazil’s Conab, and New Zealand’s Foundation for Arable Research. First-online dates remained unconfirmed for several other Elsevier papers.",
   "articles": [
     {
       "title": "Bacterial enzyme formulations against fall armyworm larvae",
@@ -90,6 +90,21 @@
       "stage": "Published",
       "linkText": "Read the article",
       "url": "https://www.mdpi.com/1420-3049/32/1/146"
+    },
+    {
+      "title": "Drone weed mapping and herbicide application in cereals",
+      "date": "2027-01-01",
+      "crops": [
+        "corn",
+        "wheat"
+      ],
+      "topic": "Drone-assisted weed mapping and targeted herbicide spraying",
+      "priority": false,
+      "summary": "Wesley et al. reviewed drone-assisted weed mapping and herbicide application in corn, wheat, and rice. A few field studies found that targeted spraying reduced herbicide use. Weed detection models often performed worse in unfamiliar fields, and few studies tested the full process from mapping weeds to spraying them.",
+      "journal": "Smart Agricultural Technology",
+      "stage": "In Press, Journal Pre-proof",
+      "linkText": "Read the article",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2772375526011184"
     },
     {
       "title": "Wild oat resistant to Group 1 and 2 herbicides in Argentine wheat and barley",
